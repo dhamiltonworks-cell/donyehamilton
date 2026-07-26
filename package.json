@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "test:content-engine": "node scripts/verify-content-engine.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
