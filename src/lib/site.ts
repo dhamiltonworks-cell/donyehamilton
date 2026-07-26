@@ -32,13 +32,12 @@ export const siteConfig = {
 };
 
 export const navigation = [
-  { label: "Home", href: "#home" },
   { label: "About", href: "#about" },
-  { label: "Philosophy", href: "#philosophy" },
-  { label: "Founder", href: "#founder" },
+  { label: "Founder Timeline", href: "#founder" },
+  { label: "Abraxas Innovations", href: "#abraxas" },
   { label: "4SCRN", href: "#4scrn" },
   { label: "Projects", href: "#projects" },
-  { label: "Media", href: "#media" },
+  { label: "My Philosophy", href: "#philosophy" },
   { label: "Insights", href: "#insights" },
   { label: "Contact", href: "#contact" },
 ] as const;
@@ -89,7 +88,7 @@ export const personJsonLd = {
     "AI automation",
     "Product development",
     "Business strategy",
-    "Digital media",
+    "Digital products",
   ],
   sameAs: [
     "https://www.4scrn.com",

@@ -180,33 +180,6 @@ const ecosystemProjects = [
   },
 ] as const;
 
-const mediaItems = [
-  {
-    title: "Interviews",
-    body: "Founder conversations, profile pieces, and long-form Q&A features.",
-  },
-  {
-    title: "Podcasts",
-    body: "Audio appearances covering entrepreneurship, software, AI, and company building.",
-  },
-  {
-    title: "YouTube Videos",
-    body: "Product demos, founder updates, and future educational video content.",
-  },
-  {
-    title: "Press Mentions",
-    body: "News coverage, announcements, and media references as the companies grow.",
-  },
-  {
-    title: "Keynote Speaking",
-    body: "Conference talks, panels, workshops, and future public speaking engagements.",
-  },
-  {
-    title: "Press Kit",
-    body: "Approved biography, headshots, company descriptions, and media assets.",
-  },
-] as const;
-
 const insightCategories = [
   {
     title: "Technology",
@@ -343,22 +316,6 @@ function Button({
   );
 }
 
-function BrandMark() {
-  return (
-    <a href="#home" className="focus-ring flex items-center gap-3 rounded-full">
-      <div className="grid size-10 grid-cols-2 gap-1 rounded-xl border border-white/15 bg-white/10 p-1.5 shadow-2xl shadow-cyan-500/10">
-        <span className="rounded-[4px] bg-white" />
-        <span className="rounded-[4px] bg-cyan-300" />
-        <span className="rounded-[4px] bg-slate-300" />
-        <span className="rounded-[4px] bg-indigo-300" />
-      </div>
-      <span className="text-sm font-semibold uppercase tracking-[0.24em] text-white sm:text-base">
-        Donye Hamilton
-      </span>
-    </a>
-  );
-}
-
 function Navbar() {
   return (
     <motion.header
@@ -369,9 +326,8 @@ function Navbar() {
     >
       <nav
         aria-label="Primary navigation"
-        className="mx-auto flex max-w-7xl items-center justify-between gap-4"
+        className="mx-auto flex max-w-7xl items-center justify-center gap-4"
       >
-        <BrandMark />
         <div className="hidden items-center gap-4 text-sm text-slate-300 xl:flex xl:gap-6">
           {navigation.map((item) => (
             <a
@@ -383,12 +339,6 @@ function Navbar() {
             </a>
           ))}
         </div>
-        <a
-          href="#contact"
-          className="focus-ring hidden h-10 items-center rounded-full border border-white/15 bg-white/8 px-4 text-sm font-semibold text-white transition hover:border-white/30 hover:bg-white/12 sm:inline-flex"
-        >
-          Contact
-        </a>
       </nav>
       <nav
         aria-label="Mobile section navigation"
@@ -671,96 +621,94 @@ function TimelineSection() {
   );
 }
 
+function AbraxasSection() {
+  return (
+    <ExpandableSection
+      id="abraxas"
+      eyebrow="Abraxas Innovations"
+      title="The parent innovation company for current and future products."
+      summary="Abraxas Innovations supports the development of software, digital products, and future ventures including 4SCRN, Hermes AI, and future companies."
+    >
+      <div className="premium-card mx-auto max-w-5xl rounded-[2rem] p-7 text-center sm:p-8">
+        <div className="relative mx-auto max-w-3xl">
+          <p className="eyebrow">{umbrellaCompany.status}</p>
+          <h3 className="mt-4 text-4xl font-semibold tracking-[-0.05em] text-white sm:text-5xl">
+            {umbrellaCompany.title}
+          </h3>
+          <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-300">
+            {umbrellaCompany.description}
+          </p>
+          <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-slate-500">
+            Abraxas Innovations provides a focused home for building, organizing,
+            and expanding current and future technology products.
+          </p>
+          <div className="mt-8 grid gap-3 sm:grid-cols-3">
+            {["4SCRN", "Hermes AI", "Future Ventures"].map((item) => (
+              <div
+                key={item}
+                className="rounded-2xl border border-white/10 bg-black/25 px-4 py-4 text-sm font-semibold text-slate-200"
+              >
+                {item}
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </ExpandableSection>
+  );
+}
+
 function FourScrnSection() {
   return (
     <ExpandableSection
       id="4scrn"
       eyebrow="4SCRN"
-      title="A productivity company built from real workflow friction."
-      summary="4SCRN exists because modern work often forces people to scatter attention across tabs, devices, windows, and feeds."
+      title="Your space. Your workflow. All in one."
+      summary="A focused desktop productivity platform built to help users manage websites, applications, and workflows from a single workspace."
     >
-      <div className="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
-        <div className="text-center lg:text-left">
-          <p className="mx-auto max-w-2xl text-lg leading-8 text-slate-400 lg:mx-0">
-            The mission is to bring important context into one calm, organized
-            workspace so people can spend less time managing screens and more
-            time doing meaningful work.
-          </p>
-        </div>
+      <div className="mx-auto grid max-w-5xl gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
         <motion.div
           variants={fadeUp}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
           transition={{ duration: 0.65 }}
-          className="premium-card rounded-[2.25rem] p-5"
+          className="premium-card rounded-[2.25rem] p-3 sm:p-4"
         >
-          <div className="relative rounded-[1.75rem] border border-white/10 bg-black/45 p-4">
-            <div className="grid gap-3 sm:grid-cols-2">
-              {["Live content", "Research", "Dashboards", "AI workflows"].map(
-                (label, index) => (
-                  <div
-                    key={label}
-                    className="flex min-h-36 flex-col justify-between rounded-2xl border border-white/10 bg-gradient-to-br from-white/10 to-white/[0.025] p-4"
-                  >
-                    <span className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">
-                      Panel {index + 1}
-                    </span>
-                    <span className="text-sm font-semibold text-slate-200">
-                      {label}
-                    </span>
-                  </div>
-                ),
-              )}
-            </div>
-          </div>
-          <p className="relative mt-4 text-center text-sm text-slate-500">
-            Screenshot placeholder area for future 4SCRN product visuals.
-          </p>
+          <video
+            src="/videos/4scrn-promo.mp4"
+            controls
+            preload="metadata"
+            playsInline
+            className="relative aspect-video w-full rounded-[1.75rem] border border-white/10 bg-black object-cover shadow-[0_24px_80px_rgba(0,0,0,0.36)]"
+            aria-label="4SCRN promotional video showing the desktop productivity platform."
+          />
         </motion.div>
-      </div>
-      <div className="mx-auto mt-10 grid max-w-5xl gap-5 md:grid-cols-3">
-        {[
-          {
-            title: "Mission",
-            body: "Help people spend less time managing screens and more time doing meaningful work.",
-          },
-          {
-            title: "Vision",
-            body: "Create a practical productivity ecosystem across desktop, mobile, television, and future connected platforms.",
-          },
-          {
-            title: "Roadmap",
-            body: "Expand from a focused desktop experience into shared workspaces, AI assistance, cloud sync, and companion experiences.",
-          },
-        ].map((item, index) => (
-          <motion.article
-            key={item.title}
-            variants={fadeUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            transition={{ delay: index * 0.08, duration: 0.6 }}
-            className="premium-card rounded-[1.75rem] p-7"
-          >
-            <h3 className="text-2xl font-semibold tracking-[-0.03em] text-white">
-              {item.title}
-            </h3>
-            <p className="mt-4 leading-7 text-slate-400">{item.body}</p>
-          </motion.article>
-        ))}
-      </div>
-      <div className="mx-auto mt-10 max-w-5xl rounded-[2rem] border border-cyan-300/20 bg-cyan-300/[0.07] p-7 text-center sm:p-8">
-        <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-          <div className="md:text-left">
-            <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-300">
-              Company CTA
-            </p>
-            <h3 className="mt-3 text-2xl font-semibold tracking-[-0.035em]">
-              Explore the company behind the first product.
-            </h3>
+        <div className="text-center lg:text-left">
+          <p className="eyebrow">Desktop Productivity</p>
+          <h3 className="mt-4 text-4xl font-semibold leading-tight tracking-[-0.05em] text-white sm:text-5xl">
+            Your space. Your workflow. All in one.
+          </h3>
+          <p className="mx-auto mt-5 max-w-xl text-lg leading-8 text-slate-400 lg:mx-0">
+            4SCRN is a desktop productivity platform designed to help users
+            organize, manage, and focus on multiple websites and applications
+            from a single workspace.
+          </p>
+          <div className="mt-7">
+            <motion.a
+              href="https://4scrn.com"
+              target="_blank"
+              rel="noreferrer"
+              whileHover={{ y: -2 }}
+              whileTap={{ scale: 0.98 }}
+              className="focus-ring inline-flex h-12 items-center justify-center rounded-2xl border border-cyan-300/24 bg-cyan-300/[0.08] px-5 text-sm font-semibold text-cyan-100 shadow-[0_18px_56px_rgba(103,232,249,0.08)] transition hover:border-cyan-300/45 hover:bg-cyan-300/[0.12]"
+            >
+              Download 4SCRN
+              <span aria-hidden="true" className="ml-2">
+                &rarr;
+              </span>
+            </motion.a>
           </div>
-          <Button href="https://4scrn.com">Visit 4SCRN</Button>
         </div>
       </div>
     </ExpandableSection>
@@ -900,62 +848,6 @@ function ProjectsSection() {
   );
 }
 
-function MediaSection() {
-  return (
-    <ExpandableSection
-      id="media"
-      eyebrow="Media"
-      title="A professional home for future public appearances."
-      summary="Structured for interviews, podcasts, videos, speaking, news, and press as Donye Hamilton's public profile grows."
-    >
-      <div className="mx-auto grid max-w-5xl gap-5 lg:grid-cols-[1.05fr_0.95fr]">
-        <motion.div
-          variants={fadeUp}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="premium-card rounded-[2rem] p-6 sm:p-8"
-        >
-          <p className="eyebrow">Featured Placeholder</p>
-          <div className="relative mt-8 flex min-h-72 items-center justify-center rounded-[1.5rem] border border-dashed border-white/16 bg-black/30 text-center">
-            <div>
-              <p className="text-3xl font-semibold tracking-[-0.045em] text-white">
-                Future feature interview
-              </p>
-              <p className="mx-auto mt-4 max-w-md text-sm leading-6 text-slate-500">
-                Reserved for a high-value video, podcast, press feature, or
-                keynote appearance.
-              </p>
-            </div>
-          </div>
-        </motion.div>
-        <div className="grid gap-4 sm:grid-cols-2">
-        {mediaItems.map((item, index) => (
-          <motion.div
-            key={item.title}
-            variants={fadeUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            transition={{ delay: index * 0.05, duration: 0.55 }}
-            whileHover={{ y: -3 }}
-            className="premium-card rounded-[1.5rem] p-6"
-          >
-            <p className="relative text-lg font-semibold text-white">
-              {item.title}
-            </p>
-            <p className="relative mt-3 text-sm leading-6 text-slate-500">
-              {item.body}
-            </p>
-          </motion.div>
-        ))}
-        </div>
-      </div>
-    </ExpandableSection>
-  );
-}
-
 function InsightsSection() {
   return (
     <ExpandableSection
@@ -1030,7 +922,7 @@ function ContactSection() {
     <ExpandableSection
       id="contact"
       eyebrow="Contact"
-      title="Reach out about technology, media, or future opportunities."
+      title="Reach out about technology, press, or future opportunities."
       summary="A simple professional contact area for thoughtful inquiries, future press, and company-related conversations."
     >
       <div className="premium-card mx-auto max-w-5xl rounded-[2.5rem] p-6 sm:p-10 lg:p-12">
@@ -1152,15 +1044,15 @@ export function FounderHome() {
       <SectionDivider />
       <AboutSection />
       <SectionDivider />
-      <PhilosophySection />
-      <SectionDivider />
       <TimelineSection />
+      <SectionDivider />
+      <AbraxasSection />
       <SectionDivider />
       <FourScrnSection />
       <SectionDivider />
       <ProjectsSection />
       <SectionDivider />
-      <MediaSection />
+      <PhilosophySection />
       <SectionDivider />
       <InsightsSection />
       <SectionDivider />
