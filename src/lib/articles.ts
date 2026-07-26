@@ -1,6 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { Metadata } from "next";
+import matter from "gray-matter";
+import readingTime from "reading-time";
 import { siteConfig, siteUrl } from "@/lib/site";
 
 export const ARTICLES_DIRECTORY = path.join(process.cwd(), "src/content/articles");
@@ -56,9 +58,6 @@ export type Article = ArticleFrontmatter & {
 
 export type ArticleSummary = Omit<Article, "content">;
 
-const frontmatterPattern = /^---\n([\s\S]*?)\n---\n?([\s\S]*)$/;
-const wordsPerMinute = 220;
-
 function ensureArticlesDirectory() {
   if (!fs.existsSync(ARTICLES_DIRECTORY)) {
     fs.mkdirSync(ARTICLES_DIRECTORY, { recursive: true });
@@ -72,65 +71,6 @@ function slugify(value: string) {
     .replace(/['’]/g, "")
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
-}
-
-function parseScalar(value: string) {
-  const trimmed = value.trim();
-  if (trimmed === "true") return true;
-  if (trimmed === "false") return false;
-  if (trimmed.startsWith("[") && trimmed.endsWith("]")) {
-    return trimmed
-      .slice(1, -1)
-      .split(",")
-      .map((item) => item.trim().replace(/^['\"]|['\"]$/g, ""))
-      .filter(Boolean);
-  }
-  return trimmed.replace(/^['\"]|['\"]$/g, "");
-}
-
-function parseFrontmatter(source: string) {
-  const match = source.match(frontmatterPattern);
-  if (!match) {
-    return { data: {} as Record<string, unknown>, content: source.trim() };
-  }
-
-  const data: Record<string, unknown> = {};
-  const lines = match[1].split("\n");
-  let activeArrayKey: string | null = null;
-
-  for (const rawLine of lines) {
-    const line = rawLine.trimEnd();
-    if (!line.trim()) continue;
-
-    if (activeArrayKey && line.trim().startsWith("- ")) {
-      const current = Array.isArray(data[activeArrayKey]) ? (data[activeArrayKey] as string[]) : [];
-      current.push(line.trim().slice(2).replace(/^['\"]|['\"]$/g, ""));
-      data[activeArrayKey] = current;
-      continue;
-    }
-
-    activeArrayKey = null;
-    const separator = line.indexOf(":");
-    if (separator === -1) continue;
-
-    const key = line.slice(0, separator).trim();
-    const value = line.slice(separator + 1).trim();
-    if (!value) {
-      data[key] = [];
-      activeArrayKey = key;
-      continue;
-    }
-
-    data[key] = parseScalar(value);
-  }
-
-  return { data, content: match[2].trim() };
-}
-
-function countReadingTime(content: string) {
-  const words = content.trim().split(/\s+/).filter(Boolean).length;
-  const minutes = Math.max(1, Math.ceil(words / wordsPerMinute));
-  return `${minutes} min read`;
 }
 
 function buildExcerpt(content: string, fallback: string) {
@@ -154,7 +94,9 @@ function normalizeFrontmatter(data: Record<string, unknown>, content: string, fi
   const category = String(data.category ?? "Insights");
   const tags = Array.isArray(data.tags) ? data.tags.map(String) : [];
   const featured = Boolean(data.featured ?? false);
-  const readingTime = String(data.readingTime ?? countReadingTime(content));
+  const readingTimeLabel = readingTime(content).text.replace(" read", "");
+  const readingTimeValue = readingTimeLabel.endsWith("min") ? `${readingTimeLabel} read` : readingTime(content).text;
+  const readingTimeText = String(data.readingTime ?? readingTimeValue);
   const coverImage = String(data.coverImage ?? siteConfig.socialPreviewImage);
   const canonicalUrl = String(data.canonicalUrl ?? `${siteUrl}/articles/${slug}`);
   const seoTitle = String(data.seoTitle ?? `${title} | ${siteConfig.name}`);
@@ -170,7 +112,7 @@ function normalizeFrontmatter(data: Record<string, unknown>, content: string, fi
     category,
     tags,
     featured,
-    readingTime,
+    readingTime: readingTimeText,
     coverImage,
     canonicalUrl,
     seoTitle,
@@ -192,7 +134,7 @@ export function getArticleTableOfContents(content: string): TableOfContentsItem[
 
 function readArticleFile(filename: string): Article {
   const source = fs.readFileSync(path.join(ARTICLES_DIRECTORY, filename), "utf8");
-  const parsed = parseFrontmatter(source);
+  const parsed = matter(source);
   const frontmatter = normalizeFrontmatter(parsed.data, parsed.content, filename);
   const url = `/articles/${frontmatter.slug}`;
 

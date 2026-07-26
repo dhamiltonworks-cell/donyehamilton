@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import type { ReactNode } from "react";
+import type { ComponentPropsWithoutRef } from "react";
+import { MDXRemote } from "next-mdx-remote/rsc";
 import {
   articleMetadata,
   articleToJsonLd,
@@ -43,97 +44,43 @@ function contentId(text: string) {
     .replace(/^-+|-+$/g, "");
 }
 
-function InlineText({ value }: { value: string }) {
-  const parts = value.split(/(`[^`]+`|\*\*[^*]+\*\*)/g).filter(Boolean);
-
-  return (
-    <>
-      {parts.map((part, index) => {
-        if (part.startsWith("**") && part.endsWith("**")) {
-          return <strong key={`${part}-${index}`}>{part.slice(2, -2)}</strong>;
-        }
-        if (part.startsWith("`") && part.endsWith("`")) {
-          return <code key={`${part}-${index}`}>{part.slice(1, -1)}</code>;
-        }
-        return <span key={`${part}-${index}`}>{part}</span>;
-      })}
-    </>
-  );
-}
-
-function ArticleBody({ content }: { content: string }) {
-  const lines = content.split("\n");
-  const nodes: ReactNode[] = [];
-  let listItems: string[] = [];
-
-  const flushList = () => {
-    if (!listItems.length) return;
-    nodes.push(
-      <ul key={`list-${nodes.length}`} className="my-7 space-y-3 pl-6 text-slate-300 marker:text-cyan-300">
-        {listItems.map((item) => (
-          <li key={item} className="leading-8">
-            <InlineText value={item} />
-          </li>
-        ))}
-      </ul>,
+const mdxComponents = {
+  h2: ({ children, ...props }: ComponentPropsWithoutRef<"h2">) => {
+    const title = String(children ?? "");
+    return (
+      <h2 {...props} id={contentId(title)} className="scroll-mt-28 pt-10 text-3xl font-semibold tracking-[-0.045em] text-white">
+        {children}
+      </h2>
     );
-    listItems = [];
-  };
-
-  lines.forEach((line, index) => {
-    const trimmed = line.trim();
-    if (!trimmed) {
-      flushList();
-      return;
-    }
-
-    if (trimmed.startsWith("- ")) {
-      listItems.push(trimmed.slice(2));
-      return;
-    }
-
-    flushList();
-
-    if (trimmed.startsWith("### ")) {
-      const title = trimmed.slice(4);
-      nodes.push(
-        <h3 key={index} id={contentId(title)} className="scroll-mt-28 pt-8 text-2xl font-semibold tracking-[-0.035em] text-white">
-          {title}
-        </h3>,
-      );
-      return;
-    }
-
-    if (trimmed.startsWith("## ")) {
-      const title = trimmed.slice(3);
-      nodes.push(
-        <h2 key={index} id={contentId(title)} className="scroll-mt-28 pt-10 text-3xl font-semibold tracking-[-0.045em] text-white">
-          {title}
-        </h2>,
-      );
-      return;
-    }
-
-    if (trimmed.startsWith("> ")) {
-      nodes.push(
-        <blockquote key={index} className="my-8 border-l-2 border-cyan-300/60 pl-6 text-xl leading-9 text-cyan-50">
-          <InlineText value={trimmed.slice(2)} />
-        </blockquote>,
-      );
-      return;
-    }
-
-    nodes.push(
-      <p key={index} className="text-lg leading-9 text-slate-300">
-        <InlineText value={trimmed} />
-      </p>,
+  },
+  h3: ({ children, ...props }: ComponentPropsWithoutRef<"h3">) => {
+    const title = String(children ?? "");
+    return (
+      <h3 {...props} id={contentId(title)} className="scroll-mt-28 pt-8 text-2xl font-semibold tracking-[-0.035em] text-white">
+        {children}
+      </h3>
     );
-  });
-
-  flushList();
-
-  return <div className="space-y-5">{nodes}</div>;
-}
+  },
+  p: (props: ComponentPropsWithoutRef<"p">) => <p {...props} className="text-lg leading-9 text-slate-300" />,
+  a: (props: ComponentPropsWithoutRef<"a">) => (
+    <a {...props} className="text-cyan-200 underline decoration-cyan-300/30 underline-offset-4 transition hover:text-cyan-100" />
+  ),
+  ul: (props: ComponentPropsWithoutRef<"ul">) => <ul {...props} className="my-7 space-y-3 pl-6 text-slate-300 marker:text-cyan-300" />,
+  ol: (props: ComponentPropsWithoutRef<"ol">) => <ol {...props} className="my-7 list-decimal space-y-3 pl-6 text-slate-300 marker:text-cyan-300" />,
+  li: (props: ComponentPropsWithoutRef<"li">) => <li {...props} className="leading-8" />,
+  blockquote: (props: ComponentPropsWithoutRef<"blockquote">) => (
+    <blockquote {...props} className="my-8 border-l-2 border-cyan-300/60 pl-6 text-xl leading-9 text-cyan-50" />
+  ),
+  code: (props: ComponentPropsWithoutRef<"code">) => <code {...props} className="rounded-md border border-white/10 bg-black/30 px-1.5 py-1 text-sm text-cyan-100" />,
+  pre: (props: ComponentPropsWithoutRef<"pre">) => <pre {...props} className="my-8 overflow-x-auto rounded-2xl border border-white/10 bg-black/40 p-5 text-sm leading-7 text-slate-200" />,
+  table: (props: ComponentPropsWithoutRef<"table">) => (
+    <div className="my-8 overflow-x-auto">
+      <table {...props} className="w-full border-collapse text-left text-sm text-slate-300" />
+    </div>
+  ),
+  th: (props: ComponentPropsWithoutRef<"th">) => <th {...props} className="border-b border-white/10 px-4 py-3 font-semibold text-white" />,
+  td: (props: ComponentPropsWithoutRef<"td">) => <td {...props} className="border-b border-white/10 px-4 py-3" />,
+};
 
 function SmallArticleLink({ href, label, title }: { href: string; label: string; title: string }) {
   return (
@@ -221,7 +168,9 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
           </aside>
 
           <div className="premium-card rounded-[2.5rem] p-6 sm:p-10 lg:p-12">
-            <ArticleBody content={article.content} />
+            <div className="space-y-5">
+              <MDXRemote source={article.content} components={mdxComponents} />
+            </div>
           </div>
         </div>
 
