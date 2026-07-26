@@ -227,34 +227,68 @@ const insightCategories = [
   },
 ] as const;
 
-function SectionIntro({
+function ExpandableSection({
+  id,
   eyebrow,
   title,
-  body,
-  align = "left",
+  summary,
+  children,
 }: {
+  id: string;
   eyebrow: string;
   title: string;
-  body?: string;
-  align?: "left" | "center";
+  summary: string;
+  children: ReactNode;
 }) {
+  const [isOpen, setIsOpen] = useState(false);
+  const contentId = `${id}-content`;
+
   return (
-    <motion.div
-      variants={fadeUp}
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 0.65, ease: "easeOut" }}
-      className={align === "center" ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}
-    >
-      <p className="eyebrow">{eyebrow}</p>
-      <h2 className="mt-4 text-4xl font-semibold tracking-[-0.045em] text-white sm:text-5xl lg:text-6xl">
-        {title}
-      </h2>
-      {body ? (
-        <p className="mt-5 text-lg leading-8 text-slate-400">{body}</p>
-      ) : null}
-    </motion.div>
+    <section id={id} className="mx-auto max-w-7xl px-5 py-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-5xl">
+        <motion.button
+          type="button"
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-80px" }}
+          transition={{ duration: 0.6, ease: "easeOut" }}
+          whileHover={{ y: -2 }}
+          onClick={() => setIsOpen((current) => !current)}
+          aria-expanded={isOpen}
+          aria-controls={contentId}
+          className="premium-card focus-ring group w-full rounded-[2rem] px-6 py-8 text-center transition duration-300 sm:px-8 sm:py-10"
+        >
+          <span className="relative eyebrow">{eyebrow}</span>
+          <span className="relative mx-auto mt-4 block max-w-3xl text-3xl font-semibold leading-tight tracking-[-0.045em] text-white sm:text-5xl">
+            {title}
+          </span>
+          <span className="relative mx-auto mt-4 block max-w-2xl text-base leading-7 text-slate-400 sm:text-lg">
+            {summary}
+          </span>
+          <span className="relative mx-auto mt-6 flex size-11 items-center justify-center rounded-full border border-white/10 bg-white/[0.055] text-xl font-light text-slate-200 transition duration-300 group-hover:border-cyan-300/30 group-hover:text-cyan-200">
+            <span aria-hidden="true">{isOpen ? "-" : "+"}</span>
+            <span className="sr-only">
+              {isOpen ? "Collapse section" : "Expand section"}
+            </span>
+          </span>
+        </motion.button>
+        <motion.div
+          id={contentId}
+          initial={false}
+          animate={{
+            height: isOpen ? "auto" : 0,
+            opacity: isOpen ? 1 : 0,
+          }}
+          transition={{ duration: 0.42, ease: "easeInOut" }}
+          aria-hidden={!isOpen}
+          inert={!isOpen}
+          className="overflow-hidden"
+        >
+          <div className="pt-6 sm:pt-8">{children}</div>
+        </motion.div>
+      </div>
+    </section>
   );
 }
 
@@ -407,9 +441,9 @@ function HeroVisual() {
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-cyan-300">
             Official Profile
           </p>
-          <p className="text-xl font-semibold tracking-[-0.03em] text-white">
+          <h1 className="text-xl font-semibold tracking-[-0.03em] text-white">
             Donye Tyler Hamilton
-          </p>
+          </h1>
           <p className="mt-2 text-sm leading-6 text-slate-400">
             Technology founder building products for the way people work,
             learn, create, and manage information.
@@ -420,80 +454,58 @@ function HeroVisual() {
   );
 }
 
-function Hero() {
+function ProfileHero() {
   return (
     <section
       id="home"
-      className="relative mx-auto grid min-h-screen max-w-7xl items-center gap-14 px-5 pb-20 pt-48 sm:px-6 lg:grid-cols-[1.03fr_0.97fr] lg:px-8 lg:pb-24 lg:pt-40 xl:pt-36"
+      className="relative mx-auto flex min-h-screen max-w-7xl flex-col items-center justify-center px-5 pb-16 pt-44 text-center sm:px-6 lg:px-8 lg:pb-20 lg:pt-36"
     >
-      <div className="pointer-events-none absolute left-1/2 top-24 z-[-1] h-[34rem] w-[70rem] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(103,232,249,0.16),rgba(99,102,241,0.1)_38%,transparent_68%)] blur-3xl" />
-      <motion.div
-        initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8 }}
-      >
-        <div className="mb-7 inline-flex max-w-full rounded-full border border-white/12 bg-white/8 px-4 py-2 text-sm text-slate-300 shadow-2xl shadow-cyan-500/10 backdrop-blur-xl">
-          Official founder headquarters for Donye Hamilton.
-        </div>
-        <h1 className="max-w-5xl text-5xl font-semibold leading-[0.95] tracking-[-0.07em] text-white sm:text-7xl lg:text-[5.8rem]">
-          Building technology that helps people work smarter.
-        </h1>
-        <p className="mt-7 max-w-2xl text-lg leading-8 text-slate-300 sm:text-xl sm:leading-9">
-          Founder of 4SCRN. Entrepreneur. Technology Builder. Focused on
-          creating products that improve productivity, simplify workflows, and
-          solve real-world problems.
-        </p>
-        <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
-          <Button href="#about">Read My Story</Button>
-          <Button href="#4scrn" variant="secondary">
-            Explore 4SCRN
-          </Button>
-          <Button href="#contact" variant="ghost">
-            Contact
-          </Button>
-        </div>
-        <dl className="mt-12 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-          {metrics.map((metric, index) => (
-            <motion.div
-              key={metric.value}
-              variants={fadeUp}
-              initial="hidden"
-              animate="visible"
-              transition={{ delay: 0.18 + index * 0.07, duration: 0.55 }}
-              className="rounded-2xl border border-white/10 bg-white/[0.04] p-4 shadow-[0_16px_42px_rgba(0,0,0,0.18)]"
-            >
-              <dt className="text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-slate-500">
-                {metric.label}
-              </dt>
-              <dd className="mt-2 text-sm font-semibold text-slate-100">
-                {metric.value}
-              </dd>
-            </motion.div>
-          ))}
-        </dl>
-      </motion.div>
+      <div className="pointer-events-none absolute left-1/2 top-24 z-[-1] h-[34rem] w-[70rem] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(103,232,249,0.14),rgba(99,102,241,0.09)_38%,transparent_68%)] blur-3xl" />
       <HeroVisual />
+      <dl className="mt-10 grid w-full max-w-4xl gap-3 sm:grid-cols-2 xl:grid-cols-4">
+        {metrics.map((metric, index) => (
+          <motion.div
+            key={metric.value}
+            variants={fadeUp}
+            initial="hidden"
+            animate="visible"
+            transition={{ delay: 0.18 + index * 0.06, duration: 0.5 }}
+            className="rounded-2xl border border-white/10 bg-white/[0.04] p-4 shadow-[0_16px_42px_rgba(0,0,0,0.18)]"
+          >
+            <dt className="text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-slate-500">
+              {metric.label}
+            </dt>
+            <dd className="mt-2 text-sm font-semibold text-slate-100">
+              {metric.value}
+            </dd>
+          </motion.div>
+        ))}
+      </dl>
+      <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+        <Button href="#about">Explore The Story</Button>
+        <Button href="#contact" variant="secondary">
+          Contact
+        </Button>
+      </div>
     </section>
   );
 }
 
 function AboutSection() {
   return (
-    <section id="about" className="section-shell">
-      <div className="grid gap-12 lg:grid-cols-[0.38fr_0.62fr]">
-        <div className="lg:sticky lg:top-32 lg:self-start">
-          <SectionIntro
-            eyebrow="About"
-            title="The story behind the builder."
-            body="This site is designed to become the long-term source of record for Donye Hamilton's work, background, companies, and public ideas."
-          />
-          <div className="mt-8 hidden rounded-[1.75rem] border border-white/10 bg-white/[0.035] p-6 lg:block">
-            <p className="text-sm leading-7 text-slate-400">
-              From sports and music to business and technology, the throughline
-              is consistent: learn the system, find the friction, and build
-              something better.
-            </p>
-          </div>
+    <ExpandableSection
+      id="about"
+      eyebrow="About"
+      title="The story behind the builder."
+      summary="A concise founder biography shaped by sports, music, business, technology, and a long-term focus on building useful companies."
+    >
+      <div className="mx-auto max-w-4xl">
+        <div className="mb-6 rounded-[1.75rem] border border-white/10 bg-white/[0.035] p-6 text-center">
+          <p className="mx-auto max-w-2xl text-sm leading-7 text-slate-400">
+            From sports and music to business and technology, the throughline is
+            consistent: learn the system, find the friction, and build something
+            better.
+          </p>
         </div>
         <div className="space-y-4">
           {biographySections.map((section, index) => (
@@ -533,7 +545,7 @@ function AboutSection() {
           ))}
         </div>
       </div>
-    </section>
+    </ExpandableSection>
   );
 }
 
@@ -548,27 +560,13 @@ function SectionDivider() {
 
 function PhilosophySection() {
   return (
-    <section id="philosophy" className="section-shell">
-      <div className="grid gap-12 lg:grid-cols-[0.46fr_0.54fr] lg:items-start">
-        <motion.div
-          variants={fadeUp}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.65, ease: "easeOut" }}
-          className="lg:sticky lg:top-32"
-        >
-          <p className="eyebrow">My Philosophy</p>
-          <h2 className="mt-5 max-w-3xl text-5xl font-semibold leading-[0.96] tracking-[-0.065em] text-white sm:text-6xl lg:text-7xl">
-            Build things that earn trust over time.
-          </h2>
-          <p className="mt-7 max-w-xl text-lg leading-8 text-slate-400">
-            These principles are not slogans. They are a practical standard for
-            building useful products, durable companies, and a body of work that
-            can grow for decades.
-          </p>
-        </motion.div>
-        <div className="grid gap-4">
+    <ExpandableSection
+      id="philosophy"
+      eyebrow="My Philosophy"
+      title="Build things that earn trust over time."
+      summary="A practical standard for building useful products, durable companies, and a body of work that can grow for decades."
+    >
+      <div className="mx-auto grid max-w-4xl gap-4">
           {philosophyPrinciples.map((principle, index) => (
             <motion.article
               key={principle.title}
@@ -595,22 +593,20 @@ function PhilosophySection() {
               </div>
             </motion.article>
           ))}
-        </div>
       </div>
-    </section>
+    </ExpandableSection>
   );
 }
 
 function TimelineSection() {
   return (
-    <section id="founder" className="section-shell">
-      <SectionIntro
-        eyebrow="Founder Timeline"
-        title="A founder journey built across disciplines."
-        body="Each chapter contributed a different skill: discipline from sports, storytelling from music, resilience from business, and leverage from technology."
-        align="center"
-      />
-      <div className="relative mx-auto mt-16 max-w-5xl">
+    <ExpandableSection
+      id="founder"
+      eyebrow="Founder Timeline"
+      title="A founder journey built across disciplines."
+      summary="Each chapter contributed a different skill: discipline from sports, storytelling from music, resilience from business, and leverage from technology."
+    >
+      <div className="relative mx-auto max-w-5xl">
         <div className="absolute left-4 top-4 h-[calc(100%-2rem)] w-px bg-gradient-to-b from-cyan-300 via-white/20 to-transparent sm:left-1/2" />
         {timeline.map((item, index) => (
           <motion.div
@@ -655,19 +651,26 @@ function TimelineSection() {
           </motion.div>
         ))}
       </div>
-    </section>
+    </ExpandableSection>
   );
 }
 
 function FourScrnSection() {
   return (
-    <section id="4scrn" className="section-shell">
-      <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
-        <SectionIntro
-          eyebrow="4SCRN"
-          title="A productivity company built from real workflow friction."
-          body="4SCRN exists because modern work often forces people to scatter attention across tabs, devices, windows, and feeds. The mission is to bring important context into one calm, organized workspace."
-        />
+    <ExpandableSection
+      id="4scrn"
+      eyebrow="4SCRN"
+      title="A productivity company built from real workflow friction."
+      summary="4SCRN exists because modern work often forces people to scatter attention across tabs, devices, windows, and feeds."
+    >
+      <div className="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+        <div className="text-center lg:text-left">
+          <p className="mx-auto max-w-2xl text-lg leading-8 text-slate-400 lg:mx-0">
+            The mission is to bring important context into one calm, organized
+            workspace so people can spend less time managing screens and more
+            time doing meaningful work.
+          </p>
+        </div>
         <motion.div
           variants={fadeUp}
           initial="hidden"
@@ -700,7 +703,7 @@ function FourScrnSection() {
           </p>
         </motion.div>
       </div>
-      <div className="mt-10 grid gap-5 md:grid-cols-3">
+      <div className="mx-auto mt-10 grid max-w-5xl gap-5 md:grid-cols-3">
         {[
           {
             title: "Mission",
@@ -731,9 +734,9 @@ function FourScrnSection() {
           </motion.article>
         ))}
       </div>
-      <div className="mt-10 rounded-[2rem] border border-cyan-300/20 bg-cyan-300/[0.07] p-7 sm:p-8">
+      <div className="mx-auto mt-10 max-w-5xl rounded-[2rem] border border-cyan-300/20 bg-cyan-300/[0.07] p-7 text-center sm:p-8">
         <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-          <div>
+          <div className="md:text-left">
             <p className="text-sm font-semibold uppercase tracking-[0.22em] text-cyan-300">
               Company CTA
             </p>
@@ -744,7 +747,7 @@ function FourScrnSection() {
           <Button href="https://4scrn.com">Visit 4SCRN</Button>
         </div>
       </div>
-    </section>
+    </ExpandableSection>
   );
 }
 
@@ -754,13 +757,13 @@ function ProjectsSection() {
   );
 
   return (
-    <section id="projects" className="section-shell">
-      <SectionIntro
-        eyebrow="Projects"
-        title="Built to expand with future companies."
-        body="The current structure supports active products, early concepts, and future ventures without turning the site into a resume or static portfolio."
-      />
-      <div className="mt-10 grid gap-5 lg:grid-cols-3">
+    <ExpandableSection
+      id="projects"
+      eyebrow="Projects"
+      title="Built to expand with future companies."
+      summary="Active products, early concepts, and future ventures are organized without turning the site into a resume or static portfolio."
+    >
+      <div className="mx-auto grid max-w-5xl gap-5 lg:grid-cols-3">
         {projectCards.map((project, index) => {
           const expanded = activeProject === project.title;
           const detailsId = `project-details-${project.title
@@ -838,20 +841,19 @@ function ProjectsSection() {
           );
         })}
       </div>
-    </section>
+    </ExpandableSection>
   );
 }
 
 function MediaSection() {
   return (
-    <section id="media" className="section-shell">
-      <SectionIntro
-        eyebrow="Media"
-        title="A professional home for future public appearances."
-        body="This section is structured for interviews, podcasts, articles, videos, speaking, news, and press as Donye Hamilton's public profile grows."
-        align="center"
-      />
-      <div className="mt-12 grid gap-5 lg:grid-cols-[1.05fr_0.95fr]">
+    <ExpandableSection
+      id="media"
+      eyebrow="Media"
+      title="A professional home for future public appearances."
+      summary="Structured for interviews, podcasts, videos, speaking, news, and press as Donye Hamilton's public profile grows."
+    >
+      <div className="mx-auto grid max-w-5xl gap-5 lg:grid-cols-[1.05fr_0.95fr]">
         <motion.div
           variants={fadeUp}
           initial="hidden"
@@ -895,19 +897,25 @@ function MediaSection() {
         ))}
         </div>
       </div>
-    </section>
+    </ExpandableSection>
   );
 }
 
 function InsightsSection() {
   return (
-    <section id="insights" className="section-shell">
-      <div className="grid gap-10 lg:grid-cols-[0.42fr_0.58fr] lg:items-start">
-        <SectionIntro
-          eyebrow="Insights"
-          title="The future SEO engine for ideas and expertise."
-          body="No fake articles are published here. The structure is ready for original writing across technology, AI, entrepreneurship, leadership, business, marketing, productivity, and personal development."
-        />
+    <ExpandableSection
+      id="insights"
+      eyebrow="Insights"
+      title="The future SEO engine for ideas and expertise."
+      summary="No fake articles are published here. The structure is ready for original writing across technology, AI, entrepreneurship, and leadership."
+    >
+      <div className="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[0.42fr_0.58fr] lg:items-start">
+        <div className="text-center lg:text-left">
+          <p className="mx-auto max-w-md text-base leading-7 text-slate-400 lg:mx-0">
+            Future articles can become the long-term source of record for
+            Donye&apos;s ideas, product lessons, and company-building perspective.
+          </p>
+        </div>
         <div className="premium-card rounded-[2rem] p-6 sm:p-8">
           <div className="flex items-center justify-between gap-4 border-b border-white/10 pb-5">
             <div>
@@ -958,20 +966,21 @@ function InsightsSection() {
           </div>
         </div>
       </div>
-    </section>
+    </ExpandableSection>
   );
 }
 
 function ContactSection() {
   return (
-    <section id="contact" className="section-shell pb-12">
-      <div className="premium-card rounded-[2.5rem] p-6 sm:p-10 lg:p-12">
+    <ExpandableSection
+      id="contact"
+      eyebrow="Contact"
+      title="Reach out about technology, media, or future opportunities."
+      summary="A simple professional contact area for thoughtful inquiries, future press, and company-related conversations."
+    >
+      <div className="premium-card mx-auto max-w-5xl rounded-[2.5rem] p-6 sm:p-10 lg:p-12">
         <div className="grid gap-10 lg:grid-cols-[0.46fr_0.54fr] lg:items-start">
-          <div>
-            <p className="eyebrow">Contact</p>
-            <h2 className="mt-4 text-4xl font-semibold tracking-[-0.045em] text-white sm:text-5xl">
-              Reach out about technology, media, or future opportunities.
-            </h2>
+          <div className="text-center lg:text-left">
             <p className="mt-5 leading-8 text-slate-400">
               Use this form for professional inquiries. Social links and a press
               kit can be added here as the public presence expands.
@@ -1039,7 +1048,7 @@ function ContactSection() {
           </form>
         </div>
       </div>
-    </section>
+    </ExpandableSection>
   );
 }
 
@@ -1084,7 +1093,7 @@ export function FounderHome() {
     <main className="relative isolate overflow-hidden bg-[#05060a] text-white">
       <div className="noise-overlay pointer-events-none fixed inset-0 z-[-1] opacity-[0.04]" />
       <Navbar />
-      <Hero />
+      <ProfileHero />
       <SectionDivider />
       <AboutSection />
       <SectionDivider />
