@@ -11,7 +11,7 @@ const fadeUp = {
 };
 
 const metrics = [
-  { label: "Company", value: "Founder of 4SCRN" },
+  { label: "Company", value: "Co-Founder of Abraxas" },
   { label: "Focus", value: "Productivity Software" },
   { label: "Discipline", value: "Entrepreneurship" },
   { label: "Frontier", value: "AI Automation" },
@@ -47,6 +47,7 @@ const biographySections = [
     paragraphs: [
       "While music remained part of his story, Hamilton continued studying investing, financial markets, business strategy, and emerging technology. He became increasingly drawn to a simple belief: lasting companies are built by solving practical problems with focus and persistence.",
       "In 2025, he co-founded Abraxas Innovations with business partner Derek Pethel. Early meetings in a local public library eventually grew into an office in downtown Dayton, reinforcing a lesson that still guides his work: keep learning, keep building, and keep moving forward.",
+      "Abraxas Innovations now serves as the parent innovation company for current and future technology products, including the development of 4SCRN and other software ideas as they mature.",
     ],
   },
   {
@@ -64,7 +65,7 @@ const biographySections = [
     title: "The long-term mission is practical technology that improves daily work.",
     paragraphs: [
       "What started as a sports solution revealed broader potential for traders, students, businesses, developers, creators, and anyone trying to manage information across screens.",
-      "Today, Hamilton continues leading the development of 4SCRN with a long-term vision for productivity software across desktop, mobile, television, and future connected platforms. 4SCRN is the first step in a larger mission to build useful tools that help people work, learn, create, and connect with less friction.",
+      "Today, Hamilton continues building through Abraxas Innovations while leading the development of 4SCRN with a long-term vision for productivity software across desktop, mobile, television, and future connected platforms. 4SCRN is the first step in a larger mission to build useful tools that help people work, learn, create, and connect with less friction.",
     ],
     quote: "Build practical technology that helps people focus on what matters.",
   },
@@ -124,9 +125,14 @@ const timeline = [
     body: "Moved deeper into software, AI automation, and productivity-focused tools.",
   },
   {
+    year: "Abraxas",
+    title: "Co-Founder",
+    body: "Co-founded Abraxas Innovations as the parent company for current and future technology products.",
+  },
+  {
     year: "4SCRN",
     title: "Founder",
-    body: "Founded 4SCRN to simplify multi-screen workflows in one focused workspace.",
+    body: "Founded 4SCRN to simplify multi-screen workflows through one focused workspace.",
   },
   {
     year: "Future",
@@ -135,14 +141,23 @@ const timeline = [
   },
 ] as const;
 
-const projectCards = [
+const umbrellaCompany = {
+  title: "Abraxas Innovations",
+  status: "Parent Innovation Company",
+  description:
+    "Technology company focused on building innovative software, digital products, and future ventures.",
+  body: "Abraxas Innovations is the umbrella organization for Donye Hamilton's current and future product work. It gives the website a clear home for new companies, software ideas, and long-term technology initiatives as they develop.",
+  tags: ["Software", "Digital Products", "Future Ventures"],
+} as const;
+
+const ecosystemProjects = [
   {
     title: "4SCRN",
     status: "Active Company",
     summary:
       "A productivity platform for organizing multiple websites, applications, and live content in one workspace.",
     details:
-      "4SCRN is the flagship company and the first expression of Hamilton's broader focus on reducing workflow friction. The platform is designed for sports fans, creators, students, traders, developers, and professionals who need more context visible at once.",
+      "4SCRN is the first active product in the Abraxas Innovations ecosystem and an expression of Hamilton's broader focus on reducing workflow friction. The platform is designed for sports fans, creators, students, traders, developers, and professionals who need more context visible at once.",
     tags: ["Productivity", "Desktop", "Workflows"],
   },
   {
@@ -151,7 +166,7 @@ const projectCards = [
     summary:
       "A future AI automation concept focused on faster communication, operations, and intelligent workflows.",
     details:
-      "Hermes AI is reserved for future development as Hamilton's work in artificial intelligence and automation expands. The architecture leaves room for product pages, case studies, documentation, and launch material when the project is ready.",
+      "Hermes AI is reserved for future development under the Abraxas Innovations ecosystem as Hamilton's work in artificial intelligence and automation expands. The architecture leaves room for product pages, case studies, documentation, and launch material when the project is ready.",
     tags: ["AI", "Automation", "Operations"],
   },
   {
@@ -160,7 +175,7 @@ const projectCards = [
     summary:
       "A holding area for future companies, products, investments, and public initiatives.",
     details:
-      "The site is intentionally structured to grow beyond one company. Future ventures can be added as new cards, detailed sections, press announcements, or standalone pages without changing the foundation.",
+      "The site is intentionally structured to grow beyond one company. Future ventures can be added beneath Abraxas Innovations as new cards, detailed sections, press announcements, or standalone pages without changing the foundation.",
     tags: ["Ventures", "Research", "Long-Term"],
   },
 ] as const;
@@ -415,7 +430,7 @@ function HeroVisual() {
       <div
         role="img"
         aria-label="Professional photo placeholder for Donye Hamilton."
-        className="premium-card relative mx-auto flex min-h-[32rem] max-w-md flex-col justify-between rounded-[2.25rem] p-5 sm:p-6 lg:min-h-[38rem]"
+        className="premium-card relative mx-auto flex min-h-[32rem] max-w-lg flex-col justify-between rounded-[2.25rem] p-5 sm:p-6 lg:min-h-[38rem]"
       >
         <div className="subtle-grid absolute inset-0 opacity-30" />
         <div className="absolute inset-x-8 top-8 h-56 rounded-full bg-gradient-to-br from-white/15 via-cyan-300/12 to-indigo-400/10 blur-3xl" />
@@ -437,16 +452,17 @@ function HeroVisual() {
             Placeholder
           </div>
         </div>
-        <div className="relative rounded-[1.5rem] border border-white/10 bg-black/40 p-5 backdrop-blur-xl">
+        <div className="relative rounded-[1.5rem] border border-white/10 bg-black/40 p-5 backdrop-blur-xl sm:p-6">
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-cyan-300">
             Official Profile
           </p>
           <h1 className="text-xl font-semibold tracking-[-0.03em] text-white">
             Donye Tyler Hamilton
           </h1>
-          <p className="mt-2 text-sm leading-6 text-slate-400">
-            Technology founder building products for the way people work,
-            learn, create, and manage information.
+          <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-slate-400">
+            Co-Founder of Abraxas Innovations and Founder of 4SCRN, focused on
+            building innovative technology products that improve productivity,
+            simplify workflows, and solve real-world problems.
           </p>
         </div>
       </div>
@@ -497,7 +513,7 @@ function AboutSection() {
       id="about"
       eyebrow="About"
       title="The story behind the builder."
-      summary="A concise founder biography shaped by sports, music, business, technology, and a long-term focus on building useful companies."
+      summary="A concise founder biography shaped by sports, music, business, Abraxas Innovations, 4SCRN, and a long-term focus on building useful companies."
     >
       <div className="mx-auto max-w-4xl">
         <div className="mb-6 rounded-[1.75rem] border border-white/10 bg-white/[0.035] p-6 text-center">
@@ -753,18 +769,56 @@ function FourScrnSection() {
 
 function ProjectsSection() {
   const [activeProject, setActiveProject] = useState<string>(
-    projectCards[0].title,
+    ecosystemProjects[0].title,
   );
 
   return (
     <ExpandableSection
       id="projects"
       eyebrow="Projects"
-      title="Built to expand with future companies."
-      summary="Active products, early concepts, and future ventures are organized without turning the site into a resume or static portfolio."
+      title="Abraxas Innovations is the umbrella for future products."
+      summary="A clear structure for current software, emerging concepts, and future ventures developed under the Abraxas Innovations ecosystem."
     >
-      <div className="mx-auto grid max-w-5xl gap-5 lg:grid-cols-3">
-        {projectCards.map((project, index) => {
+      <div className="mx-auto max-w-5xl">
+        <motion.article
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="premium-card rounded-[2rem] p-7 text-center sm:p-8"
+        >
+          <div className="relative mx-auto max-w-3xl">
+            <p className="eyebrow">{umbrellaCompany.status}</p>
+            <h3 className="mt-4 text-4xl font-semibold tracking-[-0.05em] text-white sm:text-5xl">
+              {umbrellaCompany.title}
+            </h3>
+            <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-300">
+              {umbrellaCompany.description}
+            </p>
+            <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-slate-500">
+              {umbrellaCompany.body}
+            </p>
+            <div className="mt-6 flex flex-wrap justify-center gap-2">
+              {umbrellaCompany.tags.map((tag) => (
+                <span
+                  key={tag}
+                  className="rounded-full border border-white/10 bg-black/25 px-3 py-1 text-xs text-slate-400"
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
+          </div>
+        </motion.article>
+
+        <div className="mx-auto my-6 h-10 w-px bg-gradient-to-b from-cyan-300/45 to-white/10" />
+        <p className="mb-5 text-center text-xs font-semibold uppercase tracking-[0.22em] text-slate-500">
+          Developed under the Abraxas Innovations ecosystem
+        </p>
+
+        <div className="grid gap-5 lg:grid-cols-3">
+        {ecosystemProjects.map((project, index) => {
           const expanded = activeProject === project.title;
           const detailsId = `project-details-${project.title
             .toLowerCase()
@@ -840,6 +894,7 @@ function ProjectsSection() {
             </motion.article>
           );
         })}
+        </div>
       </div>
     </ExpandableSection>
   );

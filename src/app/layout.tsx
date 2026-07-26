@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import {
+  abraxasOrganizationJsonLd,
   organizationJsonLd,
   personJsonLd,
   siteConfig,
@@ -49,7 +50,7 @@ export const metadata: Metadata = {
         url: siteConfig.socialPreviewImage,
         width: 1200,
         height: 630,
-        alt: "Donye Hamilton, founder of 4SCRN and technology builder.",
+        alt: "Donye Hamilton, co-founder of Abraxas Innovations and founder of 4SCRN.",
       },
     ],
   },
@@ -80,6 +81,7 @@ export default function RootLayout({
 }>) {
   const structuredData = [
     personJsonLd,
+    abraxasOrganizationJsonLd,
     organizationJsonLd,
     websiteJsonLd,
     webPageJsonLd,

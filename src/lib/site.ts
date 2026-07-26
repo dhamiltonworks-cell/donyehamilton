@@ -7,11 +7,11 @@ export const siteConfig = {
   legalName: "Donye Tyler Hamilton",
   domain: "DonyeHamilton.com",
   title:
-    "Donye Hamilton | Founder of 4SCRN and Technology Entrepreneur",
+    "Donye Hamilton | Co-Founder of Abraxas Innovations and Founder of 4SCRN",
   description:
-    "The official website of Donye Hamilton, founder of 4SCRN. Learn about his founder story, technology companies, AI automation work, productivity software, media, and future insights.",
+    "The official website of Donye Hamilton, co-founder of Abraxas Innovations and founder of 4SCRN. Learn about his founder story, technology products, AI automation work, and future ventures.",
   shortDescription:
-    "Founder of 4SCRN. Entrepreneur. Technology Builder.",
+    "Co-Founder of Abraxas Innovations. Founder of 4SCRN. Technology Builder.",
   socialPreviewImage: "/social-preview.svg",
   email: "contact@donyehamilton.com",
   keywords: [
@@ -19,6 +19,8 @@ export const siteConfig = {
     "Donye Tyler Hamilton",
     "Donye Hamilton Founder",
     "Donye Hamilton Entrepreneur",
+    "Donye Hamilton Abraxas Innovations",
+    "Abraxas Innovations",
     "Donye Hamilton 4SCRN",
     "4SCRN founder",
     "Donye Hamilton AI",
@@ -49,7 +51,7 @@ export const personJsonLd = {
   alternateName: ["Donye Tyler Hamilton", "Ty Spacely"],
   url: siteUrl,
   image: `${siteUrl}${siteConfig.socialPreviewImage}`,
-  jobTitle: "Founder of 4SCRN",
+  jobTitle: "Co-Founder of Abraxas Innovations and Founder of 4SCRN",
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": siteUrl,
@@ -60,8 +62,16 @@ export const personJsonLd = {
     name: "Dayton, Ohio",
   },
   description: siteConfig.description,
-  founder: {
-    "@id": `${siteUrl}/#organization-4scrn`,
+  founder: [
+    {
+      "@id": `${siteUrl}/#organization-abraxas`,
+    },
+    {
+      "@id": `${siteUrl}/#organization-4scrn`,
+    },
+  ],
+  affiliation: {
+    "@id": `${siteUrl}/#organization-abraxas`,
   },
   alumniOf: {
     "@type": "EducationalOrganization",
@@ -73,6 +83,7 @@ export const personJsonLd = {
   },
   knowsAbout: [
     "Technology entrepreneurship",
+    "Software companies",
     "Productivity software",
     "Artificial intelligence",
     "AI automation",
@@ -86,6 +97,26 @@ export const personJsonLd = {
   ],
 };
 
+export const abraxasOrganizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": `${siteUrl}/#organization-abraxas`,
+  name: "Abraxas Innovations",
+  founder: {
+    "@id": `${siteUrl}/#person`,
+  },
+  foundingDate: "2025",
+  foundingLocation: {
+    "@type": "Place",
+    name: "Dayton, Ohio",
+  },
+  description:
+    "Technology company focused on building innovative software, digital products, and future ventures.",
+  subOrganization: {
+    "@id": `${siteUrl}/#organization-4scrn`,
+  },
+};
+
 export const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
@@ -94,6 +125,9 @@ export const organizationJsonLd = {
   url: "https://4scrn.com",
   founder: {
     "@id": `${siteUrl}/#person`,
+  },
+  parentOrganization: {
+    "@id": `${siteUrl}/#organization-abraxas`,
   },
   foundingLocation: {
     "@type": "Place",
@@ -115,6 +149,7 @@ export const websiteJsonLd = {
   },
   about: [
     "Donye Hamilton",
+    "Abraxas Innovations",
     "4SCRN",
     "Technology entrepreneurship",
     "Productivity software",
