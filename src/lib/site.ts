@@ -22,6 +22,7 @@ export const siteConfig = {
     "Donye Hamilton 4SCRN",
     "4SCRN founder",
     "Donye Hamilton AI",
+    "Donye Hamilton philosophy",
     "technology founder",
     "AI automation",
     "productivity software",
@@ -31,6 +32,7 @@ export const siteConfig = {
 export const navigation = [
   { label: "Home", href: "#home" },
   { label: "About", href: "#about" },
+  { label: "Philosophy", href: "#philosophy" },
   { label: "Founder", href: "#founder" },
   { label: "4SCRN", href: "#4scrn" },
   { label: "Projects", href: "#projects" },
@@ -117,6 +119,31 @@ export const websiteJsonLd = {
     "Technology entrepreneurship",
     "Productivity software",
     "Artificial intelligence",
+    "Founder philosophy",
   ],
+  inLanguage: "en-US",
+};
+
+export const webPageJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": `${siteUrl}/#webpage`,
+  url: siteUrl,
+  name: siteConfig.title,
+  description: siteConfig.description,
+  isPartOf: {
+    "@id": `${siteUrl}/#website`,
+  },
+  mainEntity: {
+    "@id": `${siteUrl}/#person`,
+  },
+  about: {
+    "@id": `${siteUrl}/#person`,
+  },
+  hasPart: navigation.map((item) => ({
+    "@type": "WebPageElement",
+    name: item.label,
+    url: `${siteUrl}/${item.href}`,
+  })),
   inLanguage: "en-US",
 };

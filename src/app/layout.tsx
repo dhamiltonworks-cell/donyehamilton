@@ -5,6 +5,7 @@ import {
   personJsonLd,
   siteConfig,
   siteUrl,
+  webPageJsonLd,
   websiteJsonLd,
 } from "@/lib/site";
 import "./globals.css";
@@ -77,7 +78,12 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const structuredData = [personJsonLd, organizationJsonLd, websiteJsonLd];
+  const structuredData = [
+    personJsonLd,
+    organizationJsonLd,
+    websiteJsonLd,
+    webPageJsonLd,
+  ];
 
   return (
     <html lang="en">

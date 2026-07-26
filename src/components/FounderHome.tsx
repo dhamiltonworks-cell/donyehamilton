@@ -22,31 +22,31 @@ const biographySections = [
     eyebrow: "Early Life",
     title: "A quiet curiosity shaped by sports, music, business, and technology.",
     paragraphs: [
-      "Donye Tyler Hamilton was born on April 14, 1994, in Dayton, Ohio, and grew up with three brothers and three sisters. Naturally quiet but consistently curious, he developed an early interest in understanding how things worked and how they could be improved.",
-      "Sports, music, business, and technology were not separate interests. They became different ways to study discipline, creativity, teamwork, problem solving, and audience building.",
+      "Donye Tyler Hamilton was born on April 14, 1994, in Dayton, Ohio, and grew up with three brothers and three sisters. Quiet by nature and curious by habit, he paid attention to how things worked and how they could be made better.",
+      "Sports, music, business, and technology became different ways to study the same ideas: discipline, creativity, teamwork, problem solving, and the ability to connect with people.",
     ],
   },
   {
     eyebrow: "Athletics",
     title: "Competition taught structure before entrepreneurship had a name.",
     paragraphs: [
-      "Throughout childhood and high school, Hamilton participated in baseball, football, basketball, and track before graduating from Fairborn High School in 2013. Athletics gave him a practical education in preparation, resilience, and adapting under pressure.",
+      "Throughout childhood and high school, Hamilton participated in baseball, football, basketball, and track before graduating from Fairborn High School in 2013. Athletics gave him an early education in preparation, resilience, and adapting under pressure.",
     ],
   },
   {
     eyebrow: "Music",
     title: "Independent music became an early lesson in brand building.",
     paragraphs: [
-      "After high school, Hamilton pursued music professionally under the stage name Ty Spacely. He taught himself songwriting, recording, promotion, and performance before stepping into larger opportunities.",
-      "Through independent promotion and consistent work, he built an audience across Ohio and the Midwest, opened for Wiz Khalifa, and spent several years touring across the United States with rapper Mark Battles. Those years taught him how to create memorable experiences, connect with people, and think like an entrepreneur.",
+      "After high school, Hamilton pursued music professionally under the stage name Ty Spacely. He taught himself songwriting, recording, promotion, and performance before larger opportunities arrived.",
+      "Through independent promotion and consistent work, he built an audience across Ohio and the Midwest, opened for Wiz Khalifa, and spent several years touring across the United States with rapper Mark Battles. Those years taught him how brands are built through consistency, trust, and memorable experiences.",
     ],
   },
   {
     eyebrow: "Business",
     title: "The founder path grew from studying markets and solving real problems.",
     paragraphs: [
-      "While music remained part of his story, Hamilton continued studying investing, financial markets, business strategy, and emerging technology. He became increasingly drawn to the idea that durable companies are built by solving practical problems with focus and persistence.",
-      "In 2025, he co-founded Abraxas Innovations with business partner Derek Pethel. Early meetings in a local public library eventually grew into an office in downtown Dayton, reinforcing the lesson that meaningful businesses are built through continuous learning and forward motion.",
+      "While music remained part of his story, Hamilton continued studying investing, financial markets, business strategy, and emerging technology. He became increasingly drawn to a simple belief: lasting companies are built by solving practical problems with focus and persistence.",
+      "In 2025, he co-founded Abraxas Innovations with business partner Derek Pethel. Early meetings in a local public library eventually grew into an office in downtown Dayton, reinforcing a lesson that still guides his work: keep learning, keep building, and keep moving forward.",
     ],
   },
   {
@@ -54,7 +54,7 @@ const biographySections = [
     title: "4SCRN began with a simple question about modern attention.",
     paragraphs: [
       "The idea for 4SCRN came from a moment of everyday frustration. As a lifelong sports fan, Hamilton often found himself watching one game on a television, another on a laptop, another on a tablet, and another on his phone.",
-      "Trying to follow everything at once meant switching between devices and missing important moments. Instead of accepting the problem, he asked: Why can't everything exist on one screen?",
+      "Trying to follow everything at once meant switching between devices and missing important moments. Instead of accepting the friction, he asked: Why can't everything exist on one screen?",
       "That question became the foundation of 4SCRN, a productivity platform built to help people organize multiple websites, applications, and live content within a single workspace.",
     ],
     quote: "Why can't everything exist on one screen?",
@@ -63,10 +63,41 @@ const biographySections = [
     eyebrow: "Vision",
     title: "The long-term mission is practical technology that improves daily work.",
     paragraphs: [
-      "What started as a solution for sports revealed broader potential for traders, students, businesses, developers, creators, and anyone managing information across screens.",
-      "Today, Hamilton continues leading the development of 4SCRN with a long-term vision for productivity software across desktop, mobile, television, and future connected platforms. 4SCRN is the first step in a larger mission to build useful technology that helps people work, learn, create, and connect with less friction.",
+      "What started as a sports solution revealed broader potential for traders, students, businesses, developers, creators, and anyone trying to manage information across screens.",
+      "Today, Hamilton continues leading the development of 4SCRN with a long-term vision for productivity software across desktop, mobile, television, and future connected platforms. 4SCRN is the first step in a larger mission to build useful tools that help people work, learn, create, and connect with less friction.",
     ],
     quote: "Build practical technology that helps people focus on what matters.",
+  },
+] as const;
+
+const philosophyPrinciples = [
+  {
+    title: "Solve real problems.",
+    body: "The best products begin with honest friction. If a tool does not make life easier, faster, clearer, or more useful, it has not earned its place.",
+  },
+  {
+    title: "Simplicity scales.",
+    body: "Complexity can look impressive, but simplicity is what people trust. Products should feel clear from the first use and stronger over time.",
+  },
+  {
+    title: "Save time, do not create work.",
+    body: "Technology should reduce the mental load. The goal is to help people focus on what matters instead of managing the tools around the work.",
+  },
+  {
+    title: "Never stop learning.",
+    body: "Every chapter offers a lesson. Sports, music, business, and software all reward the same habit: stay curious and keep improving.",
+  },
+  {
+    title: "Think in decades.",
+    body: "Meaningful companies are built with patience. Short-term wins matter, but long-term value comes from discipline, consistency, and trust.",
+  },
+  {
+    title: "Build with integrity.",
+    body: "Trust compounds. The way a product is built, described, supported, and improved should match the promises made to the people using it.",
+  },
+  {
+    title: "Create long-term value.",
+    body: "The work should outlast the moment. Build foundations that can grow, serve people well, and make the next product better than the last.",
   },
 ] as const;
 
@@ -292,7 +323,7 @@ function Navbar() {
         className="mx-auto flex max-w-7xl items-center justify-between gap-4"
       >
         <BrandMark />
-        <div className="hidden items-center gap-6 text-sm text-slate-300 lg:flex">
+        <div className="hidden items-center gap-4 text-sm text-slate-300 xl:flex xl:gap-6">
           {navigation.map((item) => (
             <a
               key={item.href}
@@ -312,7 +343,7 @@ function Navbar() {
       </nav>
       <nav
         aria-label="Mobile section navigation"
-        className="mx-auto mt-3 flex max-w-7xl gap-2 overflow-x-auto pb-1 text-xs text-slate-300 lg:hidden"
+        className="mx-auto mt-3 flex max-w-7xl gap-2 overflow-x-auto pb-1 text-xs text-slate-300 xl:hidden"
       >
         {navigation.map((item) => (
           <a
@@ -358,7 +389,10 @@ function HeroVisual() {
           <span className="rounded-full border border-white/10 bg-black/30 px-3 py-1 text-xs uppercase tracking-[0.2em] text-slate-300">
             Founder / Builder
           </span>
-          <span className="size-2 rounded-full bg-cyan-300 shadow-[0_0_24px_rgba(103,232,249,0.85)]" />
+          <span
+            aria-hidden="true"
+            className="size-2 rounded-full bg-cyan-300 shadow-[0_0_24px_rgba(103,232,249,0.85)]"
+          />
         </div>
         <div className="relative mx-auto mt-10 flex size-64 items-center justify-center rounded-[2.25rem] border border-white/12 bg-gradient-to-br from-white/14 to-white/[0.03] shadow-[inset_0_1px_0_rgba(255,255,255,0.12)] sm:size-72">
           <div className="absolute inset-6 rounded-[1.8rem] border border-cyan-300/10" />
@@ -390,7 +424,7 @@ function Hero() {
   return (
     <section
       id="home"
-      className="relative mx-auto grid min-h-screen max-w-7xl items-center gap-14 px-5 pb-20 pt-48 sm:px-6 lg:grid-cols-[1.03fr_0.97fr] lg:px-8 lg:pb-24 lg:pt-36"
+      className="relative mx-auto grid min-h-screen max-w-7xl items-center gap-14 px-5 pb-20 pt-48 sm:px-6 lg:grid-cols-[1.03fr_0.97fr] lg:px-8 lg:pb-24 lg:pt-40 xl:pt-36"
     >
       <div className="pointer-events-none absolute left-1/2 top-24 z-[-1] h-[34rem] w-[70rem] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(103,232,249,0.16),rgba(99,102,241,0.1)_38%,transparent_68%)] blur-3xl" />
       <motion.div
@@ -503,6 +537,70 @@ function AboutSection() {
   );
 }
 
+function SectionDivider() {
+  return (
+    <div
+      aria-hidden="true"
+      className="mx-auto h-px max-w-7xl bg-gradient-to-r from-transparent via-white/10 to-transparent"
+    />
+  );
+}
+
+function PhilosophySection() {
+  return (
+    <section id="philosophy" className="section-shell">
+      <div className="grid gap-12 lg:grid-cols-[0.46fr_0.54fr] lg:items-start">
+        <motion.div
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-80px" }}
+          transition={{ duration: 0.65, ease: "easeOut" }}
+          className="lg:sticky lg:top-32"
+        >
+          <p className="eyebrow">My Philosophy</p>
+          <h2 className="mt-5 max-w-3xl text-5xl font-semibold leading-[0.96] tracking-[-0.065em] text-white sm:text-6xl lg:text-7xl">
+            Build things that earn trust over time.
+          </h2>
+          <p className="mt-7 max-w-xl text-lg leading-8 text-slate-400">
+            These principles are not slogans. They are a practical standard for
+            building useful products, durable companies, and a body of work that
+            can grow for decades.
+          </p>
+        </motion.div>
+        <div className="grid gap-4">
+          {philosophyPrinciples.map((principle, index) => (
+            <motion.article
+              key={principle.title}
+              variants={fadeUp}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, margin: "-80px" }}
+              transition={{ delay: index * 0.045, duration: 0.55 }}
+              whileHover={{ y: -3 }}
+              className="premium-card rounded-[1.75rem] p-6 transition duration-300 sm:p-7"
+            >
+              <div className="relative flex flex-col gap-5 sm:flex-row sm:items-start">
+                <span className="flex size-11 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-white/[0.055] text-sm font-semibold text-cyan-300">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <div>
+                  <h3 className="text-2xl font-semibold tracking-[-0.035em] text-white">
+                    {principle.title}
+                  </h3>
+                  <p className="mt-3 text-base leading-7 text-slate-400">
+                    {principle.body}
+                  </p>
+                </div>
+              </div>
+            </motion.article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function TimelineSection() {
   return (
     <section id="founder" className="section-shell">
@@ -526,11 +624,14 @@ function TimelineSection() {
               index % 2 === 0 ? "sm:pr-10" : "sm:pl-10 sm:[&>article]:col-start-2"
             }`}
           >
-            <span className="absolute left-[0.55rem] top-8 flex size-4 items-center justify-center rounded-full border border-cyan-300/30 bg-[#05060a] shadow-[0_0_24px_rgba(103,232,249,0.55)] sm:left-1/2 sm:-translate-x-1/2">
+            <span
+              aria-hidden="true"
+              className="absolute left-[0.55rem] top-8 flex size-4 items-center justify-center rounded-full border border-cyan-300/30 bg-[#05060a] shadow-[0_0_24px_rgba(103,232,249,0.55)] sm:left-1/2 sm:-translate-x-1/2"
+            >
               <span className="size-1.5 rounded-full bg-cyan-300" />
             </span>
             <motion.article
-              whileHover={{ y: -4 }}
+              whileHover={{ y: -3 }}
               className="premium-card rounded-[1.75rem] p-6"
             >
               <div className="relative flex items-start justify-between gap-5">
@@ -674,7 +775,7 @@ function ProjectsSection() {
               whileInView="visible"
               viewport={{ once: true }}
               transition={{ delay: index * 0.08, duration: 0.6 }}
-              whileHover={{ y: -6 }}
+              whileHover={{ y: -4 }}
               className={`premium-card rounded-[1.75rem] p-6 transition duration-300 ${
                 expanded ? "border-cyan-300/28" : ""
               }`}
@@ -690,7 +791,10 @@ function ProjectsSection() {
                   <span className="text-xs font-semibold uppercase tracking-[0.22em] text-cyan-300">
                     {project.status}
                   </span>
-                  <span className="flex size-8 items-center justify-center rounded-full border border-white/10 bg-white/[0.04] text-sm text-slate-300">
+                  <span
+                    aria-hidden="true"
+                    className="flex size-8 items-center justify-center rounded-full border border-white/10 bg-white/[0.04] text-sm text-slate-300"
+                  >
                     {expanded ? "-" : "+"}
                   </span>
                 </span>
@@ -778,7 +882,7 @@ function MediaSection() {
             whileInView="visible"
             viewport={{ once: true }}
             transition={{ delay: index * 0.05, duration: 0.55 }}
-            whileHover={{ y: -4 }}
+            whileHover={{ y: -3 }}
             className="premium-card rounded-[1.5rem] p-6"
           >
             <p className="relative text-lg font-semibold text-white">
@@ -981,12 +1085,21 @@ export function FounderHome() {
       <div className="noise-overlay pointer-events-none fixed inset-0 z-[-1] opacity-[0.04]" />
       <Navbar />
       <Hero />
+      <SectionDivider />
       <AboutSection />
+      <SectionDivider />
+      <PhilosophySection />
+      <SectionDivider />
       <TimelineSection />
+      <SectionDivider />
       <FourScrnSection />
+      <SectionDivider />
       <ProjectsSection />
+      <SectionDivider />
       <MediaSection />
+      <SectionDivider />
       <InsightsSection />
+      <SectionDivider />
       <ContactSection />
       <SiteFooter />
     </main>
