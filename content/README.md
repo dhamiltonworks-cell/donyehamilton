@@ -1,0 +1,100 @@
+# DonyeHamilton.com Content Publishing Workflow
+
+Status: approval-gated.
+
+This repository publishes article pages through GitHub and Vercel, but nothing should be moved from draft to published without founder approval.
+
+## Directory contract
+
+- `content/articles/drafts/` stores review-only MDX drafts.
+- `content/articles/published/` stores articles that the site is allowed to render.
+- `content/images/` stores future article images and approved media.
+- `content/clusters/` stores topic-cluster planning files.
+- `content/templates/` stores reusable article templates.
+- `src/content/articles/` remains as a legacy compatibility fallback only.
+
+The site reads published articles only. Drafts do not render on `/articles`, do not generate article routes, and do not enter the sitemap.
+
+## Frontmatter contract
+
+Every article should include:
+
+```yaml
+---
+title: ""
+slug: ""
+description: ""
+keywords: []
+author: "Donye Hamilton"
+date: "YYYY-MM-DD"
+updated: "YYYY-MM-DD"
+category: ""
+tags: []
+canonical: "https://donyehamilton.com/articles/<slug>"
+featuredImage: "/social-preview.svg"
+featuredImageAlt: ""
+draft: true
+featured: false
+schema:
+  faq: []
+  articleType: "Article"
+internalLinks: []
+externalCitations: []
+cluster: ""
+pillar: false
+---
+```
+
+Compatibility aliases supported by code:
+
+- `canonical` maps to `canonicalUrl`
+- `featuredImage` maps to `coverImage`
+- existing `seoTitle` and `seoDescription` remain optional
+
+## Draft workflow
+
+Create a draft:
+
+```bash
+npm run content:draft -- "Article topic"
+```
+
+Validate all draft and published content:
+
+```bash
+npm run content:validate
+npm run test:content-engine
+npm run build
+```
+
+## Approval-gated publish workflow
+
+Only after founder approval:
+
+```bash
+npm run content:publish -- <slug> --approved
+```
+
+Then use GitHub/Vercel:
+
+```bash
+git checkout -b content/publish-<slug>
+git add content src scripts package.json
+git commit -m "content: publish <slug>"
+git push -u origin HEAD
+gh pr create --title "content: publish <slug>" --body "Approval-gated article publish."
+```
+
+After merge to `main`, Vercel should deploy automatically from GitHub. Verify:
+
+```bash
+curl -I https://donyehamilton.com/articles/<slug>
+curl -s https://donyehamilton.com/sitemap.xml | grep "https://donyehamilton.com/articles/<slug>"
+```
+
+## Safety rules
+
+- Do not publish drafts without founder approval.
+- Do not push article publication changes directly to `main` unless explicitly requested.
+- Do not change existing pages automatically based on Search Console data. Surface recommendations for approval.
+- Do not claim deployment succeeded until the live URL and sitemap are verified.

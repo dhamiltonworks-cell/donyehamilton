@@ -69,7 +69,7 @@ export function ArticlesIndex({ articles, featuredArticles, categories }: Articl
 
     return articles.filter((article) => {
       const matchesCategory = category === "All" || article.category === category;
-      const searchable = [article.title, article.description, article.category, ...article.tags]
+      const searchable = [article.title, article.description, article.category, article.cluster, ...article.tags, ...article.keywords]
         .join(" ")
         .toLowerCase();
       return matchesCategory && (!normalizedQuery || searchable.includes(normalizedQuery));
@@ -104,7 +104,7 @@ export function ArticlesIndex({ articles, featuredArticles, categories }: Articl
               id="article-search"
               value={query}
               onChange={(event) => setQuery(event.target.value)}
-              placeholder="Search articles, Tags, ideas..."
+              placeholder="Search articles, tags, keywords..."
               className="mt-3 w-full rounded-2xl border border-white/10 bg-black/25 px-4 py-3 text-sm text-white outline-none transition placeholder:text-slate-600 focus:border-cyan-300/50"
             />
             <div className="mt-5 flex flex-wrap gap-2">
@@ -138,7 +138,7 @@ export function ArticlesIndex({ articles, featuredArticles, categories }: Articl
           <div className="premium-card rounded-[2rem] p-8 text-center">
             <h2 className="text-3xl font-semibold tracking-[-0.04em] text-white">Publishing engine ready.</h2>
             <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-400">
-              Hermes can now publish by adding a single MDX file to src/content/articles. No UI code changes are required for future articles.
+              Hermes can now publish approved MDX files from content/articles/published. Drafts stay in content/articles/drafts until founder approval.
             </p>
           </div>
         )}

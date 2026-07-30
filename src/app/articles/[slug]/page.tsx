@@ -7,6 +7,7 @@ import {
   articleMetadata,
   articleToJsonLd,
   breadcrumbJsonLd,
+  faqJsonLd,
   formatArticleDate,
   getAdjacentArticles,
   getAllArticles,
@@ -99,7 +100,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
 
   const related = getRelatedArticles(article);
   const adjacent = getAdjacentArticles(article.slug);
-  const schemas = [articleToJsonLd(article), breadcrumbJsonLd(article)];
+  const schemas = [articleToJsonLd(article), breadcrumbJsonLd(article), faqJsonLd(article)].filter(Boolean);
 
   return (
     <main className="min-h-screen px-5 py-8 sm:px-6 lg:px-8">

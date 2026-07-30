@@ -7,7 +7,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test:content-engine": "node scripts/verify-content-engine.mjs"
+    "test:content-engine": "node scripts/verify-content-engine.mjs",
+    "content:validate": "node scripts/content-engine.mjs validate",
+    "content:draft": "node scripts/content-engine.mjs draft",
+    "content:publish": "node scripts/content-engine.mjs publish"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
