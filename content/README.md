@@ -92,9 +92,30 @@ curl -I https://donyehamilton.com/articles/<slug>
 curl -s https://donyehamilton.com/sitemap.xml | grep "https://donyehamilton.com/articles/<slug>"
 ```
 
+## Editorial Intelligence workflow
+
+Generate the long-term content strategy reports:
+
+```bash
+npm run editorial:analyze
+npm run test:editorial-intelligence
+```
+
+Generated reports:
+
+- `content/reports/content-inventory.json`
+- `content/reports/topic-map.json`
+- `content/reports/editorial-plan.json`
+- `content/reports/refresh-report.json`
+- `content/reports/quality-report.json`
+- `content/reports/publishing-calendar.json`
+
+These reports are deterministic, machine-readable, and safe for future dashboards. Search Console intelligence falls back to content analysis when no Search Console report is available locally.
+
 ## Safety rules
 
 - Do not publish drafts without founder approval.
 - Do not push article publication changes directly to `main` unless explicitly requested.
 - Do not change existing pages automatically based on Search Console data. Surface recommendations for approval.
+- Do not edit articles automatically from refresh or quality reports. Generate recommendations only.
 - Do not claim deployment succeeded until the live URL and sitemap are verified.

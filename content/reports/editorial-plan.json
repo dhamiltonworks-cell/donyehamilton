@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-30",
+  "searchConsole": {
+    "status": "unavailable",
+    "fallback": "content analysis only",
+    "reason": "No local Search Console report found. Falling back to content analysis only.",
+    "expectedSources": [
+      "content/reports/search-console-data.json",
+      "content/search-console/search-console-data.json",
+      "operations_state/content_seo/search_console_reports/latest.json"
+    ]
+  },
+  "searchConsoleIntelligence": {
+    "status": "unavailable",
+    "fallback": "content analysis only",
+    "reason": "No local Search Console report found. Falling back to content analysis only.",
+    "metricsAnalyzed": [
+      "content metadata",
+      "keywords",
+      "internal links",
+      "schema",
+      "readability",
+      "freshness"
+    ],
+    "unavailableMetrics": [
+      "impressions",
+      "clicks",
+      "CTR",
+      "average position"
+    ],
+    "pagesToImprove": [
+      {
+        "slug": "lessons-learned-building-4scrn",
+        "title": "Lessons Learned Building 4SCRN",
+        "status": "draft",
+        "reason": "Content-analysis fallback found metadata, linking, or citation gaps.",
+        "recommendedAction": "Improve metadata, internal links, citations, schema, and founder review notes before approval."
+      },
+      {
+        "slug": "how-i-built-hermes",
+        "title": "How I Built Hermes",
+        "status": "draft",
+        "reason": "Content-analysis fallback found metadata, linking, or citation gaps.",
+        "recommendedAction": "Improve metadata, internal links, citations, schema, and founder review notes before approval."
+      },
+      {
+        "slug": "the-long-term-vision-behind-personaos",
+        "title": "The Long-Term Vision Behind PersonaOS",
+        "status": "draft",
+        "reason": "Content-analysis fallback found metadata, linking, or citation gaps.",
+        "recommendedAction": "Improve metadata, internal links, citations, schema, and founder review notes before approval."
+      },
+      {
+        "slug": "why-every-founder-needs-an-ai-operating-system",
+        "title": "Why Every Founder Needs an AI Operating System",
+        "status": "draft",
+        "reason": "Content-analysis fallback found metadata, linking, or citation gaps.",
+        "recommendedAction": "Improve metadata, internal links, citations, schema, and founder review notes before approval."
+      },
+      {
+        "slug": "building-systems-instead-of-working-harder",
+        "title": "Building Systems Instead of Working Harder",
+        "status": "draft",
+        "reason": "Content-analysis fallback found metadata, linking, or citation gaps.",
+        "recommendedAction": "Improve metadata, internal links, citations, schema, and founder review notes before approval."
+      },
+      {
+        "slug": "the-future-of-autonomous-businesses",
+        "title": "The Future of Autonomous Businesses",
+        "status": "draft",
+        "reason": "Content-analysis fallback found metadata, linking, or citation gaps.",
+        "recommendedAction": "Improve metadata, internal links, citations, schema, and founder review notes before approval."
+      },
+      {
+        "slug": "building-authority-online",
+        "title": "Building Authority Online",
+        "status": "draft",
+        "reason": "Content-analysis fallback found metadata, linking, or citation gaps.",
+        "recommendedAction": "Improve metadata, internal links, citations, schema, and founder review notes before approval."
+      },
+      {
+        "slug": "why-your-name-matters-more-than-your-company",
+        "title": "Why Your Name Matters More Than Your Company",
+        "status": "draft",
+        "reason": "Content-analysis fallback found metadata, linking, or citation gaps.",
+        "recommendedAction": "Improve metadata, internal links, citations, schema, and founder review notes before approval."
+      }
+    ],
+    "keywordsToTarget": [
+      "AI for founders",
+      "AI operating system for founders",
+      "AI operations",
+      "AI systems",
+      "Hermes AI",
+      "agent workflows",
+      "automation systems",
+      "autonomous business",
+      "building authority online",
+      "business automation",
+      "business operating system",
+      "business systems",
+      "company brand",
+      "content strategy",
+      "desktop productivity",
+      "digital identity",
+      "entrepreneurship",
+      "founder brand",
+      "founder credibility",
+      "founder productivity",
+      "long term marketing",
+      "operational leverage",
+      "personal AI operating system",
+      "personal brand strategy",
+      "product building",
+      "search engine optimization",
+      "startup lessons"
+    ],
+    "articlesToExpand": [
+      {
+        "slug": "building-systems-instead-of-working-harder",
+        "title": "Building Systems Instead of Working Harder",
+        "wordCount": 606,
+        "reason": "supporting draft is thin"
+      },
+      {
+        "slug": "why-your-name-matters-more-than-your-company",
+        "title": "Why Your Name Matters More Than Your Company",
+        "wordCount": 609,
+        "reason": "supporting draft is thin"
+      },
+      {
+        "slug": "how-i-built-hermes",
+        "title": "How I Built Hermes",
+        "wordCount": 610,
+        "reason": "supporting draft is thin"
+      },
+      {
+        "slug": "lessons-learned-building-4scrn",
+        "title": "Lessons Learned Building 4SCRN",
+        "wordCount": 612,
+        "reason": "supporting draft is thin"
+      },
+      {
+        "slug": "the-long-term-vision-behind-personaos",
+        "title": "The Long-Term Vision Behind PersonaOS",
+        "wordCount": 612,
+        "reason": "supporting draft is thin"
+      },
+      {
+        "slug": "why-every-founder-needs-an-ai-operating-system",
+        "title": "Why Every Founder Needs an AI Operating System",
+        "wordCount": 613,
+        "reason": "supporting draft is thin"
+      },
+      {
+        "slug": "the-future-of-autonomous-businesses",
+        "title": "The Future of Autonomous Businesses",
+        "wordCount": 614,
+        "reason": "supporting draft is thin"
+      },
+      {
+        "slug": "building-authority-online",
+        "title": "Building Authority Online",
+        "wordCount": 616,
+        "reason": "supporting draft is thin"
+      },
+      {
+        "slug": "how-seo-compounds-like-investing",
+        "title": "How SEO Compounds Like Investing",
+        "wordCount": 616,
+        "reason": "supporting draft is thin"
+      }
+    ],
+    "pagesNeedingBetterTitles": [
+      {
+        "slug": "building-authority-online",
+        "title": "Building Authority Online",
+        "reason": "seoTitle missing"
+      },
+      {
+        "slug": "building-systems-instead-of-working-harder",
+        "title": "Building Systems Instead of Working Harder",
+        "reason": "seoTitle missing"
+      },
+      {
+        "slug": "how-i-built-hermes",
+        "title": "How I Built Hermes",
+        "reason": "seoTitle missing"
+      },
+      {
+        "slug": "how-seo-compounds-like-investing",
+        "title": "How SEO Compounds Like Investing",
+        "reason": "seoTitle missing"
+      },
+      {
+        "slug": "lessons-learned-building-4scrn",
+        "title": "Lessons Learned Building 4SCRN",
+        "reason": "seoTitle missing"
+      },
+      {
+        "slug": "the-future-of-autonomous-businesses",
+        "title": "The Future of Autonomous Businesses",
+        "reason": "seoTitle missing"
+      },
+      {
+        "slug": "the-long-term-vision-behind-personaos",
+        "title": "The Long-Term Vision Behind PersonaOS",
+        "reason": "seoTitle missing"
+      },
+      {
+        "slug": "why-every-founder-needs-an-ai-operating-system",
+        "title": "Why Every Founder Needs an AI Operating System",
+        "reason": "seoTitle missing"
+      },
+      {
+        "slug": "why-your-name-matters-more-than-your-company",
+        "title": "Why Your Name Matters More Than Your Company",
+        "reason": "seoTitle missing"
+      }
+    ],
+    "pagesNeedingBetterMetaDescriptions": [
+      {
+        "slug": "building-authority-online",
+        "title": "Building Authority Online",
+        "reason": "seoDescription missing"
+      },
+      {
+        "slug": "building-systems-instead-of-working-harder",
+        "title": "Building Systems Instead of Working Harder",
+        "reason": "seoDescription missing"
+      },
+      {
+        "slug": "how-i-built-hermes",
+        "title": "How I Built Hermes",
+        "reason": "seoDescription missing"
+      },
+      {
+        "slug": "how-seo-compounds-like-investing",
+        "title": "How SEO Compounds Like Investing",
+        "reason": "seoDescription missing"
+      },
+      {
+        "slug": "lessons-learned-building-4scrn",
+        "title": "Lessons Learned Building 4SCRN",
+        "reason": "seoDescription missing"
+      },
+      {
+        "slug": "the-future-of-autonomous-businesses",
+        "title": "The Future of Autonomous Businesses",
+        "reason": "seoDescription missing"
+      },
+      {
+        "slug": "the-long-term-vision-behind-personaos",
+        "title": "The Long-Term Vision Behind PersonaOS",
+        "reason": "seoDescription missing"
+      },
+      {
+        "slug": "why-every-founder-needs-an-ai-operating-system",
+        "title": "Why Every Founder Needs an AI Operating System",
+        "reason": "seoDescription missing"
+      },
+      {
+        "slug": "why-your-name-matters-more-than-your-company",
+        "title": "Why Your Name Matters More Than Your Company",
+        "reason": "seoDescription missing"
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "type": "next_article",
+      "title": "What Is 4SCRN? A Practical Guide to One-Screen Multitasking",
+      "priority": "high",
+      "reason": "The 4SCRN cluster needs supporting coverage around What Is 4SCRN? A Practical Guide to One-Screen Multitasking.",
+      "expectedSeoImpact": "Improves topical depth and creates an internal-link target for existing pillar/supporting content.",
+      "supportingCluster": "4SCRN",
+      "suggestedKeywords": [
+        "desktop productivity",
+        "multitasking workspace",
+        "what is 4SCRN"
+      ],
+      "estimatedEffort": "high"
+    },
+    {
+      "type": "next_pillar_page",
+      "title": "4SCRN pillar page",
+      "priority": "high",
+      "reason": "4SCRN has drafts but no pillar anchor page yet.",
+      "expectedSeoImpact": "Creates a hub page for supporting articles and stronger internal linking.",
+      "supportingCluster": "4SCRN",
+      "suggestedKeywords": [
+        "4SCRN founder lessons",
+        "4SCRN guide",
+        "4SCRN strategy"
+      ],
+      "estimatedEffort": "high"
+    },
+    {
+      "type": "article_update",
+      "title": "Lessons Learned Building 4SCRN",
+      "priority": "medium",
+      "reason": "Lessons Learned Building 4SCRN has only 1 internal links.",
+      "expectedSeoImpact": "Improves crawl paths and sends clearer topic signals across the article library.",
+      "supportingCluster": "4SCRN",
+      "suggestedKeywords": [
+        "4SCRN",
+        "desktop productivity",
+        "product building",
+        "startup lessons"
+      ],
+      "estimatedEffort": "low"
+    },
+    {
+      "type": "evergreen_opportunity",
+      "title": "What Is 4SCRN? A Practical Guide to One-Screen Multitasking",
+      "priority": "medium",
+      "reason": "A practical 4SCRN explainer would connect Donye's founder brand to the active product surface.",
+      "expectedSeoImpact": "Creates a durable product education page and an internal link target for founder/productivity content.",
+      "supportingCluster": "4SCRN",
+      "suggestedKeywords": [
+        "desktop productivity app",
+        "multitasking workspace",
+        "what is 4SCRN"
+      ],
+      "estimatedEffort": "medium"
+    },
+    {
+      "type": "seasonal_opportunity",
+      "title": "Founder operating system planning guide",
+      "priority": "medium",
+      "reason": "Q1 planning and new-year workflow topics can connect founder systems, AI workflows, and productivity content.",
+      "expectedSeoImpact": "Captures recurring planning demand and supports evergreen founder/productivity clusters.",
+      "supportingCluster": "Business Systems",
+      "suggestedKeywords": [
+        "AI planning workflow",
+        "founder operating system",
+        "productivity system"
+      ],
+      "estimatedEffort": "medium"
+    }
+  ]
+}

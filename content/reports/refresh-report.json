@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-30",
+  "policy": "report only; no automatic edits",
+  "items": [
+    {
+      "slug": "building-authority-online",
+      "title": "Building Authority Online",
+      "status": "draft",
+      "priority": "high",
+      "reasons": [
+        "low internal linking",
+        "metadata incomplete",
+        "missing or thin FAQ schema",
+        "no external citations",
+        "poor readability"
+      ],
+      "recommendedActions": [
+        "Add at least three FAQ entries and mirror them in the body FAQ section.",
+        "Add internal links to pillar/supporting articles in the same cluster.",
+        "Add or verify authoritative external citations before publication.",
+        "Fill missing metadata fields: externalCitations, featuredImagePrompt, seoDescription, seoTitle",
+        "Shorten dense paragraphs and reduce average sentence length."
+      ]
+    },
+    {
+      "slug": "building-systems-instead-of-working-harder",
+      "title": "Building Systems Instead of Working Harder",
+      "status": "draft",
+      "priority": "high",
+      "reasons": [
+        "low internal linking",
+        "metadata incomplete",
+        "missing or thin FAQ schema",
+        "no external citations",
+        "poor readability"
+      ],
+      "recommendedActions": [
+        "Add at least three FAQ entries and mirror them in the body FAQ section.",
+        "Add internal links to pillar/supporting articles in the same cluster.",
+        "Add or verify authoritative external citations before publication.",
+        "Fill missing metadata fields: externalCitations, featuredImagePrompt, seoDescription, seoTitle",
+        "Shorten dense paragraphs and reduce average sentence length."
+      ]
+    },
+    {
+      "slug": "how-i-built-hermes",
+      "title": "How I Built Hermes",
+      "status": "draft",
+      "priority": "high",
+      "reasons": [
+        "low internal linking",
+        "metadata incomplete",
+        "missing or thin FAQ schema",
+        "no external citations",
+        "poor readability"
+      ],
+      "recommendedActions": [
+        "Add at least three FAQ entries and mirror them in the body FAQ section.",
+        "Add internal links to pillar/supporting articles in the same cluster.",
+        "Add or verify authoritative external citations before publication.",
+        "Fill missing metadata fields: externalCitations, featuredImagePrompt, seoDescription, seoTitle",
+        "Shorten dense paragraphs and reduce average sentence length."
+      ]
+    },
+    {
+      "slug": "how-seo-compounds-like-investing",
+      "title": "How SEO Compounds Like Investing",
+      "status": "draft",
+      "priority": "high",
+      "reasons": [
+        "low internal linking",
+        "metadata incomplete",
+        "missing or thin FAQ schema",
+        "no external citations"
+      ],
+      "recommendedActions": [
+        "Add at least three FAQ entries and mirror them in the body FAQ section.",
+        "Add internal links to pillar/supporting articles in the same cluster.",
+        "Add or verify authoritative external citations before publication.",
+        "Fill missing metadata fields: externalCitations, featuredImagePrompt, seoDescription, seoTitle"
+      ]
+    },
+    {
+      "slug": "lessons-learned-building-4scrn",
+      "title": "Lessons Learned Building 4SCRN",
+      "status": "draft",
+      "priority": "high",
+      "reasons": [
+        "low internal linking",
+        "metadata incomplete",
+        "missing or thin FAQ schema",
+        "no external citations"
+      ],
+      "recommendedActions": [
+        "Add at least three FAQ entries and mirror them in the body FAQ section.",
+        "Add internal links to pillar/supporting articles in the same cluster.",
+        "Add or verify authoritative external citations before publication.",
+        "Fill missing metadata fields: externalCitations, featuredImagePrompt, seoDescription, seoTitle"
+      ]
+    },
+    {
+      "slug": "the-future-of-autonomous-businesses",
+      "title": "The Future of Autonomous Businesses",
+      "status": "draft",
+      "priority": "high",
+      "reasons": [
+        "low internal linking",
+        "metadata incomplete",
+        "missing or thin FAQ schema",
+        "no external citations",
+        "poor readability"
+      ],
+      "recommendedActions": [
+        "Add at least three FAQ entries and mirror them in the body FAQ section.",
+        "Add internal links to pillar/supporting articles in the same cluster.",
+        "Add or verify authoritative external citations before publication.",
+        "Fill missing metadata fields: externalCitations, featuredImagePrompt, seoDescription, seoTitle",
+        "Shorten dense paragraphs and reduce average sentence length."
+      ]
+    },
+    {
+      "slug": "the-long-term-vision-behind-personaos",
+      "title": "The Long-Term Vision Behind PersonaOS",
+      "status": "draft",
+      "priority": "high",
+      "reasons": [
+        "low internal linking",
+        "metadata incomplete",
+        "missing or thin FAQ schema",
+        "no external citations",
+        "poor readability"
+      ],
+      "recommendedActions": [
+        "Add at least three FAQ entries and mirror them in the body FAQ section.",
+        "Add internal links to pillar/supporting articles in the same cluster.",
+        "Add or verify authoritative external citations before publication.",
+        "Fill missing metadata fields: externalCitations, featuredImagePrompt, seoDescription, seoTitle",
+        "Shorten dense paragraphs and reduce average sentence length."
+      ]
+    },
+    {
+      "slug": "why-every-founder-needs-an-ai-operating-system",
+      "title": "Why Every Founder Needs an AI Operating System",
+      "status": "draft",
+      "priority": "high",
+      "reasons": [
+        "low internal linking",
+        "metadata incomplete",
+        "missing or thin FAQ schema",
+        "no external citations",
+        "poor readability"
+      ],
+      "recommendedActions": [
+        "Add at least three FAQ entries and mirror them in the body FAQ section.",
+        "Add internal links to pillar/supporting articles in the same cluster.",
+        "Add or verify authoritative external citations before publication.",
+        "Fill missing metadata fields: externalCitations, featuredImagePrompt, seoDescription, seoTitle",
+        "Shorten dense paragraphs and reduce average sentence length."
+      ]
+    },
+    {
+      "slug": "why-your-name-matters-more-than-your-company",
+      "title": "Why Your Name Matters More Than Your Company",
+      "status": "draft",
+      "priority": "high",
+      "reasons": [
+        "low internal linking",
+        "metadata incomplete",
+        "missing or thin FAQ schema",
+        "no external citations",
+        "poor readability"
+      ],
+      "recommendedActions": [
+        "Add at least three FAQ entries and mirror them in the body FAQ section.",
+        "Add internal links to pillar/supporting articles in the same cluster.",
+        "Add or verify authoritative external citations before publication.",
+        "Fill missing metadata fields: externalCitations, featuredImagePrompt, seoDescription, seoTitle",
+        "Shorten dense paragraphs and reduce average sentence length."
+      ]
+    }
+  ]
+}

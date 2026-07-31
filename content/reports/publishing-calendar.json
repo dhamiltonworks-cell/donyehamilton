@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-30",
+  "weekly": [
+    {
+      "week": 1,
+      "cadence": "weekly",
+      "action": "next_article",
+      "title": "What Is 4SCRN? A Practical Guide to One-Screen Multitasking",
+      "category": "4SCRN",
+      "cluster": "4SCRN",
+      "priority": "high",
+      "seasonalRelevance": "evergreen",
+      "estimatedEffort": "high",
+      "status": "planned_for_review"
+    },
+    {
+      "week": 2,
+      "cadence": "weekly",
+      "action": "next_pillar_page",
+      "title": "4SCRN pillar page",
+      "category": "4SCRN",
+      "cluster": "4SCRN",
+      "priority": "high",
+      "seasonalRelevance": "evergreen",
+      "estimatedEffort": "high",
+      "status": "planned_for_review"
+    },
+    {
+      "week": 3,
+      "cadence": "weekly",
+      "action": "article_update",
+      "title": "Lessons Learned Building 4SCRN",
+      "category": "4SCRN",
+      "cluster": "4SCRN",
+      "priority": "medium",
+      "seasonalRelevance": "evergreen",
+      "estimatedEffort": "low",
+      "status": "planned_for_review"
+    },
+    {
+      "week": 4,
+      "cadence": "weekly",
+      "action": "evergreen_opportunity",
+      "title": "What Is 4SCRN? A Practical Guide to One-Screen Multitasking",
+      "category": "4SCRN",
+      "cluster": "4SCRN",
+      "priority": "medium",
+      "seasonalRelevance": "evergreen",
+      "estimatedEffort": "medium",
+      "status": "planned_for_review"
+    },
+    {
+      "week": 5,
+      "cadence": "weekly",
+      "action": "seasonal_opportunity",
+      "title": "Founder operating system planning guide",
+      "category": "Business Systems",
+      "cluster": "Business Systems",
+      "priority": "medium",
+      "seasonalRelevance": "seasonal",
+      "estimatedEffort": "medium",
+      "status": "planned_for_review"
+    }
+  ],
+  "monthly": [
+    {
+      "month": "Month 1",
+      "cadence": "monthly",
+      "focus": "Strengthen active draft cluster",
+      "plannedItems": [
+        "What Is 4SCRN? A Practical Guide to One-Screen Multitasking",
+        "4SCRN pillar page",
+        "Lessons Learned Building 4SCRN"
+      ],
+      "filters": {
+        "priority": "high",
+        "seasonalRelevance": "evergreen"
+      }
+    },
+    {
+      "month": "Month 2",
+      "cadence": "monthly",
+      "focus": "Build product/founder supporting content",
+      "plannedItems": [
+        "Lessons Learned Building 4SCRN",
+        "What Is 4SCRN? A Practical Guide to One-Screen Multitasking",
+        "Founder operating system planning guide"
+      ],
+      "filters": {
+        "priority": "medium",
+        "seasonalRelevance": "mixed"
+      }
+    },
+    {
+      "month": "Month 3",
+      "cadence": "monthly",
+      "focus": "Refresh and interlink approved drafts",
+      "plannedItems": [
+        "Founder operating system planning guide"
+      ],
+      "filters": {
+        "priority": "medium",
+        "seasonalRelevance": "mixed"
+      }
+    }
+  ],
+  "quarterlyRoadmap": [
+    {
+      "quarter": "Q1",
+      "objective": "Approve and publish first pillar/supporting cluster",
+      "clusters": [
+        "4SCRN",
+        "AI",
+        "Business Systems"
+      ],
+      "outputGoal": "1 pillar, 3 supporting articles, 1 refresh pass"
+    },
+    {
+      "quarter": "Q2",
+      "objective": "Expand product and founder authority coverage",
+      "clusters": [
+        "Personal Branding",
+        "SEO"
+      ],
+      "outputGoal": "2 pillars, 6 supporting articles, refreshed metadata"
+    },
+    {
+      "quarter": "Q3",
+      "objective": "Use Search Console data once available",
+      "clusters": [
+        "4SCRN",
+        "AI",
+        "Business Systems",
+        "Personal Branding",
+        "SEO"
+      ],
+      "outputGoal": "Optimization backlog from live impressions/clicks/CTR/position"
+    },
+    {
+      "quarter": "Q4",
+      "objective": "Consolidate evergreen library and prepare annual refresh",
+      "clusters": [
+        "4SCRN",
+        "AI",
+        "Business Systems",
+        "Personal Branding",
+        "SEO"
+      ],
+      "outputGoal": "Content pruning, internal link audit, annual update roadmap"
+    }
+  ],
+  "filters": {
+    "categories": [
+      "4SCRN",
+      "AI",
+      "Business Systems",
+      "Marketing",
+      "Personal Branding",
+      "SEO"
+    ],
+    "clusters": [
+      "4SCRN",
+      "AI",
+      "Business Systems",
+      "Personal Branding",
+      "SEO"
+    ],
+    "priorities": [
+      "high",
+      "medium",
+      "low"
+    ],
+    "seasonalRelevance": [
+      "evergreen",
+      "seasonal",
+      "mixed"
+    ]
+  }
+}

@@ -1,0 +1,1042 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-30",
+  "graph": {
+    "nodes": [
+      {
+        "id": "article:building-authority-online",
+        "label": "Building Authority Online",
+        "type": "article",
+        "status": "draft",
+        "role": "supporting",
+        "cluster": "Personal Branding"
+      },
+      {
+        "id": "article:building-systems-instead-of-working-harder",
+        "label": "Building Systems Instead of Working Harder",
+        "type": "article",
+        "status": "draft",
+        "role": "supporting",
+        "cluster": "Business Systems"
+      },
+      {
+        "id": "article:how-ai-is-changing-personal-branding",
+        "label": "How AI Is Changing Personal Branding",
+        "type": "article",
+        "status": "draft",
+        "role": "pillar",
+        "cluster": "Personal Branding"
+      },
+      {
+        "id": "article:how-i-built-hermes",
+        "label": "How I Built Hermes",
+        "type": "article",
+        "status": "draft",
+        "role": "supporting",
+        "cluster": "AI"
+      },
+      {
+        "id": "article:how-seo-compounds-like-investing",
+        "label": "How SEO Compounds Like Investing",
+        "type": "article",
+        "status": "draft",
+        "role": "supporting",
+        "cluster": "SEO"
+      },
+      {
+        "id": "article:lessons-learned-building-4scrn",
+        "label": "Lessons Learned Building 4SCRN",
+        "type": "article",
+        "status": "draft",
+        "role": "supporting",
+        "cluster": "4SCRN"
+      },
+      {
+        "id": "article:the-future-of-autonomous-businesses",
+        "label": "The Future of Autonomous Businesses",
+        "type": "article",
+        "status": "draft",
+        "role": "supporting",
+        "cluster": "Business Systems"
+      },
+      {
+        "id": "article:the-long-term-vision-behind-personaos",
+        "label": "The Long-Term Vision Behind PersonaOS",
+        "type": "article",
+        "status": "draft",
+        "role": "supporting",
+        "cluster": "AI"
+      },
+      {
+        "id": "article:why-every-founder-needs-an-ai-operating-system",
+        "label": "Why Every Founder Needs an AI Operating System",
+        "type": "article",
+        "status": "draft",
+        "role": "supporting",
+        "cluster": "AI"
+      },
+      {
+        "id": "article:why-your-name-matters-more-than-your-company",
+        "label": "Why Your Name Matters More Than Your Company",
+        "type": "article",
+        "status": "draft",
+        "role": "supporting",
+        "cluster": "Personal Branding"
+      },
+      {
+        "id": "category:4scrn",
+        "label": "4SCRN",
+        "type": "category"
+      },
+      {
+        "id": "category:ai",
+        "label": "AI",
+        "type": "category"
+      },
+      {
+        "id": "category:business-systems",
+        "label": "Business Systems",
+        "type": "category"
+      },
+      {
+        "id": "category:marketing",
+        "label": "Marketing",
+        "type": "category"
+      },
+      {
+        "id": "category:personal-branding",
+        "label": "Personal Branding",
+        "type": "category"
+      },
+      {
+        "id": "category:seo",
+        "label": "SEO",
+        "type": "category"
+      },
+      {
+        "id": "cluster:4scrn",
+        "label": "4SCRN",
+        "type": "cluster"
+      },
+      {
+        "id": "cluster:ai",
+        "label": "AI",
+        "type": "cluster"
+      },
+      {
+        "id": "cluster:business-systems",
+        "label": "Business Systems",
+        "type": "cluster"
+      },
+      {
+        "id": "cluster:personal-branding",
+        "label": "Personal Branding",
+        "type": "cluster"
+      },
+      {
+        "id": "cluster:seo",
+        "label": "SEO",
+        "type": "cluster"
+      },
+      {
+        "id": "keyword:4scrn",
+        "label": "4SCRN",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:agent-workflows",
+        "label": "agent workflows",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:ai-automation",
+        "label": "AI automation",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:ai-content-strategy",
+        "label": "AI content strategy",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:ai-for-founders",
+        "label": "AI for founders",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:ai-operating-system",
+        "label": "AI operating system",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:ai-operating-system-for-founders",
+        "label": "AI operating system for founders",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:ai-operations",
+        "label": "AI operations",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:ai-personal-branding",
+        "label": "AI personal branding",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:ai-systems",
+        "label": "AI systems",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:automation-systems",
+        "label": "automation systems",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:autonomous-business",
+        "label": "autonomous business",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:building-authority-online",
+        "label": "building authority online",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:building-systems",
+        "label": "building systems",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:business-automation",
+        "label": "business automation",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:business-operating-system",
+        "label": "business operating system",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:business-systems",
+        "label": "business systems",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:company-brand",
+        "label": "company brand",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:content-strategy",
+        "label": "content strategy",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:desktop-productivity",
+        "label": "desktop productivity",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:digital-identity",
+        "label": "digital identity",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:entrepreneurship",
+        "label": "entrepreneurship",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:founder-automation",
+        "label": "founder automation",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:founder-brand",
+        "label": "founder brand",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:founder-credibility",
+        "label": "founder credibility",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:founder-personal-brand",
+        "label": "founder personal brand",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:founder-productivity",
+        "label": "founder productivity",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:founder-systems",
+        "label": "founder systems",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:hermes-ai",
+        "label": "Hermes AI",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:long-term-marketing",
+        "label": "long term marketing",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:operational-leverage",
+        "label": "operational leverage",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:personal-ai-operating-system",
+        "label": "personal AI operating system",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:personal-brand",
+        "label": "personal brand",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:personal-brand-strategy",
+        "label": "personal brand strategy",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:personal-branding-with-ai",
+        "label": "personal branding with AI",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:personaos",
+        "label": "PersonaOS",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:product-building",
+        "label": "product building",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:search-engine-optimization",
+        "label": "search engine optimization",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:seo-compounding",
+        "label": "SEO compounding",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:startup-lessons",
+        "label": "startup lessons",
+        "type": "keyword"
+      },
+      {
+        "id": "keyword:thought-leadership-ai",
+        "label": "thought leadership AI",
+        "type": "keyword"
+      }
+    ],
+    "edges": [
+      {
+        "source": "article:building-authority-online",
+        "target": "category:marketing",
+        "relationship": "belongs_to_category"
+      },
+      {
+        "source": "article:building-authority-online",
+        "target": "cluster:personal-branding",
+        "relationship": "belongs_to_cluster"
+      },
+      {
+        "source": "article:building-authority-online",
+        "target": "keyword:building-authority-online",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:building-authority-online",
+        "target": "keyword:content-strategy",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:building-authority-online",
+        "target": "keyword:founder-credibility",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:building-authority-online",
+        "target": "keyword:personal-brand",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:building-systems-instead-of-working-harder",
+        "target": "category:business-systems",
+        "relationship": "belongs_to_category"
+      },
+      {
+        "source": "article:building-systems-instead-of-working-harder",
+        "target": "cluster:business-systems",
+        "relationship": "belongs_to_cluster"
+      },
+      {
+        "source": "article:building-systems-instead-of-working-harder",
+        "target": "keyword:building-systems",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:building-systems-instead-of-working-harder",
+        "target": "keyword:business-systems",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:building-systems-instead-of-working-harder",
+        "target": "keyword:founder-productivity",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:building-systems-instead-of-working-harder",
+        "target": "keyword:operational-leverage",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "cluster:personal-branding",
+        "relationship": "anchors_cluster"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "category:personal-branding",
+        "relationship": "belongs_to_category"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "cluster:personal-branding",
+        "relationship": "belongs_to_cluster"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "article:building-authority-online",
+        "relationship": "links_to",
+        "label": "Building Authority Online"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "article:how-seo-compounds-like-investing",
+        "relationship": "links_to",
+        "label": "How SEO Compounds Like Investing"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "article:the-long-term-vision-behind-personaos",
+        "relationship": "links_to",
+        "label": "The Long-Term Vision Behind PersonaOS"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "article:why-every-founder-needs-an-ai-operating-system",
+        "relationship": "links_to",
+        "label": "Why Every Founder Needs an AI Operating System"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "article:why-your-name-matters-more-than-your-company",
+        "relationship": "links_to",
+        "label": "Why Your Name Matters More Than Your Company"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "keyword:ai-content-strategy",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "keyword:ai-for-founders",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "keyword:ai-personal-branding",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "keyword:building-authority-online",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "keyword:founder-personal-brand",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "keyword:personal-brand-strategy",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "keyword:personal-branding-with-ai",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-ai-is-changing-personal-branding",
+        "target": "keyword:thought-leadership-ai",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-i-built-hermes",
+        "target": "category:ai",
+        "relationship": "belongs_to_category"
+      },
+      {
+        "source": "article:how-i-built-hermes",
+        "target": "cluster:ai",
+        "relationship": "belongs_to_cluster"
+      },
+      {
+        "source": "article:how-i-built-hermes",
+        "target": "keyword:agent-workflows",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-i-built-hermes",
+        "target": "keyword:ai-operating-system",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-i-built-hermes",
+        "target": "keyword:automation-systems",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-i-built-hermes",
+        "target": "keyword:hermes-ai",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-seo-compounds-like-investing",
+        "target": "category:seo",
+        "relationship": "belongs_to_category"
+      },
+      {
+        "source": "article:how-seo-compounds-like-investing",
+        "target": "cluster:seo",
+        "relationship": "belongs_to_cluster"
+      },
+      {
+        "source": "article:how-seo-compounds-like-investing",
+        "target": "keyword:content-strategy",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-seo-compounds-like-investing",
+        "target": "keyword:long-term-marketing",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-seo-compounds-like-investing",
+        "target": "keyword:search-engine-optimization",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:how-seo-compounds-like-investing",
+        "target": "keyword:seo-compounding",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:lessons-learned-building-4scrn",
+        "target": "category:4scrn",
+        "relationship": "belongs_to_category"
+      },
+      {
+        "source": "article:lessons-learned-building-4scrn",
+        "target": "cluster:4scrn",
+        "relationship": "belongs_to_cluster"
+      },
+      {
+        "source": "article:lessons-learned-building-4scrn",
+        "target": "keyword:4scrn",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:lessons-learned-building-4scrn",
+        "target": "keyword:desktop-productivity",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:lessons-learned-building-4scrn",
+        "target": "keyword:product-building",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:lessons-learned-building-4scrn",
+        "target": "keyword:startup-lessons",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:the-future-of-autonomous-businesses",
+        "target": "category:business-systems",
+        "relationship": "belongs_to_category"
+      },
+      {
+        "source": "article:the-future-of-autonomous-businesses",
+        "target": "cluster:business-systems",
+        "relationship": "belongs_to_cluster"
+      },
+      {
+        "source": "article:the-future-of-autonomous-businesses",
+        "target": "keyword:ai-operations",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:the-future-of-autonomous-businesses",
+        "target": "keyword:autonomous-business",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:the-future-of-autonomous-businesses",
+        "target": "keyword:business-automation",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:the-future-of-autonomous-businesses",
+        "target": "keyword:founder-systems",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:the-long-term-vision-behind-personaos",
+        "target": "category:ai",
+        "relationship": "belongs_to_category"
+      },
+      {
+        "source": "article:the-long-term-vision-behind-personaos",
+        "target": "cluster:ai",
+        "relationship": "belongs_to_cluster"
+      },
+      {
+        "source": "article:the-long-term-vision-behind-personaos",
+        "target": "keyword:ai-automation",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:the-long-term-vision-behind-personaos",
+        "target": "keyword:digital-identity",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:the-long-term-vision-behind-personaos",
+        "target": "keyword:personal-ai-operating-system",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:the-long-term-vision-behind-personaos",
+        "target": "keyword:personaos",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:why-every-founder-needs-an-ai-operating-system",
+        "target": "category:ai",
+        "relationship": "belongs_to_category"
+      },
+      {
+        "source": "article:why-every-founder-needs-an-ai-operating-system",
+        "target": "cluster:ai",
+        "relationship": "belongs_to_cluster"
+      },
+      {
+        "source": "article:why-every-founder-needs-an-ai-operating-system",
+        "target": "keyword:ai-operating-system-for-founders",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:why-every-founder-needs-an-ai-operating-system",
+        "target": "keyword:ai-systems",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:why-every-founder-needs-an-ai-operating-system",
+        "target": "keyword:business-operating-system",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:why-every-founder-needs-an-ai-operating-system",
+        "target": "keyword:founder-automation",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:why-your-name-matters-more-than-your-company",
+        "target": "category:personal-branding",
+        "relationship": "belongs_to_category"
+      },
+      {
+        "source": "article:why-your-name-matters-more-than-your-company",
+        "target": "cluster:personal-branding",
+        "relationship": "belongs_to_cluster"
+      },
+      {
+        "source": "article:why-your-name-matters-more-than-your-company",
+        "target": "keyword:company-brand",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:why-your-name-matters-more-than-your-company",
+        "target": "keyword:entrepreneurship",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:why-your-name-matters-more-than-your-company",
+        "target": "keyword:founder-brand",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "article:why-your-name-matters-more-than-your-company",
+        "target": "keyword:personal-brand-strategy",
+        "relationship": "targets_keyword"
+      },
+      {
+        "source": "keyword:4scrn",
+        "target": "cluster:4scrn",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:agent-workflows",
+        "target": "cluster:ai",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:ai-automation",
+        "target": "cluster:ai",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:ai-content-strategy",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:ai-for-founders",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:ai-operating-system-for-founders",
+        "target": "cluster:ai",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:ai-operating-system",
+        "target": "cluster:ai",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:ai-operations",
+        "target": "cluster:business-systems",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:ai-personal-branding",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:ai-systems",
+        "target": "cluster:ai",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:automation-systems",
+        "target": "cluster:ai",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:autonomous-business",
+        "target": "cluster:business-systems",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:building-authority-online",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:building-authority-online",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:building-systems",
+        "target": "cluster:business-systems",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:business-automation",
+        "target": "cluster:business-systems",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:business-operating-system",
+        "target": "cluster:ai",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:business-systems",
+        "target": "cluster:business-systems",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:company-brand",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:content-strategy",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:content-strategy",
+        "target": "cluster:seo",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:desktop-productivity",
+        "target": "cluster:4scrn",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:digital-identity",
+        "target": "cluster:ai",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:entrepreneurship",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:founder-automation",
+        "target": "cluster:ai",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:founder-brand",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:founder-credibility",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:founder-personal-brand",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:founder-productivity",
+        "target": "cluster:business-systems",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:founder-systems",
+        "target": "cluster:business-systems",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:hermes-ai",
+        "target": "cluster:ai",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:long-term-marketing",
+        "target": "cluster:seo",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:operational-leverage",
+        "target": "cluster:business-systems",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:personal-ai-operating-system",
+        "target": "cluster:ai",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:personal-brand-strategy",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:personal-brand-strategy",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:personal-brand",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:personal-branding-with-ai",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:personaos",
+        "target": "cluster:ai",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:product-building",
+        "target": "cluster:4scrn",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:search-engine-optimization",
+        "target": "cluster:seo",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:seo-compounding",
+        "target": "cluster:seo",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:startup-lessons",
+        "target": "cluster:4scrn",
+        "relationship": "supports_cluster"
+      },
+      {
+        "source": "keyword:thought-leadership-ai",
+        "target": "cluster:personal-branding",
+        "relationship": "supports_cluster"
+      }
+    ]
+  },
+  "orphanContent": [],
+  "weakClusters": [
+    {
+      "cluster": "4SCRN",
+      "articleCount": 1,
+      "pillarCount": 0,
+      "supportingCount": 1,
+      "reason": "missing pillar page"
+    },
+    {
+      "cluster": "AI",
+      "articleCount": 3,
+      "pillarCount": 0,
+      "supportingCount": 3,
+      "reason": "missing pillar page"
+    },
+    {
+      "cluster": "Business Systems",
+      "articleCount": 2,
+      "pillarCount": 0,
+      "supportingCount": 2,
+      "reason": "missing pillar page"
+    },
+    {
+      "cluster": "SEO",
+      "articleCount": 1,
+      "pillarCount": 0,
+      "supportingCount": 1,
+      "reason": "missing pillar page"
+    }
+  ],
+  "duplicateTopics": [],
+  "overlappingArticles": [
+    {
+      "articles": [
+        "how-i-built-hermes",
+        "the-long-term-vision-behind-personaos"
+      ],
+      "sharedKeywords": [],
+      "cluster": "AI"
+    },
+    {
+      "articles": [
+        "how-i-built-hermes",
+        "why-every-founder-needs-an-ai-operating-system"
+      ],
+      "sharedKeywords": [],
+      "cluster": "AI"
+    },
+    {
+      "articles": [
+        "the-long-term-vision-behind-personaos",
+        "why-every-founder-needs-an-ai-operating-system"
+      ],
+      "sharedKeywords": [],
+      "cluster": "AI"
+    },
+    {
+      "articles": [
+        "building-systems-instead-of-working-harder",
+        "the-future-of-autonomous-businesses"
+      ],
+      "sharedKeywords": [],
+      "cluster": "Business Systems"
+    },
+    {
+      "articles": [
+        "how-ai-is-changing-personal-branding",
+        "why-your-name-matters-more-than-your-company"
+      ],
+      "sharedKeywords": [
+        "personal brand strategy"
+      ],
+      "cluster": "Personal Branding"
+    }
+  ],
+  "missingSupportingArticles": [
+    {
+      "title": "What Is 4SCRN? A Practical Guide to One-Screen Multitasking",
+      "slug": "what-is-4scrn",
+      "cluster": "4SCRN",
+      "category": "4SCRN",
+      "keywords": [
+        "desktop productivity",
+        "multitasking workspace",
+        "what is 4SCRN"
+      ],
+      "type": "pillar",
+      "reason": "Planned pillar content is not in draft or published inventory."
+    },
+    {
+      "title": "AI Content Workflow for Founders",
+      "slug": "ai-content-workflow-for-founders",
+      "cluster": "AI",
+      "category": "AI",
+      "keywords": [
+        "AI content workflow",
+        "AI for founders",
+        "content operations"
+      ],
+      "type": "supporting",
+      "reason": "Planned supporting content is not in draft or published inventory."
+    },
+    {
+      "title": "Founder Website SEO: Building a Source of Record",
+      "slug": "founder-website-seo-source-of-record",
+      "cluster": "SEO",
+      "category": "SEO",
+      "keywords": [
+        "founder website SEO",
+        "source of record",
+        "personal brand SEO"
+      ],
+      "type": "supporting",
+      "reason": "Planned supporting content is not in draft or published inventory."
+    }
+  ]
+}

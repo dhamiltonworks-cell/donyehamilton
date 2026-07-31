@@ -1,0 +1,1224 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-30",
+  "summary": {
+    "totalArticles": 10,
+    "drafts": 10,
+    "published": 0,
+    "pillarPages": 1,
+    "supportingArticles": 9,
+    "clusters": [
+      "4SCRN",
+      "AI",
+      "Business Systems",
+      "Personal Branding",
+      "SEO"
+    ]
+  },
+  "articles": [
+    {
+      "title": "Lessons Learned Building 4SCRN",
+      "slug": "lessons-learned-building-4scrn",
+      "status": "draft",
+      "publishDate": "2026-07-30",
+      "lastUpdated": "2026-07-30",
+      "category": "4SCRN",
+      "cluster": "4SCRN",
+      "contentRole": "supporting",
+      "keywords": [
+        "4SCRN",
+        "desktop productivity",
+        "product building",
+        "startup lessons"
+      ],
+      "tags": [
+        "4SCRN",
+        "Founder Journey",
+        "Product Building"
+      ],
+      "internalLinks": [
+        {
+          "label": "Articles",
+          "url": "/articles"
+        }
+      ],
+      "externalCitations": [],
+      "schema": {
+        "articleType": "Article",
+        "faq": [
+          {
+            "question": "Is this article published yet?",
+            "answer": "No. This file is a review draft and should not be published until founder approval."
+          },
+          {
+            "question": "What is the goal of this article?",
+            "answer": "The goal is to build long-term search authority while staying accurate to Donye Hamilton's approved brand and product facts."
+          }
+        ]
+      },
+      "featured": false,
+      "draft": true,
+      "wordCount": 612,
+      "readability": {
+        "fleschReadingEase": 55.1,
+        "averageSentenceWords": 14.6,
+        "level": "moderate"
+      },
+      "metadataCompleteness": {
+        "complete": 18,
+        "total": 22,
+        "ratio": 0.82,
+        "missing": [
+          "externalCitations",
+          "featuredImagePrompt",
+          "seoDescription",
+          "seoTitle"
+        ]
+      },
+      "media": {
+        "featuredImage": "/social-preview.svg",
+        "featuredImageAlt": "Lessons Learned Building 4SCRN",
+        "featuredImagePrompt": ""
+      },
+      "featuredImage": "/social-preview.svg",
+      "featuredImageAlt": "Lessons Learned Building 4SCRN",
+      "featuredImagePrompt": "",
+      "keywordCoverage": {
+        "present": [
+          "4SCRN"
+        ],
+        "missing": [
+          "desktop productivity",
+          "product building",
+          "startup lessons"
+        ]
+      },
+      "daysSinceUpdated": 0,
+      "founderReview": {
+        "executiveSummary": "Lessons Learned Building 4SCRN is a supporting draft in the 4SCRN cluster. It targets 4SCRN and should strengthen Donye Hamilton's founder-led source of record before publication.",
+        "targetAudience": "4SCRN users, productivity-focused professionals, sports fans, traders, builders, and researchers.",
+        "searchIntent": "informational research and founder-led analysis",
+        "primaryKeyword": "4SCRN",
+        "secondaryKeywords": [
+          "desktop productivity",
+          "product building",
+          "startup lessons"
+        ],
+        "whyThisArticleMatters": "Lessons Learned Building 4SCRN supports the 4SCRN cluster and gives future articles a clear page to reference for related topics.",
+        "suggestedImprovements": [
+          "Add at least three FAQ items and keep FAQ schema aligned with the body FAQ.",
+          "Add authoritative external citations or mark citation needs before publishing.",
+          "Add more internal links to related drafts or planned supporting articles."
+        ],
+        "personalStoriesToAdd": [
+          "Add a specific founder moment, customer conversation, or product decision that proves the lesson.",
+          "Add one short quote in Donye's own words if this topic connects to Abraxas Innovations, 4SCRN, Hermes, or PersonaOS."
+        ],
+        "founderExperienceOpportunities": [
+          "Explain how this topic connects to Donye's current building work in 4SCRN.",
+          "Clarify what is shipped, what is planned, and what is only a future concept before publication."
+        ],
+        "factualClaimsToVerify": [
+          "This article should feel like it came from a founder who is actively building, not from a generic content calendar. The goal is to explain the idea clearly, connect it to real work, and avoid pretending that every lesson is already finished.",
+          "The internet is getting louder. More people are using AI to write, post, summarize, and automate. That creates more content, but not always more trust. The opportunity is not to publish more noise. The opportunity is to build a source of record that people can come back to when they want clear thinking, practical systems, and an honest view of what is being built.",
+          "For a founder, that matters because attention by itself is weak. Trust is stronger. A useful article can keep working after the day it is published. It can answer questions, explain a product decision, show how a system was built, or make the founder's thinking easier to understand.",
+          "The core idea is simple: durable content should make the work easier to understand.",
+          "That means every article should do at least one of these jobs:",
+          "This article should not overclaim. If a fact depends on 4SCRN, Abraxas Innovations, Hermes, or PersonaOS, it should use approved language and avoid turning internal ideas into public promises before they are ready.",
+          "A useful framework for this topic:",
+          "2. Name why the old approach is not enough."
+        ]
+      },
+      "sourcePath": "content/articles/drafts/lessons-learned-building-4scrn.mdx"
+    },
+    {
+      "title": "How I Built Hermes",
+      "slug": "how-i-built-hermes",
+      "status": "draft",
+      "publishDate": "2026-07-30",
+      "lastUpdated": "2026-07-30",
+      "category": "AI",
+      "cluster": "AI",
+      "contentRole": "supporting",
+      "keywords": [
+        "agent workflows",
+        "AI operating system",
+        "automation systems",
+        "Hermes AI"
+      ],
+      "tags": [
+        "AI",
+        "Automation",
+        "Hermes"
+      ],
+      "internalLinks": [
+        {
+          "label": "Articles",
+          "url": "/articles"
+        }
+      ],
+      "externalCitations": [],
+      "schema": {
+        "articleType": "Article",
+        "faq": [
+          {
+            "question": "Is this article published yet?",
+            "answer": "No. This file is a review draft and should not be published until founder approval."
+          },
+          {
+            "question": "What is the goal of this article?",
+            "answer": "The goal is to build long-term search authority while staying accurate to Donye Hamilton's approved brand and product facts."
+          }
+        ]
+      },
+      "featured": false,
+      "draft": true,
+      "wordCount": 610,
+      "readability": {
+        "fleschReadingEase": 53.7,
+        "averageSentenceWords": 14.5,
+        "level": "moderate"
+      },
+      "metadataCompleteness": {
+        "complete": 18,
+        "total": 22,
+        "ratio": 0.82,
+        "missing": [
+          "externalCitations",
+          "featuredImagePrompt",
+          "seoDescription",
+          "seoTitle"
+        ]
+      },
+      "media": {
+        "featuredImage": "/social-preview.svg",
+        "featuredImageAlt": "How I Built Hermes",
+        "featuredImagePrompt": ""
+      },
+      "featuredImage": "/social-preview.svg",
+      "featuredImageAlt": "How I Built Hermes",
+      "featuredImagePrompt": "",
+      "keywordCoverage": {
+        "present": [
+          "AI operating system"
+        ],
+        "missing": [
+          "agent workflows",
+          "automation systems",
+          "Hermes AI"
+        ]
+      },
+      "daysSinceUpdated": 0,
+      "founderReview": {
+        "executiveSummary": "How I Built Hermes is a supporting draft in the AI cluster. It targets agent workflows and should strengthen Donye Hamilton's founder-led source of record before publication.",
+        "targetAudience": "Founders, operators, builders, and professionals trying to use AI without losing trust or control.",
+        "searchIntent": "informational how-to and strategic guidance",
+        "primaryKeyword": "agent workflows",
+        "secondaryKeywords": [
+          "AI operating system",
+          "automation systems",
+          "Hermes AI"
+        ],
+        "whyThisArticleMatters": "How I Built Hermes supports the AI cluster and gives future articles a clear page to reference for related topics.",
+        "suggestedImprovements": [
+          "Add at least three FAQ items and keep FAQ schema aligned with the body FAQ.",
+          "Add authoritative external citations or mark citation needs before publishing.",
+          "Add more internal links to related drafts or planned supporting articles.",
+          "Shorten sentences and simplify dense sections before publication."
+        ],
+        "personalStoriesToAdd": [
+          "Add a specific founder moment, customer conversation, or product decision that proves the lesson.",
+          "Add one short quote in Donye's own words if this topic connects to Abraxas Innovations, 4SCRN, Hermes, or PersonaOS."
+        ],
+        "founderExperienceOpportunities": [
+          "Explain how this topic connects to Donye's current building work in AI.",
+          "Clarify what is shipped, what is planned, and what is only a future concept before publication."
+        ],
+        "factualClaimsToVerify": [
+          "This article should feel like it came from a founder who is actively building, not from a generic content calendar. The goal is to explain the idea clearly, connect it to real work, and avoid pretending that every lesson is already finished.",
+          "The internet is getting louder. More people are using AI to write, post, summarize, and automate. That creates more content, but not always more trust. The opportunity is not to publish more noise. The opportunity is to build a source of record that people can come back to when they want clear thinking, practical systems, and an honest view of what is being built.",
+          "For a founder, that matters because attention by itself is weak. Trust is stronger. A useful article can keep working after the day it is published. It can answer questions, explain a product decision, show how a system was built, or make the founder's thinking easier to understand.",
+          "The core idea is simple: durable content should make the work easier to understand.",
+          "That means every article should do at least one of these jobs:",
+          "This article should not overclaim. If a fact depends on 4SCRN, Abraxas Innovations, Hermes, or PersonaOS, it should use approved language and avoid turning internal ideas into public promises before they are ready.",
+          "A useful framework for this topic:",
+          "2. Name why the old approach is not enough."
+        ]
+      },
+      "sourcePath": "content/articles/drafts/how-i-built-hermes.mdx"
+    },
+    {
+      "title": "The Long-Term Vision Behind PersonaOS",
+      "slug": "the-long-term-vision-behind-personaos",
+      "status": "draft",
+      "publishDate": "2026-07-30",
+      "lastUpdated": "2026-07-30",
+      "category": "AI",
+      "cluster": "AI",
+      "contentRole": "supporting",
+      "keywords": [
+        "AI automation",
+        "digital identity",
+        "personal AI operating system",
+        "PersonaOS"
+      ],
+      "tags": [
+        "AI",
+        "Automation",
+        "PersonaOS"
+      ],
+      "internalLinks": [
+        {
+          "label": "Articles",
+          "url": "/articles"
+        }
+      ],
+      "externalCitations": [],
+      "schema": {
+        "articleType": "Article",
+        "faq": [
+          {
+            "question": "Is this article published yet?",
+            "answer": "No. This file is a review draft and should not be published until founder approval."
+          },
+          {
+            "question": "What is the goal of this article?",
+            "answer": "The goal is to build long-term search authority while staying accurate to Donye Hamilton's approved brand and product facts."
+          }
+        ]
+      },
+      "featured": false,
+      "draft": true,
+      "wordCount": 612,
+      "readability": {
+        "fleschReadingEase": 53.5,
+        "averageSentenceWords": 14.6,
+        "level": "moderate"
+      },
+      "metadataCompleteness": {
+        "complete": 18,
+        "total": 22,
+        "ratio": 0.82,
+        "missing": [
+          "externalCitations",
+          "featuredImagePrompt",
+          "seoDescription",
+          "seoTitle"
+        ]
+      },
+      "media": {
+        "featuredImage": "/social-preview.svg",
+        "featuredImageAlt": "The Long-Term Vision Behind PersonaOS",
+        "featuredImagePrompt": ""
+      },
+      "featuredImage": "/social-preview.svg",
+      "featuredImageAlt": "The Long-Term Vision Behind PersonaOS",
+      "featuredImagePrompt": "",
+      "keywordCoverage": {
+        "present": [
+          "AI automation",
+          "PersonaOS"
+        ],
+        "missing": [
+          "digital identity",
+          "personal AI operating system"
+        ]
+      },
+      "daysSinceUpdated": 0,
+      "founderReview": {
+        "executiveSummary": "The Long-Term Vision Behind PersonaOS is a supporting draft in the AI cluster. It targets AI automation and should strengthen Donye Hamilton's founder-led source of record before publication.",
+        "targetAudience": "Founders, operators, builders, and professionals trying to use AI without losing trust or control.",
+        "searchIntent": "informational research and founder-led analysis",
+        "primaryKeyword": "AI automation",
+        "secondaryKeywords": [
+          "digital identity",
+          "personal AI operating system",
+          "PersonaOS"
+        ],
+        "whyThisArticleMatters": "The Long-Term Vision Behind PersonaOS supports the AI cluster and gives future articles a clear page to reference for related topics.",
+        "suggestedImprovements": [
+          "Add at least three FAQ items and keep FAQ schema aligned with the body FAQ.",
+          "Add authoritative external citations or mark citation needs before publishing.",
+          "Add more internal links to related drafts or planned supporting articles.",
+          "Shorten sentences and simplify dense sections before publication."
+        ],
+        "personalStoriesToAdd": [
+          "Add a specific founder moment, customer conversation, or product decision that proves the lesson.",
+          "Add one short quote in Donye's own words if this topic connects to Abraxas Innovations, 4SCRN, Hermes, or PersonaOS."
+        ],
+        "founderExperienceOpportunities": [
+          "Explain how this topic connects to Donye's current building work in AI.",
+          "Clarify what is shipped, what is planned, and what is only a future concept before publication."
+        ],
+        "factualClaimsToVerify": [
+          "PersonaOS is the idea that a person’s knowledge, work, brand, and decisions can be organized into an intelligent operating layer.",
+          "This article should feel like it came from a founder who is actively building, not from a generic content calendar. The goal is to explain the idea clearly, connect it to real work, and avoid pretending that every lesson is already finished.",
+          "The internet is getting louder. More people are using AI to write, post, summarize, and automate. That creates more content, but not always more trust. The opportunity is not to publish more noise. The opportunity is to build a source of record that people can come back to when they want clear thinking, practical systems, and an honest view of what is being built.",
+          "For a founder, that matters because attention by itself is weak. Trust is stronger. A useful article can keep working after the day it is published. It can answer questions, explain a product decision, show how a system was built, or make the founder's thinking easier to understand.",
+          "The core idea is simple: durable content should make the work easier to understand.",
+          "That means every article should do at least one of these jobs:",
+          "This article should not overclaim. If a fact depends on 4SCRN, Abraxas Innovations, Hermes, or PersonaOS, it should use approved language and avoid turning internal ideas into public promises before they are ready.",
+          "A useful framework for this topic:"
+        ]
+      },
+      "sourcePath": "content/articles/drafts/the-long-term-vision-behind-personaos.mdx"
+    },
+    {
+      "title": "Why Every Founder Needs an AI Operating System",
+      "slug": "why-every-founder-needs-an-ai-operating-system",
+      "status": "draft",
+      "publishDate": "2026-07-30",
+      "lastUpdated": "2026-07-30",
+      "category": "AI",
+      "cluster": "AI",
+      "contentRole": "supporting",
+      "keywords": [
+        "AI operating system for founders",
+        "AI systems",
+        "business operating system",
+        "founder automation"
+      ],
+      "tags": [
+        "AI",
+        "Automation",
+        "Founder Systems"
+      ],
+      "internalLinks": [
+        {
+          "label": "Articles",
+          "url": "/articles"
+        }
+      ],
+      "externalCitations": [],
+      "schema": {
+        "articleType": "Article",
+        "faq": [
+          {
+            "question": "Is this article published yet?",
+            "answer": "No. This file is a review draft and should not be published until founder approval."
+          },
+          {
+            "question": "What is the goal of this article?",
+            "answer": "The goal is to build long-term search authority while staying accurate to Donye Hamilton's approved brand and product facts."
+          }
+        ]
+      },
+      "featured": false,
+      "draft": true,
+      "wordCount": 613,
+      "readability": {
+        "fleschReadingEase": 54.1,
+        "averageSentenceWords": 14.3,
+        "level": "moderate"
+      },
+      "metadataCompleteness": {
+        "complete": 18,
+        "total": 22,
+        "ratio": 0.82,
+        "missing": [
+          "externalCitations",
+          "featuredImagePrompt",
+          "seoDescription",
+          "seoTitle"
+        ]
+      },
+      "media": {
+        "featuredImage": "/social-preview.svg",
+        "featuredImageAlt": "Why Every Founder Needs an AI Operating System",
+        "featuredImagePrompt": ""
+      },
+      "featuredImage": "/social-preview.svg",
+      "featuredImageAlt": "Why Every Founder Needs an AI Operating System",
+      "featuredImagePrompt": "",
+      "keywordCoverage": {
+        "present": [],
+        "missing": [
+          "AI operating system for founders",
+          "AI systems",
+          "business operating system",
+          "founder automation"
+        ]
+      },
+      "daysSinceUpdated": 0,
+      "founderReview": {
+        "executiveSummary": "Why Every Founder Needs an AI Operating System is a supporting draft in the AI cluster. It targets AI operating system for founders and should strengthen Donye Hamilton's founder-led source of record before publication.",
+        "targetAudience": "Founders, operators, builders, and professionals trying to use AI without losing trust or control.",
+        "searchIntent": "informational reasoning and founder perspective",
+        "primaryKeyword": "AI operating system for founders",
+        "secondaryKeywords": [
+          "AI systems",
+          "business operating system",
+          "founder automation"
+        ],
+        "whyThisArticleMatters": "Why Every Founder Needs an AI Operating System supports the AI cluster and gives future articles a clear page to reference for related topics.",
+        "suggestedImprovements": [
+          "Add at least three FAQ items and keep FAQ schema aligned with the body FAQ.",
+          "Add authoritative external citations or mark citation needs before publishing.",
+          "Add more internal links to related drafts or planned supporting articles.",
+          "Shorten sentences and simplify dense sections before publication."
+        ],
+        "personalStoriesToAdd": [
+          "Add a specific founder moment, customer conversation, or product decision that proves the lesson.",
+          "Add one short quote in Donye's own words if this topic connects to Abraxas Innovations, 4SCRN, Hermes, or PersonaOS."
+        ],
+        "founderExperienceOpportunities": [
+          "Explain how this topic connects to Donye's current building work in AI.",
+          "Clarify what is shipped, what is planned, and what is only a future concept before publication."
+        ],
+        "factualClaimsToVerify": [
+          "Founders do not need more dashboards. They need an operating system that remembers context, watches the business, and turns signals into decisions.",
+          "This article should feel like it came from a founder who is actively building, not from a generic content calendar. The goal is to explain the idea clearly, connect it to real work, and avoid pretending that every lesson is already finished.",
+          "The internet is getting louder. More people are using AI to write, post, summarize, and automate. That creates more content, but not always more trust. The opportunity is not to publish more noise. The opportunity is to build a source of record that people can come back to when they want clear thinking, practical systems, and an honest view of what is being built.",
+          "For a founder, that matters because attention by itself is weak. Trust is stronger. A useful article can keep working after the day it is published. It can answer questions, explain a product decision, show how a system was built, or make the founder's thinking easier to understand.",
+          "The core idea is simple: durable content should make the work easier to understand.",
+          "That means every article should do at least one of these jobs:",
+          "This article should not overclaim. If a fact depends on 4SCRN, Abraxas Innovations, Hermes, or PersonaOS, it should use approved language and avoid turning internal ideas into public promises before they are ready.",
+          "A useful framework for this topic:"
+        ]
+      },
+      "sourcePath": "content/articles/drafts/why-every-founder-needs-an-ai-operating-system.mdx"
+    },
+    {
+      "title": "Building Systems Instead of Working Harder",
+      "slug": "building-systems-instead-of-working-harder",
+      "status": "draft",
+      "publishDate": "2026-07-30",
+      "lastUpdated": "2026-07-30",
+      "category": "Business Systems",
+      "cluster": "Business Systems",
+      "contentRole": "supporting",
+      "keywords": [
+        "building systems",
+        "business systems",
+        "founder productivity",
+        "operational leverage"
+      ],
+      "tags": [
+        "Founder Productivity",
+        "Operations",
+        "Systems"
+      ],
+      "internalLinks": [
+        {
+          "label": "Articles",
+          "url": "/articles"
+        }
+      ],
+      "externalCitations": [],
+      "schema": {
+        "articleType": "Article",
+        "faq": [
+          {
+            "question": "Is this article published yet?",
+            "answer": "No. This file is a review draft and should not be published until founder approval."
+          },
+          {
+            "question": "What is the goal of this article?",
+            "answer": "The goal is to build long-term search authority while staying accurate to Donye Hamilton's approved brand and product facts."
+          }
+        ]
+      },
+      "featured": false,
+      "draft": true,
+      "wordCount": 606,
+      "readability": {
+        "fleschReadingEase": 54.9,
+        "averageSentenceWords": 14.1,
+        "level": "moderate"
+      },
+      "metadataCompleteness": {
+        "complete": 18,
+        "total": 22,
+        "ratio": 0.82,
+        "missing": [
+          "externalCitations",
+          "featuredImagePrompt",
+          "seoDescription",
+          "seoTitle"
+        ]
+      },
+      "media": {
+        "featuredImage": "/social-preview.svg",
+        "featuredImageAlt": "Building Systems Instead of Working Harder",
+        "featuredImagePrompt": ""
+      },
+      "featuredImage": "/social-preview.svg",
+      "featuredImageAlt": "Building Systems Instead of Working Harder",
+      "featuredImagePrompt": "",
+      "keywordCoverage": {
+        "present": [
+          "building systems"
+        ],
+        "missing": [
+          "business systems",
+          "founder productivity",
+          "operational leverage"
+        ]
+      },
+      "daysSinceUpdated": 0,
+      "founderReview": {
+        "executiveSummary": "Building Systems Instead of Working Harder is a supporting draft in the Business Systems cluster. It targets building systems and should strengthen Donye Hamilton's founder-led source of record before publication.",
+        "targetAudience": "Readers interested in Donye Hamilton's founder journey, products, and practical technology principles.",
+        "searchIntent": "informational research and founder-led analysis",
+        "primaryKeyword": "building systems",
+        "secondaryKeywords": [
+          "business systems",
+          "founder productivity",
+          "operational leverage"
+        ],
+        "whyThisArticleMatters": "Building Systems Instead of Working Harder supports the Business Systems cluster and gives future articles a clear page to reference for related topics.",
+        "suggestedImprovements": [
+          "Add at least three FAQ items and keep FAQ schema aligned with the body FAQ.",
+          "Add authoritative external citations or mark citation needs before publishing.",
+          "Add more internal links to related drafts or planned supporting articles.",
+          "Shorten sentences and simplify dense sections before publication."
+        ],
+        "personalStoriesToAdd": [
+          "Add a specific founder moment, customer conversation, or product decision that proves the lesson.",
+          "Add one short quote in Donye's own words if this topic connects to Abraxas Innovations, 4SCRN, Hermes, or PersonaOS."
+        ],
+        "founderExperienceOpportunities": [
+          "Explain how this topic connects to Donye's current building work in Business Systems.",
+          "Clarify what is shipped, what is planned, and what is only a future concept before publication."
+        ],
+        "factualClaimsToVerify": [
+          "Working harder helps for a season. Building systems changes the season you are playing in.",
+          "This article should feel like it came from a founder who is actively building, not from a generic content calendar. The goal is to explain the idea clearly, connect it to real work, and avoid pretending that every lesson is already finished.",
+          "The internet is getting louder. More people are using AI to write, post, summarize, and automate. That creates more content, but not always more trust. The opportunity is not to publish more noise. The opportunity is to build a source of record that people can come back to when they want clear thinking, practical systems, and an honest view of what is being built.",
+          "For a founder, that matters because attention by itself is weak. Trust is stronger. A useful article can keep working after the day it is published. It can answer questions, explain a product decision, show how a system was built, or make the founder's thinking easier to understand.",
+          "The core idea is simple: durable content should make the work easier to understand.",
+          "That means every article should do at least one of these jobs:",
+          "This article should not overclaim. If a fact depends on 4SCRN, Abraxas Innovations, Hermes, or PersonaOS, it should use approved language and avoid turning internal ideas into public promises before they are ready.",
+          "A useful framework for this topic:"
+        ]
+      },
+      "sourcePath": "content/articles/drafts/building-systems-instead-of-working-harder.mdx"
+    },
+    {
+      "title": "The Future of Autonomous Businesses",
+      "slug": "the-future-of-autonomous-businesses",
+      "status": "draft",
+      "publishDate": "2026-07-30",
+      "lastUpdated": "2026-07-30",
+      "category": "Business Systems",
+      "cluster": "Business Systems",
+      "contentRole": "supporting",
+      "keywords": [
+        "AI operations",
+        "autonomous business",
+        "business automation",
+        "founder systems"
+      ],
+      "tags": [
+        "AI",
+        "Automation",
+        "Business Systems"
+      ],
+      "internalLinks": [
+        {
+          "label": "Articles",
+          "url": "/articles"
+        }
+      ],
+      "externalCitations": [],
+      "schema": {
+        "articleType": "Article",
+        "faq": [
+          {
+            "question": "Is this article published yet?",
+            "answer": "No. This file is a review draft and should not be published until founder approval."
+          },
+          {
+            "question": "What is the goal of this article?",
+            "answer": "The goal is to build long-term search authority while staying accurate to Donye Hamilton's approved brand and product facts."
+          }
+        ]
+      },
+      "featured": false,
+      "draft": true,
+      "wordCount": 614,
+      "readability": {
+        "fleschReadingEase": 54.4,
+        "averageSentenceWords": 14.3,
+        "level": "moderate"
+      },
+      "metadataCompleteness": {
+        "complete": 18,
+        "total": 22,
+        "ratio": 0.82,
+        "missing": [
+          "externalCitations",
+          "featuredImagePrompt",
+          "seoDescription",
+          "seoTitle"
+        ]
+      },
+      "media": {
+        "featuredImage": "/social-preview.svg",
+        "featuredImageAlt": "The Future of Autonomous Businesses",
+        "featuredImagePrompt": ""
+      },
+      "featuredImage": "/social-preview.svg",
+      "featuredImageAlt": "The Future of Autonomous Businesses",
+      "featuredImagePrompt": "",
+      "keywordCoverage": {
+        "present": [],
+        "missing": [
+          "AI operations",
+          "autonomous business",
+          "business automation",
+          "founder systems"
+        ]
+      },
+      "daysSinceUpdated": 0,
+      "founderReview": {
+        "executiveSummary": "The Future of Autonomous Businesses is a supporting draft in the Business Systems cluster. It targets AI operations and should strengthen Donye Hamilton's founder-led source of record before publication.",
+        "targetAudience": "Founders, operators, builders, and professionals trying to use AI without losing trust or control.",
+        "searchIntent": "informational research and founder-led analysis",
+        "primaryKeyword": "AI operations",
+        "secondaryKeywords": [
+          "autonomous business",
+          "business automation",
+          "founder systems"
+        ],
+        "whyThisArticleMatters": "The Future of Autonomous Businesses supports the Business Systems cluster and gives future articles a clear page to reference for related topics.",
+        "suggestedImprovements": [
+          "Add at least three FAQ items and keep FAQ schema aligned with the body FAQ.",
+          "Add authoritative external citations or mark citation needs before publishing.",
+          "Add more internal links to related drafts or planned supporting articles.",
+          "Shorten sentences and simplify dense sections before publication."
+        ],
+        "personalStoriesToAdd": [
+          "Add a specific founder moment, customer conversation, or product decision that proves the lesson.",
+          "Add one short quote in Donye's own words if this topic connects to Abraxas Innovations, 4SCRN, Hermes, or PersonaOS."
+        ],
+        "founderExperienceOpportunities": [
+          "Explain how this topic connects to Donye's current building work in Business Systems.",
+          "Clarify what is shipped, what is planned, and what is only a future concept before publication."
+        ],
+        "factualClaimsToVerify": [
+          "The next generation of companies will not be fully hands-off. They will be approval-gated systems where people make better decisions faster.",
+          "This article should feel like it came from a founder who is actively building, not from a generic content calendar. The goal is to explain the idea clearly, connect it to real work, and avoid pretending that every lesson is already finished.",
+          "The internet is getting louder. More people are using AI to write, post, summarize, and automate. That creates more content, but not always more trust. The opportunity is not to publish more noise. The opportunity is to build a source of record that people can come back to when they want clear thinking, practical systems, and an honest view of what is being built.",
+          "For a founder, that matters because attention by itself is weak. Trust is stronger. A useful article can keep working after the day it is published. It can answer questions, explain a product decision, show how a system was built, or make the founder's thinking easier to understand.",
+          "The core idea is simple: durable content should make the work easier to understand.",
+          "That means every article should do at least one of these jobs:",
+          "This article should not overclaim. If a fact depends on 4SCRN, Abraxas Innovations, Hermes, or PersonaOS, it should use approved language and avoid turning internal ideas into public promises before they are ready.",
+          "A useful framework for this topic:"
+        ]
+      },
+      "sourcePath": "content/articles/drafts/the-future-of-autonomous-businesses.mdx"
+    },
+    {
+      "title": "Building Authority Online",
+      "slug": "building-authority-online",
+      "status": "draft",
+      "publishDate": "2026-07-30",
+      "lastUpdated": "2026-07-30",
+      "category": "Marketing",
+      "cluster": "Personal Branding",
+      "contentRole": "supporting",
+      "keywords": [
+        "building authority online",
+        "content strategy",
+        "founder credibility",
+        "personal brand"
+      ],
+      "tags": [
+        "Authority",
+        "Marketing",
+        "Personal Branding"
+      ],
+      "internalLinks": [
+        {
+          "label": "Articles",
+          "url": "/articles"
+        }
+      ],
+      "externalCitations": [],
+      "schema": {
+        "articleType": "Article",
+        "faq": [
+          {
+            "question": "Is this article published yet?",
+            "answer": "No. This file is a review draft and should not be published until founder approval."
+          },
+          {
+            "question": "What is the goal of this article?",
+            "answer": "The goal is to build long-term search authority while staying accurate to Donye Hamilton's approved brand and product facts."
+          }
+        ]
+      },
+      "featured": false,
+      "draft": true,
+      "wordCount": 616,
+      "readability": {
+        "fleschReadingEase": 54.3,
+        "averageSentenceWords": 14.3,
+        "level": "moderate"
+      },
+      "metadataCompleteness": {
+        "complete": 18,
+        "total": 22,
+        "ratio": 0.82,
+        "missing": [
+          "externalCitations",
+          "featuredImagePrompt",
+          "seoDescription",
+          "seoTitle"
+        ]
+      },
+      "media": {
+        "featuredImage": "/social-preview.svg",
+        "featuredImageAlt": "Building Authority Online",
+        "featuredImagePrompt": ""
+      },
+      "featuredImage": "/social-preview.svg",
+      "featuredImageAlt": "Building Authority Online",
+      "featuredImagePrompt": "",
+      "keywordCoverage": {
+        "present": [],
+        "missing": [
+          "building authority online",
+          "content strategy",
+          "founder credibility",
+          "personal brand"
+        ]
+      },
+      "daysSinceUpdated": 0,
+      "founderReview": {
+        "executiveSummary": "Building Authority Online is a supporting draft in the Personal Branding cluster. It targets building authority online and should strengthen Donye Hamilton's founder-led source of record before publication.",
+        "targetAudience": "Founders and creators building long-term authority around their name, company, or product.",
+        "searchIntent": "informational research and founder-led analysis",
+        "primaryKeyword": "building authority online",
+        "secondaryKeywords": [
+          "content strategy",
+          "founder credibility",
+          "personal brand"
+        ],
+        "whyThisArticleMatters": "Building Authority Online supports the Personal Branding cluster and gives future articles a clear page to reference for related topics.",
+        "suggestedImprovements": [
+          "Add at least three FAQ items and keep FAQ schema aligned with the body FAQ.",
+          "Add authoritative external citations or mark citation needs before publishing.",
+          "Add more internal links to related drafts or planned supporting articles.",
+          "Shorten sentences and simplify dense sections before publication."
+        ],
+        "personalStoriesToAdd": [
+          "Add a specific founder moment, customer conversation, or product decision that proves the lesson.",
+          "Add one short quote in Donye's own words if this topic connects to Abraxas Innovations, 4SCRN, Hermes, or PersonaOS."
+        ],
+        "founderExperienceOpportunities": [
+          "Explain how this topic connects to Donye's current building work in Personal Branding.",
+          "Clarify what is shipped, what is planned, and what is only a future concept before publication."
+        ],
+        "factualClaimsToVerify": [
+          "Authority online is not built by sounding important. It is built by becoming the most useful and trustworthy source on a specific set of problems.",
+          "This article should feel like it came from a founder who is actively building, not from a generic content calendar. The goal is to explain the idea clearly, connect it to real work, and avoid pretending that every lesson is already finished.",
+          "The internet is getting louder. More people are using AI to write, post, summarize, and automate. That creates more content, but not always more trust. The opportunity is not to publish more noise. The opportunity is to build a source of record that people can come back to when they want clear thinking, practical systems, and an honest view of what is being built.",
+          "For a founder, that matters because attention by itself is weak. Trust is stronger. A useful article can keep working after the day it is published. It can answer questions, explain a product decision, show how a system was built, or make the founder's thinking easier to understand.",
+          "The core idea is simple: durable content should make the work easier to understand.",
+          "That means every article should do at least one of these jobs:",
+          "This article should not overclaim. If a fact depends on 4SCRN, Abraxas Innovations, Hermes, or PersonaOS, it should use approved language and avoid turning internal ideas into public promises before they are ready.",
+          "A useful framework for this topic:"
+        ]
+      },
+      "sourcePath": "content/articles/drafts/building-authority-online.mdx"
+    },
+    {
+      "title": "How AI Is Changing Personal Branding",
+      "slug": "how-ai-is-changing-personal-branding",
+      "status": "draft",
+      "publishDate": "2026-07-30",
+      "lastUpdated": "2026-07-30",
+      "category": "Personal Branding",
+      "cluster": "Personal Branding",
+      "contentRole": "pillar",
+      "keywords": [
+        "AI content strategy",
+        "AI for founders",
+        "AI personal branding",
+        "building authority online",
+        "founder personal brand",
+        "personal brand strategy",
+        "personal branding with AI",
+        "thought leadership AI"
+      ],
+      "tags": [
+        "AI",
+        "Authority",
+        "Founder Content",
+        "Personal Branding",
+        "SEO"
+      ],
+      "internalLinks": [
+        {
+          "label": "Building Authority Online",
+          "url": "/articles/building-authority-online"
+        },
+        {
+          "label": "How SEO Compounds Like Investing",
+          "url": "/articles/how-seo-compounds-like-investing"
+        },
+        {
+          "label": "The Long-Term Vision Behind PersonaOS",
+          "url": "/articles/the-long-term-vision-behind-personaos"
+        },
+        {
+          "label": "Why Every Founder Needs an AI Operating System",
+          "url": "/articles/why-every-founder-needs-an-ai-operating-system"
+        },
+        {
+          "label": "Why Your Name Matters More Than Your Company",
+          "url": "/articles/why-your-name-matters-more-than-your-company"
+        }
+      ],
+      "externalCitations": [
+        {
+          "label": "Google Search Central: Creating helpful, reliable, people-first content",
+          "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "label": "Edelman Trust Barometer",
+          "url": "https://www.edelman.com/trust/trust-barometer"
+        },
+        {
+          "label": "McKinsey: The state of AI",
+          "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+        },
+        {
+          "label": "Pew Research Center: Artificial intelligence research and public attitudes",
+          "url": "https://www.pewresearch.org/topic/internet-technology/artificial-intelligence/"
+        }
+      ],
+      "schema": {
+        "articleType": "Article",
+        "faq": [
+          {
+            "question": "How is AI changing personal branding?",
+            "answer": "AI is making it easier to create content, repurpose ideas, research topics, and stay consistent. At the same time, it is making trust more valuable because audiences can tell when a brand has volume but no real point of view."
+          },
+          {
+            "question": "Can AI build a personal brand for you?",
+            "answer": "AI can help organize ideas, draft content, analyze topics, and speed up production, but it cannot replace lived experience, judgment, reputation, or proof. A strong personal brand still needs a real person behind it."
+          },
+          {
+            "question": "What should founders use AI for in personal branding?",
+            "answer": "Founders should use AI for research, outlines, editing, repurposing, content operations, and consistency. They should keep final judgment, claims, stories, and strategic positioning under human control."
+          },
+          {
+            "question": "What is the biggest personal branding mistake with AI?",
+            "answer": "The biggest mistake is using AI to sound polished before the founder has a clear point of view. That creates generic content. The better move is to use AI to make real thinking easier to publish and easier to find."
+          },
+          {
+            "question": "How do you make AI-assisted content sound human?",
+            "answer": "Start with real experience, use specific examples, write in a natural voice, remove generic phrases, avoid exaggerated claims, and make sure every article teaches something useful."
+          }
+        ]
+      },
+      "featured": true,
+      "draft": true,
+      "wordCount": 2998,
+      "readability": {
+        "fleschReadingEase": 67.5,
+        "averageSentenceWords": 11.2,
+        "level": "standard"
+      },
+      "metadataCompleteness": {
+        "complete": 22,
+        "total": 22,
+        "ratio": 1,
+        "missing": []
+      },
+      "media": {
+        "featuredImage": "/social-preview.svg",
+        "featuredImageAlt": "Founder personal brand system with AI tools, content signals, proof, and audience trust",
+        "featuredImagePrompt": "A cinematic dark-mode editorial image of a founder at a desk with four glowing content panels around him: ideas, proof, audience, and systems. Subtle AI network lines in the background, clean futuristic workspace, premium black and cyan color palette, no text, no logos, realistic but slightly stylized, 16:9."
+      },
+      "featuredImage": "/social-preview.svg",
+      "featuredImageAlt": "Founder personal brand system with AI tools, content signals, proof, and audience trust",
+      "featuredImagePrompt": "A cinematic dark-mode editorial image of a founder at a desk with four glowing content panels around him: ideas, proof, audience, and systems. Subtle AI network lines in the background, clean futuristic workspace, premium black and cyan color palette, no text, no logos, realistic but slightly stylized, 16:9.",
+      "keywordCoverage": {
+        "present": [
+          "AI content strategy",
+          "AI personal branding",
+          "building authority online",
+          "founder personal brand",
+          "personal branding with AI",
+          "thought leadership AI"
+        ],
+        "missing": [
+          "AI for founders",
+          "personal brand strategy"
+        ]
+      },
+      "daysSinceUpdated": 0,
+      "founderReview": {
+        "executiveSummary": "How AI Is Changing Personal Branding is a pillar draft in the Personal Branding cluster. It targets AI content strategy and should strengthen Donye Hamilton's founder-led source of record before publication.",
+        "targetAudience": "Founders, operators, builders, and professionals trying to use AI without losing trust or control.",
+        "searchIntent": "informational how-to and strategic guidance",
+        "primaryKeyword": "AI content strategy",
+        "secondaryKeywords": [
+          "AI for founders",
+          "AI personal branding",
+          "building authority online",
+          "founder personal brand",
+          "personal brand strategy",
+          "personal branding with AI",
+          "thought leadership AI"
+        ],
+        "whyThisArticleMatters": "How AI Is Changing Personal Branding supports the Personal Branding cluster and gives future articles a clear page to reference for related topics.",
+        "suggestedImprovements": [
+          "Review for founder-specific stories, factual verification, and brand voice before approval."
+        ],
+        "personalStoriesToAdd": [
+          "Add a specific founder moment, customer conversation, or product decision that proves the lesson.",
+          "Add one short quote in Donye's own words if this topic connects to Abraxas Innovations, 4SCRN, Hermes, or PersonaOS."
+        ],
+        "founderExperienceOpportunities": [
+          "Explain how this topic connects to Donye's current building work in Personal Branding.",
+          "Clarify what is shipped, what is planned, and what is only a future concept before publication."
+        ],
+        "factualClaimsToVerify": [
+          "AI is changing personal branding in a way a lot of people are still pretending not to see.",
+          "It is now easy to write a post, turn that post into a thread, turn the thread into a newsletter, pull quotes from it, make a short video script, generate title ideas, and schedule the whole thing before lunch. That used to take a team, or at least a founder with a lot of extra time. Now one person can do it with the right tools and a decent system.",
+          "But the deeper shift is not that content got easier. The deeper shift is that average content got cheaper. Anybody can sound polished now. Anybody can publish something that looks professional. Anybody can make a clean headline, a neat framework, and a post that sounds like it belongs on LinkedIn.",
+          "So polish is not the advantage anymore.",
+          "The advantage is clarity. The advantage is proof. The advantage is having a real point of view and enough consistency for people to see it over time.",
+          "That is where personal branding is going. AI will help more people show up, but it will also expose who is only showing up with borrowed thoughts. If your brand is built on generic advice, AI makes you easier to replace. If your brand is built on real work, real lessons, and clear thinking, AI can help you turn that into something bigger.",
+          "For a long time, personal branding was mostly about being visible.",
+          "Post often. Pick a niche. Use a clean profile photo. Tell your story. Share lessons. Build an audience. Stay consistent."
+        ]
+      },
+      "sourcePath": "content/articles/drafts/how-ai-is-changing-personal-branding.mdx"
+    },
+    {
+      "title": "Why Your Name Matters More Than Your Company",
+      "slug": "why-your-name-matters-more-than-your-company",
+      "status": "draft",
+      "publishDate": "2026-07-30",
+      "lastUpdated": "2026-07-30",
+      "category": "Personal Branding",
+      "cluster": "Personal Branding",
+      "contentRole": "supporting",
+      "keywords": [
+        "company brand",
+        "entrepreneurship",
+        "founder brand",
+        "personal brand strategy"
+      ],
+      "tags": [
+        "Entrepreneurship",
+        "Founder Brand",
+        "Personal Branding"
+      ],
+      "internalLinks": [
+        {
+          "label": "Articles",
+          "url": "/articles"
+        }
+      ],
+      "externalCitations": [],
+      "schema": {
+        "articleType": "Article",
+        "faq": [
+          {
+            "question": "Is this article published yet?",
+            "answer": "No. This file is a review draft and should not be published until founder approval."
+          },
+          {
+            "question": "What is the goal of this article?",
+            "answer": "The goal is to build long-term search authority while staying accurate to Donye Hamilton's approved brand and product facts."
+          }
+        ]
+      },
+      "featured": false,
+      "draft": true,
+      "wordCount": 609,
+      "readability": {
+        "fleschReadingEase": 54.7,
+        "averageSentenceWords": 14.2,
+        "level": "moderate"
+      },
+      "metadataCompleteness": {
+        "complete": 18,
+        "total": 22,
+        "ratio": 0.82,
+        "missing": [
+          "externalCitations",
+          "featuredImagePrompt",
+          "seoDescription",
+          "seoTitle"
+        ]
+      },
+      "media": {
+        "featuredImage": "/social-preview.svg",
+        "featuredImageAlt": "Why Your Name Matters More Than Your Company",
+        "featuredImagePrompt": ""
+      },
+      "featuredImage": "/social-preview.svg",
+      "featuredImageAlt": "Why Your Name Matters More Than Your Company",
+      "featuredImagePrompt": "",
+      "keywordCoverage": {
+        "present": [],
+        "missing": [
+          "company brand",
+          "entrepreneurship",
+          "founder brand",
+          "personal brand strategy"
+        ]
+      },
+      "daysSinceUpdated": 0,
+      "founderReview": {
+        "executiveSummary": "Why Your Name Matters More Than Your Company is a supporting draft in the Personal Branding cluster. It targets company brand and should strengthen Donye Hamilton's founder-led source of record before publication.",
+        "targetAudience": "Founders and creators building long-term authority around their name, company, or product.",
+        "searchIntent": "informational reasoning and founder perspective",
+        "primaryKeyword": "company brand",
+        "secondaryKeywords": [
+          "entrepreneurship",
+          "founder brand",
+          "personal brand strategy"
+        ],
+        "whyThisArticleMatters": "Why Your Name Matters More Than Your Company supports the Personal Branding cluster and gives future articles a clear page to reference for related topics.",
+        "suggestedImprovements": [
+          "Add at least three FAQ items and keep FAQ schema aligned with the body FAQ.",
+          "Add authoritative external citations or mark citation needs before publishing.",
+          "Add more internal links to related drafts or planned supporting articles.",
+          "Shorten sentences and simplify dense sections before publication."
+        ],
+        "personalStoriesToAdd": [
+          "Add a specific founder moment, customer conversation, or product decision that proves the lesson.",
+          "Add one short quote in Donye's own words if this topic connects to Abraxas Innovations, 4SCRN, Hermes, or PersonaOS."
+        ],
+        "founderExperienceOpportunities": [
+          "Explain how this topic connects to Donye's current building work in Personal Branding.",
+          "Clarify what is shipped, what is planned, and what is only a future concept before publication."
+        ],
+        "factualClaimsToVerify": [
+          "A company can change names, products, and markets. A founder’s name becomes the trust layer people remember.",
+          "This article should feel like it came from a founder who is actively building, not from a generic content calendar. The goal is to explain the idea clearly, connect it to real work, and avoid pretending that every lesson is already finished.",
+          "The internet is getting louder. More people are using AI to write, post, summarize, and automate. That creates more content, but not always more trust. The opportunity is not to publish more noise. The opportunity is to build a source of record that people can come back to when they want clear thinking, practical systems, and an honest view of what is being built.",
+          "For a founder, that matters because attention by itself is weak. Trust is stronger. A useful article can keep working after the day it is published. It can answer questions, explain a product decision, show how a system was built, or make the founder's thinking easier to understand.",
+          "The core idea is simple: durable content should make the work easier to understand.",
+          "That means every article should do at least one of these jobs:",
+          "This article should not overclaim. If a fact depends on 4SCRN, Abraxas Innovations, Hermes, or PersonaOS, it should use approved language and avoid turning internal ideas into public promises before they are ready.",
+          "A useful framework for this topic:"
+        ]
+      },
+      "sourcePath": "content/articles/drafts/why-your-name-matters-more-than-your-company.mdx"
+    },
+    {
+      "title": "How SEO Compounds Like Investing",
+      "slug": "how-seo-compounds-like-investing",
+      "status": "draft",
+      "publishDate": "2026-07-30",
+      "lastUpdated": "2026-07-30",
+      "category": "SEO",
+      "cluster": "SEO",
+      "contentRole": "supporting",
+      "keywords": [
+        "content strategy",
+        "long term marketing",
+        "search engine optimization",
+        "SEO compounding"
+      ],
+      "tags": [
+        "Content Strategy",
+        "Marketing",
+        "SEO"
+      ],
+      "internalLinks": [
+        {
+          "label": "Articles",
+          "url": "/articles"
+        }
+      ],
+      "externalCitations": [],
+      "schema": {
+        "articleType": "Article",
+        "faq": [
+          {
+            "question": "Is this article published yet?",
+            "answer": "No. This file is a review draft and should not be published until founder approval."
+          },
+          {
+            "question": "What is the goal of this article?",
+            "answer": "The goal is to build long-term search authority while staying accurate to Donye Hamilton's approved brand and product facts."
+          }
+        ]
+      },
+      "featured": false,
+      "draft": true,
+      "wordCount": 616,
+      "readability": {
+        "fleschReadingEase": 55.2,
+        "averageSentenceWords": 14.7,
+        "level": "moderate"
+      },
+      "metadataCompleteness": {
+        "complete": 18,
+        "total": 22,
+        "ratio": 0.82,
+        "missing": [
+          "externalCitations",
+          "featuredImagePrompt",
+          "seoDescription",
+          "seoTitle"
+        ]
+      },
+      "media": {
+        "featuredImage": "/social-preview.svg",
+        "featuredImageAlt": "How SEO Compounds Like Investing",
+        "featuredImagePrompt": ""
+      },
+      "featuredImage": "/social-preview.svg",
+      "featuredImageAlt": "How SEO Compounds Like Investing",
+      "featuredImagePrompt": "",
+      "keywordCoverage": {
+        "present": [],
+        "missing": [
+          "content strategy",
+          "long term marketing",
+          "search engine optimization",
+          "SEO compounding"
+        ]
+      },
+      "daysSinceUpdated": 0,
+      "founderReview": {
+        "executiveSummary": "How SEO Compounds Like Investing is a supporting draft in the SEO cluster. It targets content strategy and should strengthen Donye Hamilton's founder-led source of record before publication.",
+        "targetAudience": "Founders and creators building long-term authority around their name, company, or product.",
+        "searchIntent": "informational how-to and strategic guidance",
+        "primaryKeyword": "content strategy",
+        "secondaryKeywords": [
+          "long term marketing",
+          "search engine optimization",
+          "SEO compounding"
+        ],
+        "whyThisArticleMatters": "How SEO Compounds Like Investing supports the SEO cluster and gives future articles a clear page to reference for related topics.",
+        "suggestedImprovements": [
+          "Add at least three FAQ items and keep FAQ schema aligned with the body FAQ.",
+          "Add authoritative external citations or mark citation needs before publishing.",
+          "Add more internal links to related drafts or planned supporting articles."
+        ],
+        "personalStoriesToAdd": [
+          "Add a specific founder moment, customer conversation, or product decision that proves the lesson.",
+          "Add one short quote in Donye's own words if this topic connects to Abraxas Innovations, 4SCRN, Hermes, or PersonaOS."
+        ],
+        "founderExperienceOpportunities": [
+          "Explain how this topic connects to Donye's current building work in SEO.",
+          "Clarify what is shipped, what is planned, and what is only a future concept before publication."
+        ],
+        "factualClaimsToVerify": [
+          "SEO works less like a quick campaign and more like investing: the earlier you build the right assets, the more future value they can produce.",
+          "This article should feel like it came from a founder who is actively building, not from a generic content calendar. The goal is to explain the idea clearly, connect it to real work, and avoid pretending that every lesson is already finished.",
+          "The internet is getting louder. More people are using AI to write, post, summarize, and automate. That creates more content, but not always more trust. The opportunity is not to publish more noise. The opportunity is to build a source of record that people can come back to when they want clear thinking, practical systems, and an honest view of what is being built.",
+          "For a founder, that matters because attention by itself is weak. Trust is stronger. A useful article can keep working after the day it is published. It can answer questions, explain a product decision, show how a system was built, or make the founder's thinking easier to understand.",
+          "The core idea is simple: durable content should make the work easier to understand.",
+          "That means every article should do at least one of these jobs:",
+          "This article should not overclaim. If a fact depends on 4SCRN, Abraxas Innovations, Hermes, or PersonaOS, it should use approved language and avoid turning internal ideas into public promises before they are ready.",
+          "A useful framework for this topic:"
+        ]
+      },
+      "sourcePath": "content/articles/drafts/how-seo-compounds-like-investing.mdx"
+    }
+  ]
+}

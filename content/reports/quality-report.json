@@ -1,0 +1,947 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-30",
+  "scoringPolicy": "Objective metrics are reported separately. No aggregate 100/100 score is produced.",
+  "articles": [
+    {
+      "slug": "lessons-learned-building-4scrn",
+      "title": "Lessons Learned Building 4SCRN",
+      "status": "draft",
+      "cluster": "4SCRN",
+      "contentRole": "supporting",
+      "metrics": {
+        "metadataCompleteness": {
+          "status": "partial",
+          "completeFields": 18,
+          "totalFields": 22,
+          "missingFields": [
+            "externalCitations",
+            "featuredImagePrompt",
+            "seoDescription",
+            "seoTitle"
+          ]
+        },
+        "schemaCompleteness": {
+          "status": "needs_work",
+          "articleType": "Article",
+          "faqCount": 2,
+          "bodyFaqPresent": false,
+          "missingFields": []
+        },
+        "internalLinkingQuality": {
+          "status": "weak",
+          "linkCount": 1,
+          "outgoingSlugs": [
+            "/articles"
+          ]
+        },
+        "readability": {
+          "status": "moderate",
+          "fleschReadingEase": 55.1,
+          "averageSentenceWords": 14.6
+        },
+        "topicalCoverage": {
+          "status": "thin",
+          "coveredTerms": [
+            "4scrn"
+          ],
+          "missingTerms": [
+            "desktop productivity",
+            "founder journey",
+            "product building",
+            "startup lessons"
+          ]
+        },
+        "keywordCoverage": {
+          "status": "partial",
+          "targetKeywords": [
+            "4SCRN",
+            "desktop productivity",
+            "product building",
+            "startup lessons"
+          ],
+          "missingKeywordsInBody": [
+            "desktop productivity",
+            "product building",
+            "startup lessons"
+          ],
+          "presentKeywordsInBody": [
+            "4SCRN"
+          ]
+        },
+        "contentStructure": {
+          "status": "adequate",
+          "h2Count": 7,
+          "h3Count": 0,
+          "hasIntroduction": false,
+          "hasFaqSection": false
+        },
+        "mediaCompleteness": {
+          "status": "needs_work",
+          "featuredImage": "/social-preview.svg",
+          "featuredImageAlt": "Lessons Learned Building 4SCRN",
+          "featuredImagePromptPresent": false
+        },
+        "freshness": {
+          "status": "current",
+          "lastUpdated": "2026-07-30",
+          "daysSinceUpdated": 0
+        },
+        "editorialCompleteness": {
+          "status": "needs_editorial_review",
+          "founderReviewPresent": true,
+          "factualClaimCount": 8,
+          "externalCitationCount": 0
+        }
+      }
+    },
+    {
+      "slug": "how-i-built-hermes",
+      "title": "How I Built Hermes",
+      "status": "draft",
+      "cluster": "AI",
+      "contentRole": "supporting",
+      "metrics": {
+        "metadataCompleteness": {
+          "status": "partial",
+          "completeFields": 18,
+          "totalFields": 22,
+          "missingFields": [
+            "externalCitations",
+            "featuredImagePrompt",
+            "seoDescription",
+            "seoTitle"
+          ]
+        },
+        "schemaCompleteness": {
+          "status": "needs_work",
+          "articleType": "Article",
+          "faqCount": 2,
+          "bodyFaqPresent": false,
+          "missingFields": []
+        },
+        "internalLinkingQuality": {
+          "status": "weak",
+          "linkCount": 1,
+          "outgoingSlugs": [
+            "/articles"
+          ]
+        },
+        "readability": {
+          "status": "moderate",
+          "fleschReadingEase": 53.7,
+          "averageSentenceWords": 14.5
+        },
+        "topicalCoverage": {
+          "status": "thin",
+          "coveredTerms": [
+            "ai",
+            "ai operating system",
+            "automation",
+            "hermes"
+          ],
+          "missingTerms": [
+            "agent workflows",
+            "automation systems",
+            "hermes ai"
+          ]
+        },
+        "keywordCoverage": {
+          "status": "partial",
+          "targetKeywords": [
+            "agent workflows",
+            "AI operating system",
+            "automation systems",
+            "Hermes AI"
+          ],
+          "missingKeywordsInBody": [
+            "agent workflows",
+            "automation systems",
+            "Hermes AI"
+          ],
+          "presentKeywordsInBody": [
+            "AI operating system"
+          ]
+        },
+        "contentStructure": {
+          "status": "adequate",
+          "h2Count": 7,
+          "h3Count": 0,
+          "hasIntroduction": false,
+          "hasFaqSection": false
+        },
+        "mediaCompleteness": {
+          "status": "needs_work",
+          "featuredImage": "/social-preview.svg",
+          "featuredImageAlt": "How I Built Hermes",
+          "featuredImagePromptPresent": false
+        },
+        "freshness": {
+          "status": "current",
+          "lastUpdated": "2026-07-30",
+          "daysSinceUpdated": 0
+        },
+        "editorialCompleteness": {
+          "status": "needs_editorial_review",
+          "founderReviewPresent": true,
+          "factualClaimCount": 8,
+          "externalCitationCount": 0
+        }
+      }
+    },
+    {
+      "slug": "the-long-term-vision-behind-personaos",
+      "title": "The Long-Term Vision Behind PersonaOS",
+      "status": "draft",
+      "cluster": "AI",
+      "contentRole": "supporting",
+      "metrics": {
+        "metadataCompleteness": {
+          "status": "partial",
+          "completeFields": 18,
+          "totalFields": 22,
+          "missingFields": [
+            "externalCitations",
+            "featuredImagePrompt",
+            "seoDescription",
+            "seoTitle"
+          ]
+        },
+        "schemaCompleteness": {
+          "status": "needs_work",
+          "articleType": "Article",
+          "faqCount": 2,
+          "bodyFaqPresent": false,
+          "missingFields": []
+        },
+        "internalLinkingQuality": {
+          "status": "weak",
+          "linkCount": 1,
+          "outgoingSlugs": [
+            "/articles"
+          ]
+        },
+        "readability": {
+          "status": "moderate",
+          "fleschReadingEase": 53.5,
+          "averageSentenceWords": 14.6
+        },
+        "topicalCoverage": {
+          "status": "thin",
+          "coveredTerms": [
+            "ai",
+            "ai automation",
+            "automation",
+            "personaos"
+          ],
+          "missingTerms": [
+            "digital identity",
+            "personal ai operating system"
+          ]
+        },
+        "keywordCoverage": {
+          "status": "partial",
+          "targetKeywords": [
+            "AI automation",
+            "digital identity",
+            "personal AI operating system",
+            "PersonaOS"
+          ],
+          "missingKeywordsInBody": [
+            "digital identity",
+            "personal AI operating system"
+          ],
+          "presentKeywordsInBody": [
+            "AI automation",
+            "PersonaOS"
+          ]
+        },
+        "contentStructure": {
+          "status": "adequate",
+          "h2Count": 7,
+          "h3Count": 0,
+          "hasIntroduction": false,
+          "hasFaqSection": false
+        },
+        "mediaCompleteness": {
+          "status": "needs_work",
+          "featuredImage": "/social-preview.svg",
+          "featuredImageAlt": "The Long-Term Vision Behind PersonaOS",
+          "featuredImagePromptPresent": false
+        },
+        "freshness": {
+          "status": "current",
+          "lastUpdated": "2026-07-30",
+          "daysSinceUpdated": 0
+        },
+        "editorialCompleteness": {
+          "status": "needs_editorial_review",
+          "founderReviewPresent": true,
+          "factualClaimCount": 8,
+          "externalCitationCount": 0
+        }
+      }
+    },
+    {
+      "slug": "why-every-founder-needs-an-ai-operating-system",
+      "title": "Why Every Founder Needs an AI Operating System",
+      "status": "draft",
+      "cluster": "AI",
+      "contentRole": "supporting",
+      "metrics": {
+        "metadataCompleteness": {
+          "status": "partial",
+          "completeFields": 18,
+          "totalFields": 22,
+          "missingFields": [
+            "externalCitations",
+            "featuredImagePrompt",
+            "seoDescription",
+            "seoTitle"
+          ]
+        },
+        "schemaCompleteness": {
+          "status": "needs_work",
+          "articleType": "Article",
+          "faqCount": 2,
+          "bodyFaqPresent": false,
+          "missingFields": []
+        },
+        "internalLinkingQuality": {
+          "status": "weak",
+          "linkCount": 1,
+          "outgoingSlugs": [
+            "/articles"
+          ]
+        },
+        "readability": {
+          "status": "moderate",
+          "fleschReadingEase": 54.1,
+          "averageSentenceWords": 14.3
+        },
+        "topicalCoverage": {
+          "status": "thin",
+          "coveredTerms": [
+            "ai",
+            "automation"
+          ],
+          "missingTerms": [
+            "ai operating system for founders",
+            "ai systems",
+            "business operating system",
+            "founder automation",
+            "founder systems"
+          ]
+        },
+        "keywordCoverage": {
+          "status": "partial",
+          "targetKeywords": [
+            "AI operating system for founders",
+            "AI systems",
+            "business operating system",
+            "founder automation"
+          ],
+          "missingKeywordsInBody": [
+            "AI operating system for founders",
+            "AI systems",
+            "business operating system",
+            "founder automation"
+          ],
+          "presentKeywordsInBody": []
+        },
+        "contentStructure": {
+          "status": "adequate",
+          "h2Count": 7,
+          "h3Count": 0,
+          "hasIntroduction": false,
+          "hasFaqSection": false
+        },
+        "mediaCompleteness": {
+          "status": "needs_work",
+          "featuredImage": "/social-preview.svg",
+          "featuredImageAlt": "Why Every Founder Needs an AI Operating System",
+          "featuredImagePromptPresent": false
+        },
+        "freshness": {
+          "status": "current",
+          "lastUpdated": "2026-07-30",
+          "daysSinceUpdated": 0
+        },
+        "editorialCompleteness": {
+          "status": "needs_editorial_review",
+          "founderReviewPresent": true,
+          "factualClaimCount": 8,
+          "externalCitationCount": 0
+        }
+      }
+    },
+    {
+      "slug": "building-systems-instead-of-working-harder",
+      "title": "Building Systems Instead of Working Harder",
+      "status": "draft",
+      "cluster": "Business Systems",
+      "contentRole": "supporting",
+      "metrics": {
+        "metadataCompleteness": {
+          "status": "partial",
+          "completeFields": 18,
+          "totalFields": 22,
+          "missingFields": [
+            "externalCitations",
+            "featuredImagePrompt",
+            "seoDescription",
+            "seoTitle"
+          ]
+        },
+        "schemaCompleteness": {
+          "status": "needs_work",
+          "articleType": "Article",
+          "faqCount": 2,
+          "bodyFaqPresent": false,
+          "missingFields": []
+        },
+        "internalLinkingQuality": {
+          "status": "weak",
+          "linkCount": 1,
+          "outgoingSlugs": [
+            "/articles"
+          ]
+        },
+        "readability": {
+          "status": "moderate",
+          "fleschReadingEase": 54.9,
+          "averageSentenceWords": 14.1
+        },
+        "topicalCoverage": {
+          "status": "thin",
+          "coveredTerms": [
+            "building systems",
+            "operations",
+            "systems"
+          ],
+          "missingTerms": [
+            "business systems",
+            "founder productivity",
+            "operational leverage"
+          ]
+        },
+        "keywordCoverage": {
+          "status": "partial",
+          "targetKeywords": [
+            "building systems",
+            "business systems",
+            "founder productivity",
+            "operational leverage"
+          ],
+          "missingKeywordsInBody": [
+            "business systems",
+            "founder productivity",
+            "operational leverage"
+          ],
+          "presentKeywordsInBody": [
+            "building systems"
+          ]
+        },
+        "contentStructure": {
+          "status": "adequate",
+          "h2Count": 7,
+          "h3Count": 0,
+          "hasIntroduction": false,
+          "hasFaqSection": false
+        },
+        "mediaCompleteness": {
+          "status": "needs_work",
+          "featuredImage": "/social-preview.svg",
+          "featuredImageAlt": "Building Systems Instead of Working Harder",
+          "featuredImagePromptPresent": false
+        },
+        "freshness": {
+          "status": "current",
+          "lastUpdated": "2026-07-30",
+          "daysSinceUpdated": 0
+        },
+        "editorialCompleteness": {
+          "status": "needs_editorial_review",
+          "founderReviewPresent": true,
+          "factualClaimCount": 8,
+          "externalCitationCount": 0
+        }
+      }
+    },
+    {
+      "slug": "the-future-of-autonomous-businesses",
+      "title": "The Future of Autonomous Businesses",
+      "status": "draft",
+      "cluster": "Business Systems",
+      "contentRole": "supporting",
+      "metrics": {
+        "metadataCompleteness": {
+          "status": "partial",
+          "completeFields": 18,
+          "totalFields": 22,
+          "missingFields": [
+            "externalCitations",
+            "featuredImagePrompt",
+            "seoDescription",
+            "seoTitle"
+          ]
+        },
+        "schemaCompleteness": {
+          "status": "needs_work",
+          "articleType": "Article",
+          "faqCount": 2,
+          "bodyFaqPresent": false,
+          "missingFields": []
+        },
+        "internalLinkingQuality": {
+          "status": "weak",
+          "linkCount": 1,
+          "outgoingSlugs": [
+            "/articles"
+          ]
+        },
+        "readability": {
+          "status": "moderate",
+          "fleschReadingEase": 54.4,
+          "averageSentenceWords": 14.3
+        },
+        "topicalCoverage": {
+          "status": "thin",
+          "coveredTerms": [
+            "ai",
+            "automation"
+          ],
+          "missingTerms": [
+            "ai operations",
+            "autonomous business",
+            "business automation",
+            "business systems",
+            "founder systems"
+          ]
+        },
+        "keywordCoverage": {
+          "status": "partial",
+          "targetKeywords": [
+            "AI operations",
+            "autonomous business",
+            "business automation",
+            "founder systems"
+          ],
+          "missingKeywordsInBody": [
+            "AI operations",
+            "autonomous business",
+            "business automation",
+            "founder systems"
+          ],
+          "presentKeywordsInBody": []
+        },
+        "contentStructure": {
+          "status": "adequate",
+          "h2Count": 7,
+          "h3Count": 0,
+          "hasIntroduction": false,
+          "hasFaqSection": false
+        },
+        "mediaCompleteness": {
+          "status": "needs_work",
+          "featuredImage": "/social-preview.svg",
+          "featuredImageAlt": "The Future of Autonomous Businesses",
+          "featuredImagePromptPresent": false
+        },
+        "freshness": {
+          "status": "current",
+          "lastUpdated": "2026-07-30",
+          "daysSinceUpdated": 0
+        },
+        "editorialCompleteness": {
+          "status": "needs_editorial_review",
+          "founderReviewPresent": true,
+          "factualClaimCount": 8,
+          "externalCitationCount": 0
+        }
+      }
+    },
+    {
+      "slug": "building-authority-online",
+      "title": "Building Authority Online",
+      "status": "draft",
+      "cluster": "Personal Branding",
+      "contentRole": "supporting",
+      "metrics": {
+        "metadataCompleteness": {
+          "status": "partial",
+          "completeFields": 18,
+          "totalFields": 22,
+          "missingFields": [
+            "externalCitations",
+            "featuredImagePrompt",
+            "seoDescription",
+            "seoTitle"
+          ]
+        },
+        "schemaCompleteness": {
+          "status": "needs_work",
+          "articleType": "Article",
+          "faqCount": 2,
+          "bodyFaqPresent": false,
+          "missingFields": []
+        },
+        "internalLinkingQuality": {
+          "status": "weak",
+          "linkCount": 1,
+          "outgoingSlugs": [
+            "/articles"
+          ]
+        },
+        "readability": {
+          "status": "moderate",
+          "fleschReadingEase": 54.3,
+          "averageSentenceWords": 14.3
+        },
+        "topicalCoverage": {
+          "status": "thin",
+          "coveredTerms": [
+            "authority"
+          ],
+          "missingTerms": [
+            "building authority online",
+            "content strategy",
+            "founder credibility",
+            "marketing",
+            "personal brand",
+            "personal branding"
+          ]
+        },
+        "keywordCoverage": {
+          "status": "partial",
+          "targetKeywords": [
+            "building authority online",
+            "content strategy",
+            "founder credibility",
+            "personal brand"
+          ],
+          "missingKeywordsInBody": [
+            "building authority online",
+            "content strategy",
+            "founder credibility",
+            "personal brand"
+          ],
+          "presentKeywordsInBody": []
+        },
+        "contentStructure": {
+          "status": "adequate",
+          "h2Count": 7,
+          "h3Count": 0,
+          "hasIntroduction": false,
+          "hasFaqSection": false
+        },
+        "mediaCompleteness": {
+          "status": "needs_work",
+          "featuredImage": "/social-preview.svg",
+          "featuredImageAlt": "Building Authority Online",
+          "featuredImagePromptPresent": false
+        },
+        "freshness": {
+          "status": "current",
+          "lastUpdated": "2026-07-30",
+          "daysSinceUpdated": 0
+        },
+        "editorialCompleteness": {
+          "status": "needs_editorial_review",
+          "founderReviewPresent": true,
+          "factualClaimCount": 8,
+          "externalCitationCount": 0
+        }
+      }
+    },
+    {
+      "slug": "how-ai-is-changing-personal-branding",
+      "title": "How AI Is Changing Personal Branding",
+      "status": "draft",
+      "cluster": "Personal Branding",
+      "contentRole": "pillar",
+      "metrics": {
+        "metadataCompleteness": {
+          "status": "complete",
+          "completeFields": 22,
+          "totalFields": 22,
+          "missingFields": []
+        },
+        "schemaCompleteness": {
+          "status": "complete",
+          "articleType": "Article",
+          "faqCount": 5,
+          "bodyFaqPresent": true,
+          "missingFields": []
+        },
+        "internalLinkingQuality": {
+          "status": "strong",
+          "linkCount": 5,
+          "outgoingSlugs": [
+            "building-authority-online",
+            "how-seo-compounds-like-investing",
+            "the-long-term-vision-behind-personaos",
+            "why-every-founder-needs-an-ai-operating-system",
+            "why-your-name-matters-more-than-your-company"
+          ]
+        },
+        "readability": {
+          "status": "standard",
+          "fleschReadingEase": 67.5,
+          "averageSentenceWords": 11.2
+        },
+        "topicalCoverage": {
+          "status": "covered",
+          "coveredTerms": [
+            "ai",
+            "ai content strategy",
+            "ai personal branding",
+            "authority",
+            "building authority online",
+            "founder personal brand",
+            "personal branding",
+            "personal branding with ai",
+            "seo",
+            "thought leadership ai"
+          ],
+          "missingTerms": [
+            "ai for founders",
+            "founder content",
+            "personal brand strategy"
+          ]
+        },
+        "keywordCoverage": {
+          "status": "partial",
+          "targetKeywords": [
+            "AI content strategy",
+            "AI for founders",
+            "AI personal branding",
+            "building authority online",
+            "founder personal brand",
+            "personal brand strategy",
+            "personal branding with AI",
+            "thought leadership AI"
+          ],
+          "missingKeywordsInBody": [
+            "AI for founders",
+            "personal brand strategy"
+          ],
+          "presentKeywordsInBody": [
+            "AI content strategy",
+            "AI personal branding",
+            "building authority online",
+            "founder personal brand",
+            "personal branding with AI",
+            "thought leadership AI"
+          ]
+        },
+        "contentStructure": {
+          "status": "strong",
+          "h2Count": 13,
+          "h3Count": 21,
+          "hasIntroduction": true,
+          "hasFaqSection": true
+        },
+        "mediaCompleteness": {
+          "status": "complete",
+          "featuredImage": "/social-preview.svg",
+          "featuredImageAlt": "Founder personal brand system with AI tools, content signals, proof, and audience trust",
+          "featuredImagePromptPresent": true
+        },
+        "freshness": {
+          "status": "current",
+          "lastUpdated": "2026-07-30",
+          "daysSinceUpdated": 0
+        },
+        "editorialCompleteness": {
+          "status": "review_ready",
+          "founderReviewPresent": true,
+          "factualClaimCount": 8,
+          "externalCitationCount": 4
+        }
+      }
+    },
+    {
+      "slug": "why-your-name-matters-more-than-your-company",
+      "title": "Why Your Name Matters More Than Your Company",
+      "status": "draft",
+      "cluster": "Personal Branding",
+      "contentRole": "supporting",
+      "metrics": {
+        "metadataCompleteness": {
+          "status": "partial",
+          "completeFields": 18,
+          "totalFields": 22,
+          "missingFields": [
+            "externalCitations",
+            "featuredImagePrompt",
+            "seoDescription",
+            "seoTitle"
+          ]
+        },
+        "schemaCompleteness": {
+          "status": "needs_work",
+          "articleType": "Article",
+          "faqCount": 2,
+          "bodyFaqPresent": false,
+          "missingFields": []
+        },
+        "internalLinkingQuality": {
+          "status": "weak",
+          "linkCount": 1,
+          "outgoingSlugs": [
+            "/articles"
+          ]
+        },
+        "readability": {
+          "status": "moderate",
+          "fleschReadingEase": 54.7,
+          "averageSentenceWords": 14.2
+        },
+        "topicalCoverage": {
+          "status": "thin",
+          "coveredTerms": [],
+          "missingTerms": [
+            "company brand",
+            "entrepreneurship",
+            "founder brand",
+            "personal brand strategy",
+            "personal branding"
+          ]
+        },
+        "keywordCoverage": {
+          "status": "partial",
+          "targetKeywords": [
+            "company brand",
+            "entrepreneurship",
+            "founder brand",
+            "personal brand strategy"
+          ],
+          "missingKeywordsInBody": [
+            "company brand",
+            "entrepreneurship",
+            "founder brand",
+            "personal brand strategy"
+          ],
+          "presentKeywordsInBody": []
+        },
+        "contentStructure": {
+          "status": "adequate",
+          "h2Count": 7,
+          "h3Count": 0,
+          "hasIntroduction": false,
+          "hasFaqSection": false
+        },
+        "mediaCompleteness": {
+          "status": "needs_work",
+          "featuredImage": "/social-preview.svg",
+          "featuredImageAlt": "Why Your Name Matters More Than Your Company",
+          "featuredImagePromptPresent": false
+        },
+        "freshness": {
+          "status": "current",
+          "lastUpdated": "2026-07-30",
+          "daysSinceUpdated": 0
+        },
+        "editorialCompleteness": {
+          "status": "needs_editorial_review",
+          "founderReviewPresent": true,
+          "factualClaimCount": 8,
+          "externalCitationCount": 0
+        }
+      }
+    },
+    {
+      "slug": "how-seo-compounds-like-investing",
+      "title": "How SEO Compounds Like Investing",
+      "status": "draft",
+      "cluster": "SEO",
+      "contentRole": "supporting",
+      "metrics": {
+        "metadataCompleteness": {
+          "status": "partial",
+          "completeFields": 18,
+          "totalFields": 22,
+          "missingFields": [
+            "externalCitations",
+            "featuredImagePrompt",
+            "seoDescription",
+            "seoTitle"
+          ]
+        },
+        "schemaCompleteness": {
+          "status": "needs_work",
+          "articleType": "Article",
+          "faqCount": 2,
+          "bodyFaqPresent": false,
+          "missingFields": []
+        },
+        "internalLinkingQuality": {
+          "status": "weak",
+          "linkCount": 1,
+          "outgoingSlugs": [
+            "/articles"
+          ]
+        },
+        "readability": {
+          "status": "moderate",
+          "fleschReadingEase": 55.2,
+          "averageSentenceWords": 14.7
+        },
+        "topicalCoverage": {
+          "status": "thin",
+          "coveredTerms": [
+            "seo"
+          ],
+          "missingTerms": [
+            "content strategy",
+            "long term marketing",
+            "marketing",
+            "search engine optimization",
+            "seo compounding"
+          ]
+        },
+        "keywordCoverage": {
+          "status": "partial",
+          "targetKeywords": [
+            "content strategy",
+            "long term marketing",
+            "search engine optimization",
+            "SEO compounding"
+          ],
+          "missingKeywordsInBody": [
+            "content strategy",
+            "long term marketing",
+            "search engine optimization",
+            "SEO compounding"
+          ],
+          "presentKeywordsInBody": []
+        },
+        "contentStructure": {
+          "status": "adequate",
+          "h2Count": 7,
+          "h3Count": 0,
+          "hasIntroduction": false,
+          "hasFaqSection": false
+        },
+        "mediaCompleteness": {
+          "status": "needs_work",
+          "featuredImage": "/social-preview.svg",
+          "featuredImageAlt": "How SEO Compounds Like Investing",
+          "featuredImagePromptPresent": false
+        },
+        "freshness": {
+          "status": "current",
+          "lastUpdated": "2026-07-30",
+          "daysSinceUpdated": 0
+        },
+        "editorialCompleteness": {
+          "status": "needs_editorial_review",
+          "founderReviewPresent": true,
+          "factualClaimCount": 8,
+          "externalCitationCount": 0
+        }
+      }
+    }
+  ]
+}
