@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "claimCategories": [
+    "Verified",
+    "Needs verification",
+    "Founder opinion",
+    "Prediction",
+    "Marketing statement"
+  ],
+  "claims": [
+    {
+      "claim": "Donye Hamilton is the canonical founder identity for DonyeHamilton.com content.",
+      "status": "Needs verification",
+      "confidence": "medium",
+      "sourceReferences": [
+        "internal:founder-profile"
+      ]
+    },
+    {
+      "claim": "4SCRN is positioned as a multi-screen desktop workspace for focused browsing and multitasking.",
+      "status": "Verified",
+      "confidence": "high",
+      "sourceReferences": [
+        "official:4scrn.com",
+        "internal:brand-knowledge"
+      ]
+    },
+    {
+      "claim": "Hermes supports content strategy, research, editorial reports, and approval-gated workflows.",
+      "status": "Verified",
+      "confidence": "high",
+      "sourceReferences": [
+        "internal:content-engine",
+        "internal:editorial-intelligence"
+      ]
+    },
+    {
+      "claim": "PersonaOS is the future reusable platform direction for client-specific AI operating systems.",
+      "status": "Needs verification",
+      "confidence": "medium",
+      "sourceReferences": [
+        "internal:mission"
+      ]
+    },
+    {
+      "claim": "AI agents are strongest when connected to real workflows, source discipline, approvals, and verification.",
+      "status": "Founder opinion",
+      "confidence": "medium",
+      "sourceReferences": [
+        "internal:founder-view"
+      ]
+    },
+    {
+      "claim": "DonyeHamilton.com should operate as the canonical source of record for founder-led long-form content.",
+      "status": "Verified",
+      "confidence": "high",
+      "sourceReferences": [
+        "internal:content-engine",
+        "internal:editorial-intelligence"
+      ]
+    },
+    {
+      "claim": "Founder-led companies compound when knowledge, execution, distribution, and learning are systemized.",
+      "status": "Founder opinion",
+      "confidence": "medium",
+      "sourceReferences": [
+        "internal:founder-profile"
+      ]
+    },
+    {
+      "claim": "Marketing copy should be human, casual, direct, useful, and free of generic AI tone.",
+      "status": "Verified",
+      "confidence": "high",
+      "sourceReferences": [
+        "internal:writing-preferences"
+      ]
+    },
+    {
+      "claim": "Technology content should explain how software changes real work for founders and operators.",
+      "status": "Founder opinion",
+      "confidence": "medium",
+      "sourceReferences": [
+        "internal:founder-view"
+      ]
+    },
+    {
+      "claim": "DonyeHamilton.com should present Donye as a builder, founder, and operator with practical lessons.",
+      "status": "Needs verification",
+      "confidence": "medium",
+      "sourceReferences": [
+        "internal:founder-profile"
+      ]
+    }
+  ],
+  "summary": {
+    "Needs verification": 3,
+    "Verified": 4,
+    "Founder opinion": 3
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "subsystem": "Knowledge & Research Engine",
+  "policy": {
+    "reusableIndependentFromArticles": true,
+    "approvalRequiredBeforePublishing": true,
+    "separateVerifiedFactOpinionPredictionMarketing": true,
+    "neverOverwriteArticlesAutomatically": true
+  },
+  "categories": [
+    "Donye Hamilton",
+    "4SCRN",
+    "Hermes",
+    "PersonaOS",
+    "AI",
+    "SEO",
+    "Entrepreneurship",
+    "Marketing",
+    "Technology",
+    "Personal Branding"
+  ],
+  "entries": [
+    {
+      "id": "donye-hamilton-founder-identity",
+      "title": "Donye Hamilton Founder Identity",
+      "summary": "Donye Hamilton is the canonical founder identity for DonyeHamilton.com content.",
+      "detailedDescription": "Use Donye Hamilton as the authoritative founder reference for biography, mission, companies, products, writing voice, and founder-led opinions. Specific achievement claims require founder approval or source verification before publication.",
+      "category": "Donye Hamilton",
+      "tags": [
+        "founder",
+        "biography",
+        "personal brand"
+      ],
+      "relatedEntities": [
+        "4SCRN",
+        "Hermes",
+        "PersonaOS",
+        "DonyeHamilton.com"
+      ],
+      "confidenceLevel": "medium",
+      "verificationStatus": "Needs verification",
+      "sourceReferences": [
+        "internal:founder-profile"
+      ],
+      "lastUpdated": "2026-07-31"
+    },
+    {
+      "id": "4scrn-product-positioning",
+      "title": "4SCRN Product Positioning",
+      "summary": "4SCRN is positioned as a multi-screen desktop workspace for focused browsing and multitasking.",
+      "detailedDescription": "4SCRN should be described around four independent browser panels, focus workflows, sports/trading/research/productivity use cases, and future roadmap ideas only when those roadmap details are approved.",
+      "category": "4SCRN",
+      "tags": [
+        "4scrn",
+        "multi-screen",
+        "desktop workspace"
+      ],
+      "relatedEntities": [
+        "Donye Hamilton",
+        "Hermes"
+      ],
+      "confidenceLevel": "high",
+      "verificationStatus": "Verified",
+      "sourceReferences": [
+        "official:4scrn.com",
+        "internal:brand-knowledge"
+      ],
+      "lastUpdated": "2026-07-31"
+    },
+    {
+      "id": "hermes-content-operations-role",
+      "title": "Hermes Content Operations Role",
+      "summary": "Hermes supports content strategy, research, editorial reports, and approval-gated workflows.",
+      "detailedDescription": "For DonyeHamilton.com, Hermes should be framed as an operational content and research layer that helps plan, verify, and package content. It should not be described as autonomously publishing without founder approval.",
+      "category": "Hermes",
+      "tags": [
+        "Hermes",
+        "content operations",
+        "approval-gated"
+      ],
+      "relatedEntities": [
+        "Content Engine",
+        "Knowledge Engine",
+        "PersonaOS"
+      ],
+      "confidenceLevel": "high",
+      "verificationStatus": "Verified",
+      "sourceReferences": [
+        "internal:content-engine",
+        "internal:editorial-intelligence"
+      ],
+      "lastUpdated": "2026-07-31"
+    },
+    {
+      "id": "personaos-platform-direction",
+      "title": "PersonaOS Platform Direction",
+      "summary": "PersonaOS is the future reusable platform direction for client-specific AI operating systems.",
+      "detailedDescription": "PersonaOS should be treated as future platform positioning unless a launch, product page, or client deployment is verified. Content can explain the vision, but should separate prediction from shipped facts.",
+      "category": "PersonaOS",
+      "tags": [
+        "personaos",
+        "platform",
+        "future"
+      ],
+      "relatedEntities": [
+        "Hermes",
+        "Donye Hamilton"
+      ],
+      "confidenceLevel": "medium",
+      "verificationStatus": "Needs verification",
+      "sourceReferences": [
+        "internal:mission"
+      ],
+      "lastUpdated": "2026-07-31"
+    },
+    {
+      "id": "ai-agents-need-operating-context",
+      "title": "AI Agents Need Operating Context",
+      "summary": "AI agents are strongest when connected to real workflows, source discipline, approvals, and verification.",
+      "detailedDescription": "This is a founder point of view for AI writing: avoid hype, explain workflow design, and show how agents become useful through memory, tools, research, and quality gates.",
+      "category": "AI",
+      "tags": [
+        "AI agents",
+        "workflow",
+        "verification"
+      ],
+      "relatedEntities": [
+        "Hermes",
+        "PersonaOS",
+        "Knowledge Engine"
+      ],
+      "confidenceLevel": "medium",
+      "verificationStatus": "Founder opinion",
+      "sourceReferences": [
+        "internal:founder-view"
+      ],
+      "lastUpdated": "2026-07-31"
+    },
+    {
+      "id": "seo-source-of-record-strategy",
+      "title": "SEO Source Of Record Strategy",
+      "summary": "DonyeHamilton.com should operate as the canonical source of record for founder-led long-form content.",
+      "detailedDescription": "SEO content should start from search intent, approved knowledge, internal links, external citations, frontmatter validation, and founder review before any article is published.",
+      "category": "SEO",
+      "tags": [
+        "SEO",
+        "source of record",
+        "content strategy"
+      ],
+      "relatedEntities": [
+        "DonyeHamilton.com",
+        "Content Engine",
+        "Knowledge Engine"
+      ],
+      "confidenceLevel": "high",
+      "verificationStatus": "Verified",
+      "sourceReferences": [
+        "internal:content-engine",
+        "internal:editorial-intelligence"
+      ],
+      "lastUpdated": "2026-07-31"
+    },
+    {
+      "id": "entrepreneurship-systems-belief",
+      "title": "Entrepreneurship Systems Belief",
+      "summary": "Founder-led companies compound when knowledge, execution, distribution, and learning are systemized.",
+      "detailedDescription": "This should be framed as Donye's entrepreneurial perspective unless backed by external research. It connects content, software, AI operations, and personal brand building.",
+      "category": "Entrepreneurship",
+      "tags": [
+        "founder-led",
+        "systems",
+        "execution"
+      ],
+      "relatedEntities": [
+        "Donye Hamilton",
+        "Hermes",
+        "4SCRN"
+      ],
+      "confidenceLevel": "medium",
+      "verificationStatus": "Founder opinion",
+      "sourceReferences": [
+        "internal:founder-profile"
+      ],
+      "lastUpdated": "2026-07-31"
+    },
+    {
+      "id": "human-marketing-voice",
+      "title": "Human Marketing Voice",
+      "summary": "Marketing copy should be human, casual, direct, useful, and free of generic AI tone.",
+      "detailedDescription": "For founder content and 4SCRN marketing, prefer natural language, short sections, clear claims, and no unsupported hype. Avoid dense paragraphs and over-polished corporate phrasing.",
+      "category": "Marketing",
+      "tags": [
+        "voice",
+        "copy",
+        "brand"
+      ],
+      "relatedEntities": [
+        "Donye Hamilton",
+        "4SCRN",
+        "Personal Branding"
+      ],
+      "confidenceLevel": "high",
+      "verificationStatus": "Verified",
+      "sourceReferences": [
+        "internal:writing-preferences"
+      ],
+      "lastUpdated": "2026-07-31"
+    },
+    {
+      "id": "technology-writing-lens",
+      "title": "Technology Writing Lens",
+      "summary": "Technology content should explain how software changes real work for founders and operators.",
+      "detailedDescription": "DonyeHamilton.com technology articles should connect AI, software, automation, and content systems back to practical founder operations and decision-making.",
+      "category": "Technology",
+      "tags": [
+        "software",
+        "automation",
+        "operator systems"
+      ],
+      "relatedEntities": [
+        "Hermes",
+        "PersonaOS",
+        "Content Engine"
+      ],
+      "confidenceLevel": "medium",
+      "verificationStatus": "Founder opinion",
+      "sourceReferences": [
+        "internal:founder-view"
+      ],
+      "lastUpdated": "2026-07-31"
+    },
+    {
+      "id": "personal-brand-consistency",
+      "title": "Personal Brand Consistency",
+      "summary": "DonyeHamilton.com should present Donye as a builder, founder, and operator with practical lessons.",
+      "detailedDescription": "Personal branding content should connect biography, projects, products, beliefs, and lessons while avoiding unsupported exaggeration. Founder stories should be reused consistently across articles.",
+      "category": "Personal Branding",
+      "tags": [
+        "personal brand",
+        "founder story",
+        "authority"
+      ],
+      "relatedEntities": [
+        "Donye Hamilton",
+        "DonyeHamilton.com"
+      ],
+      "confidenceLevel": "medium",
+      "verificationStatus": "Needs verification",
+      "sourceReferences": [
+        "internal:founder-profile"
+      ],
+      "lastUpdated": "2026-07-31"
+    }
+  ]
+}

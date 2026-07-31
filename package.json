@@ -12,7 +12,10 @@
     "content:draft": "node scripts/content-engine.mjs draft",
     "content:publish": "node scripts/content-engine.mjs publish",
     "editorial:analyze": "node scripts/editorial-intelligence.mjs",
-    "test:editorial-intelligence": "node scripts/verify-editorial-intelligence.mjs"
+    "test:editorial-intelligence": "node scripts/verify-editorial-intelligence.mjs",
+    "knowledge:build": "node scripts/knowledge-engine.mjs",
+    "knowledge:verify": "node scripts/knowledge-engine.mjs && node scripts/verify-knowledge-engine.mjs",
+    "test:knowledge-engine": "node scripts/verify-knowledge-engine.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "nodes": [
+    "4SCRN",
+    "Articles",
+    "Categories",
+    "Content Engine",
+    "Donye Hamilton",
+    "DonyeHamilton.com",
+    "Editorial Intelligence Engine",
+    "Events",
+    "Hermes",
+    "Keywords",
+    "Knowledge Engine",
+    "PersonaOS",
+    "Topics"
+  ],
+  "relationships": [
+    {
+      "subject": "Donye Hamilton",
+      "predicate": "founded",
+      "object": "4SCRN",
+      "confidence": "medium",
+      "verificationStatus": "Needs verification"
+    },
+    {
+      "subject": "Donye Hamilton",
+      "predicate": "writes_on",
+      "object": "DonyeHamilton.com",
+      "confidence": "medium",
+      "verificationStatus": "Needs verification"
+    },
+    {
+      "subject": "Content Engine",
+      "predicate": "manages",
+      "object": "Articles",
+      "confidence": "high",
+      "verificationStatus": "Verified"
+    },
+    {
+      "subject": "Editorial Intelligence Engine",
+      "predicate": "plans",
+      "object": "Articles",
+      "confidence": "high",
+      "verificationStatus": "Verified"
+    },
+    {
+      "subject": "Knowledge Engine",
+      "predicate": "verifies",
+      "object": "Articles",
+      "confidence": "high",
+      "verificationStatus": "Verified"
+    },
+    {
+      "subject": "Hermes",
+      "predicate": "powers",
+      "object": "PersonaOS",
+      "confidence": "medium",
+      "verificationStatus": "Founder opinion"
+    },
+    {
+      "subject": "4SCRN",
+      "predicate": "connects_to_topic",
+      "object": "Technology",
+      "confidence": "medium",
+      "verificationStatus": "Verified"
+    }
+  ],
+  "queryableRelationshipFields": [
+    "subject",
+    "predicate",
+    "object",
+    "confidence",
+    "verificationStatus"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "subsystem": "Knowledge & Research Engine",
+  "entryCount": 10,
+  "categories": [
+    "Donye Hamilton",
+    "4SCRN",
+    "Hermes",
+    "PersonaOS",
+    "AI",
+    "SEO",
+    "Entrepreneurship",
+    "Marketing",
+    "Technology",
+    "Personal Branding"
+  ],
+  "founderProfileReady": true,
+  "relationshipCount": 7,
+  "sourceCount": 5,
+  "researchQueueCount": 4,
+  "verificationCounts": {
+    "Needs verification": 3,
+    "Verified": 4,
+    "Founder opinion": 3
+  },
+  "contentIntegration": {
+    "reuseApprovedFounderKnowledge": true,
+    "reuseApprovedTerminology": true,
+    "suggestInternalLinks": true,
+    "reuseVerifiedFacts": true,
+    "reuseApprovedCitations": true,
+    "avoidContradictoryInformation": true,
+    "preserveWritingConsistency": true,
+    "publishAutomatically": false
+  }
+}

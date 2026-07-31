@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "sources": [
+    {
+      "id": "official-4scrn",
+      "title": "4SCRN Official Website",
+      "organization": "4SCRN",
+      "url": "https://www.4scrn.com",
+      "publicationDate": "",
+      "lastVerified": "2026-07-31",
+      "topics": [
+        "4SCRN",
+        "product"
+      ],
+      "reliabilityRating": "high",
+      "sourceType": "Official documentation"
+    },
+    {
+      "id": "internal-founder-profile",
+      "title": "Founder Profile Internal Knowledge",
+      "organization": "DonyeHamilton.com Content Engine",
+      "url": "internal://founder-profile",
+      "publicationDate": "",
+      "lastVerified": "2026-07-31",
+      "topics": [
+        "Donye Hamilton",
+        "founder"
+      ],
+      "reliabilityRating": "medium",
+      "sourceType": "Internal knowledge"
+    },
+    {
+      "id": "internal-editorial-intelligence",
+      "title": "Editorial Intelligence Engine Reports",
+      "organization": "DonyeHamilton.com Content Engine",
+      "url": "internal://content/reports",
+      "publicationDate": "2026-07-31",
+      "lastVerified": "2026-07-31",
+      "topics": [
+        "SEO",
+        "content",
+        "editorial"
+      ],
+      "reliabilityRating": "high",
+      "sourceType": "Internal knowledge"
+    },
+    {
+      "id": "google-search-central",
+      "title": "Google Search Central Documentation",
+      "organization": "Google",
+      "url": "https://developers.google.com/search/docs",
+      "publicationDate": "",
+      "lastVerified": "",
+      "topics": [
+        "SEO",
+        "search"
+      ],
+      "reliabilityRating": "high",
+      "sourceType": "Official documentation"
+    },
+    {
+      "id": "nist-ai-risk",
+      "title": "AI Risk Management Framework",
+      "organization": "NIST",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "publicationDate": "",
+      "lastVerified": "",
+      "topics": [
+        "AI",
+        "risk",
+        "governance"
+      ],
+      "reliabilityRating": "high",
+      "sourceType": "Government"
+    }
+  ]
+}

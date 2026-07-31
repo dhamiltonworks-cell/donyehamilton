@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "questions": [
+    {
+      "id": "verify-founder-biography",
+      "question": "Which biography details are founder-approved for public DonyeHamilton.com articles?",
+      "topic": "Donye Hamilton",
+      "priority": "high",
+      "status": "open",
+      "reason": "Avoid unsupported biography claims."
+    },
+    {
+      "id": "verify-personaos-public-status",
+      "question": "What public wording should describe PersonaOS current status?",
+      "topic": "PersonaOS",
+      "priority": "high",
+      "status": "open",
+      "reason": "Prevent future-platform claims from sounding launched prematurely."
+    },
+    {
+      "id": "verify-4scrn-metrics",
+      "question": "Which 4SCRN usage, download, or customer metrics may be cited?",
+      "topic": "4SCRN",
+      "priority": "medium",
+      "status": "open",
+      "reason": "Quantitative marketing claims need proof."
+    },
+    {
+      "id": "seo-ai-statistics",
+      "question": "Which current AI/search/SEO statistics should support future articles?",
+      "topic": "SEO",
+      "priority": "medium",
+      "status": "open",
+      "reason": "External stats must be current before publication."
+    }
+  ]
+}

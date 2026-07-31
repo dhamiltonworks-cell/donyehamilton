@@ -11,6 +11,7 @@ This repository publishes article pages through GitHub and Vercel, but nothing s
 - `content/images/` stores future article images and approved media.
 - `content/clusters/` stores topic-cluster planning files.
 - `content/templates/` stores reusable article templates.
+- `content/knowledge/` stores the Knowledge Engine reports: Founder Profile, Entity Graph, Source Library, Research Queue, Verification Report, Knowledge Summary, and reusable verified facts.
 - `src/content/articles/` remains as a legacy compatibility fallback only.
 
 The site reads published articles only. Drafts do not render on `/articles`, do not generate article routes, and do not enter the sitemap.
@@ -111,6 +112,29 @@ Generated reports:
 - `content/reports/publishing-calendar.json`
 
 These reports are deterministic, machine-readable, and safe for future dashboards. Search Console intelligence falls back to content analysis when no Search Console report is available locally.
+
+## Knowledge Engine workflow
+
+Build or refresh the reusable knowledge foundation:
+
+```bash
+npm run knowledge:build
+npm run knowledge:verify
+```
+
+Generated reports:
+
+- `content/knowledge/knowledge-base.json`
+- `content/knowledge/founder-profile.json`
+- `content/knowledge/entity-graph.json`
+- `content/knowledge/source-library.json`
+- `content/knowledge/research-queue.json`
+- `content/knowledge/verification-report.json`
+- `content/knowledge/knowledge-summary.json`
+
+The Knowledge Engine is independent from articles. Future drafts should reuse approved Founder Profile language, preferred terminology, verified facts, approved citations, internal-link suggestions, and the research queue before publication.
+
+The verification report separates factual claims into: verified facts, needs verification, founder opinion, prediction, and marketing statement. Consistency corrections remain recommendations only.
 
 ## Safety rules
 

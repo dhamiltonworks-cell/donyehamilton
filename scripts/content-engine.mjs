@@ -12,6 +12,8 @@ const imagesDir = join(contentRoot, "images");
 const clustersDir = join(contentRoot, "clusters");
 const templatesDir = join(contentRoot, "templates");
 const reportsDir = join(contentRoot, "reports");
+const knowledgeDir = join(contentRoot, "knowledge");
+const knowledgeSummaryFile = join(knowledgeDir, "knowledge-summary.json");
 
 const requiredFields = [
   "title",
@@ -36,9 +38,27 @@ const requiredFields = [
 ];
 
 function ensureDirectories() {
-  for (const directory of [draftsDir, publishedDir, imagesDir, clustersDir, templatesDir, reportsDir]) {
+  for (const directory of [draftsDir, publishedDir, imagesDir, clustersDir, templatesDir, reportsDir, knowledgeDir]) {
     mkdirSync(directory, { recursive: true });
   }
+}
+
+function loadKnowledgeEngineContext() {
+  if (!existsSync(knowledgeSummaryFile)) {
+    return {
+      status: "unavailable",
+      reason: "Knowledge Engine reports are missing. Run npm run knowledge:build before using founder knowledge in future drafts.",
+    };
+  }
+  const summary = JSON.parse(readFileSync(knowledgeSummaryFile, "utf8"));
+  return {
+    status: "available",
+    source: "content/knowledge/knowledge-summary.json",
+    reusableFounderKnowledge: summary.contentIntegration?.reuseApprovedFounderKnowledge === true,
+    reusableTerminology: summary.contentIntegration?.reuseApprovedTerminology === true,
+    verifiedFacts: summary.verificationCounts?.Verified ?? 0,
+    researchQueueCount: summary.researchQueueCount ?? 0,
+  };
 }
 
 function slugify(value) {
@@ -100,6 +120,8 @@ function validateAll() {
   }
 
   console.log(`SUMMARY articles=${results.length} pass=${results.length - failures.length} fail=${failures.length}`);
+  const knowledgeContext = loadKnowledgeEngineContext();
+  console.log(`Knowledge Engine: ${knowledgeContext.status}`);
   if (failures.length) process.exit(1);
 }
 

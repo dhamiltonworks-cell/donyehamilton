@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "name": "Donye Hamilton",
+  "biography": "Donye Hamilton is a founder and builder focused on 4SCRN, Hermes, AI operations, content systems, and practical technology. Public biography details should be founder-approved before publication.",
+  "timeline": [
+    {
+      "period": "Current",
+      "event": "Building 4SCRN and Hermes as founder-led product and operational systems.",
+      "verificationStatus": "Needs verification"
+    },
+    {
+      "period": "Current",
+      "event": "Building DonyeHamilton.com into a canonical source of record for founder-led writing.",
+      "verificationStatus": "Verified"
+    },
+    {
+      "period": "Future",
+      "event": "Extending reusable Hermes patterns toward PersonaOS for client-specific AI operating systems.",
+      "verificationStatus": "Founder opinion"
+    }
+  ],
+  "companies": [
+    "4SCRN",
+    "Abraxas Innovations"
+  ],
+  "products": [
+    "4SCRN",
+    "Hermes",
+    "PersonaOS"
+  ],
+  "projects": [
+    "DonyeHamilton.com Content Engine",
+    "Editorial Intelligence Engine",
+    "Knowledge & Research Engine",
+    "4SCRN Growth Engine"
+  ],
+  "skills": [
+    "founder operations",
+    "AI workflows",
+    "content strategy",
+    "SEO",
+    "marketing",
+    "software systems",
+    "automation"
+  ],
+  "mission": "Build practical AI and software systems that help founders operate, create, learn, and grow with more leverage.",
+  "writingStyle": [
+    "natural",
+    "clear",
+    "founder-led",
+    "direct",
+    "educational",
+    "short paragraphs",
+    "no AI tone"
+  ],
+  "coreBeliefs": [
+    "AI should support real workflows.",
+    "Publishing needs approval gates.",
+    "Founder knowledge should compound into reusable systems.",
+    "Marketing should sound human."
+  ],
+  "frequentlyDiscussedTopics": [
+    "AI agents",
+    "4SCRN",
+    "Hermes",
+    "PersonaOS",
+    "SEO",
+    "entrepreneurship",
+    "personal branding",
+    "technology operations"
+  ],
+  "preferredTerminology": [
+    "4SCRN",
+    "Hermes",
+    "PersonaOS",
+    "Content Engine",
+    "Editorial Intelligence Engine",
+    "Knowledge Engine",
+    "Founder Review",
+    "approval-gated",
+    "source of record"
+  ],
+  "achievements": [],
+  "milestones": [
+    "Phase 2 approval-gated content workflow",
+    "Phase 3 flagship AI personal branding pillar draft",
+    "Phase 4 Editorial Intelligence Engine",
+    "Phase 5 Knowledge & Research Engine"
+  ],
+  "futureGoals": [
+    "Use DonyeHamilton.com as a durable source of record",
+    "Power future PersonaOS clients with reusable knowledge foundations"
+  ],
+  "writingPreferences": [
+    "separate facts from opinion",
+    "mark unsupported claims",
+    "keep drafts approval-gated",
+    "avoid dense corporate language",
+    "use founder-specific examples"
+  ]
+}
