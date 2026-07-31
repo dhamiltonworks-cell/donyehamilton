@@ -6,6 +6,15 @@
   --foreground: #f8fafc;
   --accent: #67e8f9;
   --muted: #94a3b8;
+  --dashboard-bg: #08090a;
+  --dashboard-panel: #0d0e12;
+  --dashboard-surface: rgba(255, 255, 255, 0.045);
+  --dashboard-card: rgba(255, 255, 255, 0.032);
+  --dashboard-border: rgba(255, 255, 255, 0.08);
+  --dashboard-text: #f7f8f8;
+  --dashboard-muted: #8a8f98;
+  --dashboard-soft: #62666d;
+  --dashboard-accent: #7170ff;
 }
 
 * {
@@ -102,6 +111,23 @@ textarea {
   font-weight: 700;
   letter-spacing: 0.24em;
   text-transform: uppercase;
+}
+
+.dashboard-shell {
+  font-feature-settings: "cv01", "ss03";
+  background: var(--dashboard-bg);
+}
+
+.dashboard-card {
+  border: 1px solid var(--dashboard-border);
+  background: var(--dashboard-card);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+
+@media (max-width: 1023px) {
+  .dashboard-shell {
+    padding-bottom: 2rem;
+  }
 }
 
 @media (max-width: 767px) {
