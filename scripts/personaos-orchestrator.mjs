@@ -182,7 +182,21 @@ function makeServiceRegistry() {
     ["crm", "CRM", "planned", "future"],
     ["personaosClients", "PersonaOS Clients", "planned", "future"],
   ];
-  return { schemaVersion: 1, generatedAt, extensionPattern: "register_service_without_changing_orchestrator_core", services: services.map(([id, name, status, source]) => ({ id, name, status, source, productionAction: false, registered: true })) };
+  const baseServices = services.map(([id, name, status, source]) => ({ id, name, status, source, productionAction: false, registered: true }));
+  const pluginRegistry = readJson(join(contentRoot, "integrations", "plugin-registry.json"), { plugins: [] });
+  const pluginServices = (pluginRegistry.plugins ?? []).map((plugin) => ({
+    id: plugin.id,
+    pluginId: plugin.id,
+    name: plugin.name,
+    status: plugin.credentialStatus === "available" ? "registered_report_only" : "registered_credentials_pending",
+    source: "content/integrations/plugin-registry.json",
+    productionAction: false,
+    registered: true,
+    pluginVersion: plugin.version,
+    category: plugin.category,
+  }));
+  const merged = new Map([...baseServices, ...pluginServices].map((service) => [service.id, service]));
+  return { schemaVersion: 1, generatedAt, extensionPattern: "register_service_without_changing_orchestrator_core", services: [...merged.values()].sort((a, b) => a.id.localeCompare(b.id)) };
 }
 function makeHealth(articles, readiness, knowledge) {
   const readinessArticles = readiness.articles ?? [];

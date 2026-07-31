@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "pluginSystem": {
+    "interface": [
+      "connect",
+      "authenticate",
+      "health",
+      "validate",
+      "execute",
+      "rollback",
+      "disconnect"
+    ],
+    "supports": [
+      "plugin registration",
+      "plugin discovery",
+      "plugin versioning",
+      "plugin configuration",
+      "plugin health monitoring",
+      "dependency validation"
+    ],
+    "productionActionsBlocked": true,
+    "secretsStoredInRepo": false
+  },
+  "plugins": [
+    {
+      "id": "google-search-console",
+      "name": "Google Search Console Plugin",
+      "category": "search",
+      "version": "1.0.0",
+      "registered": true,
+      "discovery": true,
+      "interface": [
+        "connect",
+        "authenticate",
+        "health",
+        "validate",
+        "execute",
+        "rollback",
+        "disconnect"
+      ],
+      "configuration": {
+        "mode": "report-only",
+        "productionActionsBlocked": true,
+        "credentialVariables": [
+          "GOOGLE_APPLICATION_CREDENTIALS",
+          "GOOGLE_SEARCH_CONSOLE_SITE_URL"
+        ],
+        "secretsStoredInRepo": false,
+        "approvalRequiredForExecute": true
+      },
+      "capabilities": [
+        "propertyDiscovery",
+        "credentialValidation",
+        "indexingRequests",
+        "indexingStatus",
+        "sitemapVerification",
+        "crawlErrorRetrieval",
+        "indexingHistory"
+      ],
+      "dependencies": [
+        "sitemap",
+        "publishedUrl",
+        "founderApproval"
+      ],
+      "providerAgnostic": false,
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "google-analytics-4",
+      "name": "Google Analytics 4 Plugin",
+      "category": "analytics",
+      "version": "1.0.0",
+      "registered": true,
+      "discovery": true,
+      "interface": [
+        "connect",
+        "authenticate",
+        "health",
+        "validate",
+        "execute",
+        "rollback",
+        "disconnect"
+      ],
+      "configuration": {
+        "mode": "report-only",
+        "productionActionsBlocked": true,
+        "credentialVariables": [
+          "GA4_PROPERTY_ID",
+          "GOOGLE_APPLICATION_CREDENTIALS"
+        ],
+        "secretsStoredInRepo": false,
+        "approvalRequiredForExecute": true
+      },
+      "capabilities": [
+        "pageViews",
+        "sessions",
+        "users",
+        "engagement",
+        "acquisition",
+        "articlePerformance",
+        "organicTraffic",
+        "customMetrics"
+      ],
+      "dependencies": [
+        "publishedUrl"
+      ],
+      "providerAgnostic": false,
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "github",
+      "name": "GitHub Plugin",
+      "category": "deployment",
+      "version": "1.0.0",
+      "registered": true,
+      "discovery": true,
+      "interface": [
+        "connect",
+        "authenticate",
+        "health",
+        "validate",
+        "execute",
+        "rollback",
+        "disconnect"
+      ],
+      "configuration": {
+        "mode": "report-only",
+        "productionActionsBlocked": true,
+        "credentialVariables": [
+          "GITHUB_TOKEN"
+        ],
+        "secretsStoredInRepo": false,
+        "approvalRequiredForExecute": true
+      },
+      "capabilities": [
+        "repositoryValidation",
+        "branchStatus",
+        "pullRequestPreparation",
+        "releasePreparation",
+        "deploymentReadiness",
+        "commitVerification"
+      ],
+      "dependencies": [
+        "gitRepository",
+        "featureBranch",
+        "founderApproval"
+      ],
+      "providerAgnostic": false,
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel Plugin",
+      "category": "deployment",
+      "version": "1.0.0",
+      "registered": true,
+      "discovery": true,
+      "interface": [
+        "connect",
+        "authenticate",
+        "health",
+        "validate",
+        "execute",
+        "rollback",
+        "disconnect"
+      ],
+      "configuration": {
+        "mode": "report-only",
+        "productionActionsBlocked": true,
+        "credentialVariables": [
+          "VERCEL_TOKEN",
+          "VERCEL_PROJECT_ID",
+          "VERCEL_ORG_ID"
+        ],
+        "secretsStoredInRepo": false,
+        "approvalRequiredForExecute": true
+      },
+      "capabilities": [
+        "deploymentPreparation",
+        "deploymentStatusRetrieval",
+        "deploymentVerification",
+        "rollbackPlanning",
+        "productionVerification"
+      ],
+      "dependencies": [
+        "github",
+        "approvedPullRequest",
+        "founderApproval"
+      ],
+      "providerAgnostic": false,
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "linkedin",
+      "name": "Linkedin Social Plugin",
+      "category": "social",
+      "version": "1.0.0",
+      "registered": true,
+      "discovery": true,
+      "interface": [
+        "connect",
+        "authenticate",
+        "health",
+        "validate",
+        "execute",
+        "rollback",
+        "disconnect"
+      ],
+      "configuration": {
+        "mode": "report-only",
+        "productionActionsBlocked": true,
+        "credentialVariables": [
+          "LINKEDIN_CLIENT_ID",
+          "LINKEDIN_CLIENT_SECRET",
+          "LINKEDIN_ACCESS_TOKEN"
+        ],
+        "secretsStoredInRepo": false,
+        "approvalRequiredForExecute": true
+      },
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "dependencies": [
+        "approvedArticle",
+        "socialPackage",
+        "founderApproval"
+      ],
+      "providerAgnostic": false,
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "x",
+      "name": "X Social Plugin",
+      "category": "social",
+      "version": "1.0.0",
+      "registered": true,
+      "discovery": true,
+      "interface": [
+        "connect",
+        "authenticate",
+        "health",
+        "validate",
+        "execute",
+        "rollback",
+        "disconnect"
+      ],
+      "configuration": {
+        "mode": "report-only",
+        "productionActionsBlocked": true,
+        "credentialVariables": [
+          "X_API_KEY",
+          "X_API_SECRET",
+          "X_ACCESS_TOKEN",
+          "X_ACCESS_TOKEN_SECRET",
+          "X_BEARER_TOKEN"
+        ],
+        "secretsStoredInRepo": false,
+        "approvalRequiredForExecute": true
+      },
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "dependencies": [
+        "approvedArticle",
+        "socialPackage",
+        "founderApproval"
+      ],
+      "providerAgnostic": false,
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook Social Plugin",
+      "category": "social",
+      "version": "1.0.0",
+      "registered": true,
+      "discovery": true,
+      "interface": [
+        "connect",
+        "authenticate",
+        "health",
+        "validate",
+        "execute",
+        "rollback",
+        "disconnect"
+      ],
+      "configuration": {
+        "mode": "report-only",
+        "productionActionsBlocked": true,
+        "credentialVariables": [
+          "META_APP_ID",
+          "META_APP_SECRET",
+          "META_ACCESS_TOKEN",
+          "META_PAGE_ACCESS_TOKEN"
+        ],
+        "secretsStoredInRepo": false,
+        "approvalRequiredForExecute": true
+      },
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "dependencies": [
+        "approvedArticle",
+        "socialPackage",
+        "founderApproval"
+      ],
+      "providerAgnostic": false,
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram Social Plugin",
+      "category": "social",
+      "version": "1.0.0",
+      "registered": true,
+      "discovery": true,
+      "interface": [
+        "connect",
+        "authenticate",
+        "health",
+        "validate",
+        "execute",
+        "rollback",
+        "disconnect"
+      ],
+      "configuration": {
+        "mode": "report-only",
+        "productionActionsBlocked": true,
+        "credentialVariables": [
+          "META_APP_ID",
+          "META_APP_SECRET",
+          "INSTAGRAM_BUSINESS_ACCOUNT_ID",
+          "META_PAGE_ACCESS_TOKEN"
+        ],
+        "secretsStoredInRepo": false,
+        "approvalRequiredForExecute": true
+      },
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "dependencies": [
+        "approvedArticle",
+        "socialPackage",
+        "founderApproval"
+      ],
+      "providerAgnostic": false,
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "threads",
+      "name": "Threads Social Plugin",
+      "category": "social",
+      "version": "1.0.0",
+      "registered": true,
+      "discovery": true,
+      "interface": [
+        "connect",
+        "authenticate",
+        "health",
+        "validate",
+        "execute",
+        "rollback",
+        "disconnect"
+      ],
+      "configuration": {
+        "mode": "report-only",
+        "productionActionsBlocked": true,
+        "credentialVariables": [
+          "THREADS_CLIENT_ID",
+          "THREADS_CLIENT_SECRET",
+          "THREADS_ACCESS_TOKEN"
+        ],
+        "secretsStoredInRepo": false,
+        "approvalRequiredForExecute": true
+      },
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "dependencies": [
+        "approvedArticle",
+        "socialPackage",
+        "founderApproval"
+      ],
+      "providerAgnostic": false,
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "youtube",
+      "name": "Youtube Social Plugin",
+      "category": "social",
+      "version": "1.0.0",
+      "registered": true,
+      "discovery": true,
+      "interface": [
+        "connect",
+        "authenticate",
+        "health",
+        "validate",
+        "execute",
+        "rollback",
+        "disconnect"
+      ],
+      "configuration": {
+        "mode": "report-only",
+        "productionActionsBlocked": true,
+        "credentialVariables": [
+          "YOUTUBE_API_KEY",
+          "YOUTUBE_CLIENT_ID",
+          "YOUTUBE_CLIENT_SECRET"
+        ],
+        "secretsStoredInRepo": false,
+        "approvalRequiredForExecute": true
+      },
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "dependencies": [
+        "approvedArticle",
+        "socialPackage",
+        "founderApproval"
+      ],
+      "providerAgnostic": false,
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "newsletter",
+      "name": "Newsletter Plugin",
+      "category": "audience",
+      "version": "1.0.0",
+      "registered": true,
+      "discovery": true,
+      "interface": [
+        "connect",
+        "authenticate",
+        "health",
+        "validate",
+        "execute",
+        "rollback",
+        "disconnect"
+      ],
+      "configuration": {
+        "mode": "report-only",
+        "productionActionsBlocked": true,
+        "credentialVariables": [
+          "NEWSLETTER_PROVIDER",
+          "NEWSLETTER_API_KEY"
+        ],
+        "secretsStoredInRepo": false,
+        "approvalRequiredForExecute": true
+      },
+      "capabilities": [
+        "subscriberSync",
+        "campaignPreparation",
+        "segmentation",
+        "audienceHealth"
+      ],
+      "dependencies": [
+        "approvedArticle",
+        "founderApproval"
+      ],
+      "providerAgnostic": true,
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "crm",
+      "name": "CRM Plugin",
+      "category": "audience",
+      "version": "1.0.0",
+      "registered": true,
+      "discovery": true,
+      "interface": [
+        "connect",
+        "authenticate",
+        "health",
+        "validate",
+        "execute",
+        "rollback",
+        "disconnect"
+      ],
+      "configuration": {
+        "mode": "report-only",
+        "productionActionsBlocked": true,
+        "credentialVariables": [
+          "CRM_PROVIDER",
+          "CRM_API_KEY"
+        ],
+        "secretsStoredInRepo": false,
+        "approvalRequiredForExecute": true
+      },
+      "capabilities": [
+        "subscriberSync",
+        "campaignPreparation",
+        "segmentation",
+        "audienceHealth"
+      ],
+      "dependencies": [
+        "approvedAudiencePlan",
+        "founderApproval"
+      ],
+      "providerAgnostic": true,
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "productionActionsBlocked": true
+    }
+  ]
+}

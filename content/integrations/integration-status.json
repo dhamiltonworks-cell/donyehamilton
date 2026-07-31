@@ -1,0 +1,865 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "subsystem": "PersonaOS Integration & Automation Layer",
+  "productionActionsBlocked": true,
+  "productionActionsExecuted": false,
+  "integrations": [
+    {
+      "id": "google-search-console",
+      "name": "Google Search Console Plugin",
+      "category": "search",
+      "version": "1.0.0",
+      "status": "waiting_for_credentials",
+      "capabilities": [
+        "propertyDiscovery",
+        "credentialValidation",
+        "indexingRequests",
+        "indexingStatus",
+        "sitemapVerification",
+        "crawlErrorRetrieval",
+        "indexingHistory"
+      ],
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "liveIndexingExecuted": false,
+      "productionActionsExecuted": false,
+      "automaticPosting": false,
+      "interfaceContracts": [
+        {
+          "method": "connect",
+          "pluginId": "google-search-console",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "authenticate",
+          "pluginId": "google-search-console",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "health",
+          "pluginId": "google-search-console",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "status, latency, quota, credential state"
+        },
+        {
+          "method": "validate",
+          "pluginId": "google-search-console",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "execute",
+          "pluginId": "google-search-console",
+          "productionAction": "blocked_without_founder_approval",
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "rollback",
+          "pluginId": "google-search-console",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "disconnect",
+          "pluginId": "google-search-console",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        }
+      ]
+    },
+    {
+      "id": "google-analytics-4",
+      "name": "Google Analytics 4 Plugin",
+      "category": "analytics",
+      "version": "1.0.0",
+      "status": "waiting_for_credentials",
+      "capabilities": [
+        "pageViews",
+        "sessions",
+        "users",
+        "engagement",
+        "acquisition",
+        "articlePerformance",
+        "organicTraffic",
+        "customMetrics"
+      ],
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "liveIndexingExecuted": false,
+      "productionActionsExecuted": false,
+      "automaticPosting": false,
+      "interfaceContracts": [
+        {
+          "method": "connect",
+          "pluginId": "google-analytics-4",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "authenticate",
+          "pluginId": "google-analytics-4",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "health",
+          "pluginId": "google-analytics-4",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "status, latency, quota, credential state"
+        },
+        {
+          "method": "validate",
+          "pluginId": "google-analytics-4",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "execute",
+          "pluginId": "google-analytics-4",
+          "productionAction": "blocked_without_founder_approval",
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "rollback",
+          "pluginId": "google-analytics-4",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "disconnect",
+          "pluginId": "google-analytics-4",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub Plugin",
+      "category": "deployment",
+      "version": "1.0.0",
+      "status": "waiting_for_credentials",
+      "capabilities": [
+        "repositoryValidation",
+        "branchStatus",
+        "pullRequestPreparation",
+        "releasePreparation",
+        "deploymentReadiness",
+        "commitVerification"
+      ],
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "liveIndexingExecuted": false,
+      "productionActionsExecuted": false,
+      "automaticPosting": false,
+      "interfaceContracts": [
+        {
+          "method": "connect",
+          "pluginId": "github",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "authenticate",
+          "pluginId": "github",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "health",
+          "pluginId": "github",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "status, latency, quota, credential state"
+        },
+        {
+          "method": "validate",
+          "pluginId": "github",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "execute",
+          "pluginId": "github",
+          "productionAction": "blocked_without_founder_approval",
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "rollback",
+          "pluginId": "github",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "disconnect",
+          "pluginId": "github",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        }
+      ]
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel Plugin",
+      "category": "deployment",
+      "version": "1.0.0",
+      "status": "waiting_for_credentials",
+      "capabilities": [
+        "deploymentPreparation",
+        "deploymentStatusRetrieval",
+        "deploymentVerification",
+        "rollbackPlanning",
+        "productionVerification"
+      ],
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "liveIndexingExecuted": false,
+      "productionActionsExecuted": false,
+      "automaticPosting": false,
+      "interfaceContracts": [
+        {
+          "method": "connect",
+          "pluginId": "vercel",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "authenticate",
+          "pluginId": "vercel",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "health",
+          "pluginId": "vercel",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "status, latency, quota, credential state"
+        },
+        {
+          "method": "validate",
+          "pluginId": "vercel",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "execute",
+          "pluginId": "vercel",
+          "productionAction": "blocked_without_founder_approval",
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "rollback",
+          "pluginId": "vercel",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "disconnect",
+          "pluginId": "vercel",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        }
+      ]
+    },
+    {
+      "id": "linkedin",
+      "name": "Linkedin Social Plugin",
+      "category": "social",
+      "version": "1.0.0",
+      "status": "waiting_for_credentials",
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "liveIndexingExecuted": false,
+      "productionActionsExecuted": false,
+      "automaticPosting": false,
+      "interfaceContracts": [
+        {
+          "method": "connect",
+          "pluginId": "linkedin",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "authenticate",
+          "pluginId": "linkedin",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "health",
+          "pluginId": "linkedin",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "status, latency, quota, credential state"
+        },
+        {
+          "method": "validate",
+          "pluginId": "linkedin",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "execute",
+          "pluginId": "linkedin",
+          "productionAction": "blocked_without_founder_approval",
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "rollback",
+          "pluginId": "linkedin",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "disconnect",
+          "pluginId": "linkedin",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        }
+      ]
+    },
+    {
+      "id": "x",
+      "name": "X Social Plugin",
+      "category": "social",
+      "version": "1.0.0",
+      "status": "waiting_for_credentials",
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "liveIndexingExecuted": false,
+      "productionActionsExecuted": false,
+      "automaticPosting": false,
+      "interfaceContracts": [
+        {
+          "method": "connect",
+          "pluginId": "x",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "authenticate",
+          "pluginId": "x",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "health",
+          "pluginId": "x",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "status, latency, quota, credential state"
+        },
+        {
+          "method": "validate",
+          "pluginId": "x",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "execute",
+          "pluginId": "x",
+          "productionAction": "blocked_without_founder_approval",
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "rollback",
+          "pluginId": "x",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "disconnect",
+          "pluginId": "x",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        }
+      ]
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook Social Plugin",
+      "category": "social",
+      "version": "1.0.0",
+      "status": "waiting_for_credentials",
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "liveIndexingExecuted": false,
+      "productionActionsExecuted": false,
+      "automaticPosting": false,
+      "interfaceContracts": [
+        {
+          "method": "connect",
+          "pluginId": "facebook",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "authenticate",
+          "pluginId": "facebook",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "health",
+          "pluginId": "facebook",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "status, latency, quota, credential state"
+        },
+        {
+          "method": "validate",
+          "pluginId": "facebook",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "execute",
+          "pluginId": "facebook",
+          "productionAction": "blocked_without_founder_approval",
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "rollback",
+          "pluginId": "facebook",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "disconnect",
+          "pluginId": "facebook",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        }
+      ]
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram Social Plugin",
+      "category": "social",
+      "version": "1.0.0",
+      "status": "waiting_for_credentials",
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "liveIndexingExecuted": false,
+      "productionActionsExecuted": false,
+      "automaticPosting": false,
+      "interfaceContracts": [
+        {
+          "method": "connect",
+          "pluginId": "instagram",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "authenticate",
+          "pluginId": "instagram",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "health",
+          "pluginId": "instagram",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "status, latency, quota, credential state"
+        },
+        {
+          "method": "validate",
+          "pluginId": "instagram",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "execute",
+          "pluginId": "instagram",
+          "productionAction": "blocked_without_founder_approval",
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "rollback",
+          "pluginId": "instagram",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "disconnect",
+          "pluginId": "instagram",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        }
+      ]
+    },
+    {
+      "id": "threads",
+      "name": "Threads Social Plugin",
+      "category": "social",
+      "version": "1.0.0",
+      "status": "waiting_for_credentials",
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "liveIndexingExecuted": false,
+      "productionActionsExecuted": false,
+      "automaticPosting": false,
+      "interfaceContracts": [
+        {
+          "method": "connect",
+          "pluginId": "threads",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "authenticate",
+          "pluginId": "threads",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "health",
+          "pluginId": "threads",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "status, latency, quota, credential state"
+        },
+        {
+          "method": "validate",
+          "pluginId": "threads",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "execute",
+          "pluginId": "threads",
+          "productionAction": "blocked_without_founder_approval",
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "rollback",
+          "pluginId": "threads",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "disconnect",
+          "pluginId": "threads",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        }
+      ]
+    },
+    {
+      "id": "youtube",
+      "name": "Youtube Social Plugin",
+      "category": "social",
+      "version": "1.0.0",
+      "status": "waiting_for_credentials",
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "liveIndexingExecuted": false,
+      "productionActionsExecuted": false,
+      "automaticPosting": false,
+      "interfaceContracts": [
+        {
+          "method": "connect",
+          "pluginId": "youtube",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "authenticate",
+          "pluginId": "youtube",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "health",
+          "pluginId": "youtube",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "status, latency, quota, credential state"
+        },
+        {
+          "method": "validate",
+          "pluginId": "youtube",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "execute",
+          "pluginId": "youtube",
+          "productionAction": "blocked_without_founder_approval",
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "rollback",
+          "pluginId": "youtube",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "disconnect",
+          "pluginId": "youtube",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        }
+      ]
+    },
+    {
+      "id": "newsletter",
+      "name": "Newsletter Plugin",
+      "category": "audience",
+      "version": "1.0.0",
+      "status": "waiting_for_credentials",
+      "capabilities": [
+        "subscriberSync",
+        "campaignPreparation",
+        "segmentation",
+        "audienceHealth"
+      ],
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "liveIndexingExecuted": false,
+      "productionActionsExecuted": false,
+      "automaticPosting": false,
+      "interfaceContracts": [
+        {
+          "method": "connect",
+          "pluginId": "newsletter",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "authenticate",
+          "pluginId": "newsletter",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "health",
+          "pluginId": "newsletter",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "status, latency, quota, credential state"
+        },
+        {
+          "method": "validate",
+          "pluginId": "newsletter",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "execute",
+          "pluginId": "newsletter",
+          "productionAction": "blocked_without_founder_approval",
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "rollback",
+          "pluginId": "newsletter",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "disconnect",
+          "pluginId": "newsletter",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        }
+      ]
+    },
+    {
+      "id": "crm",
+      "name": "CRM Plugin",
+      "category": "audience",
+      "version": "1.0.0",
+      "status": "waiting_for_credentials",
+      "capabilities": [
+        "subscriberSync",
+        "campaignPreparation",
+        "segmentation",
+        "audienceHealth"
+      ],
+      "credentialStatus": "unavailable",
+      "healthStatus": "waiting_for_credentials",
+      "liveIndexingExecuted": false,
+      "productionActionsExecuted": false,
+      "automaticPosting": false,
+      "interfaceContracts": [
+        {
+          "method": "connect",
+          "pluginId": "crm",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "authenticate",
+          "pluginId": "crm",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "health",
+          "pluginId": "crm",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "status, latency, quota, credential state"
+        },
+        {
+          "method": "validate",
+          "pluginId": "crm",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "execute",
+          "pluginId": "crm",
+          "productionAction": "blocked_without_founder_approval",
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "rollback",
+          "pluginId": "crm",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        },
+        {
+          "method": "disconnect",
+          "pluginId": "crm",
+          "productionAction": false,
+          "reportOnly": true,
+          "returns": "structured result with errors and rollback plan"
+        }
+      ]
+    }
+  ]
+}

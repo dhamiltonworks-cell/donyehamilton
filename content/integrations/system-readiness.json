@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "productionActionsBlocked": true,
+  "productionActions": [
+    "publish",
+    "deploy",
+    "push",
+    "merge",
+    "request_indexing",
+    "post_to_social",
+    "modify_production_credentials"
+  ],
+  "readinessScore": 0,
+  "status": "integration_framework_ready_credentials_pending",
+  "blockers": [
+    {
+      "id": "google-search-console",
+      "reason": "credentials unavailable"
+    },
+    {
+      "id": "google-analytics-4",
+      "reason": "credentials unavailable"
+    },
+    {
+      "id": "github",
+      "reason": "credentials unavailable"
+    },
+    {
+      "id": "vercel",
+      "reason": "credentials unavailable"
+    },
+    {
+      "id": "linkedin",
+      "reason": "credentials unavailable"
+    },
+    {
+      "id": "x",
+      "reason": "credentials unavailable"
+    },
+    {
+      "id": "facebook",
+      "reason": "credentials unavailable"
+    },
+    {
+      "id": "instagram",
+      "reason": "credentials unavailable"
+    },
+    {
+      "id": "threads",
+      "reason": "credentials unavailable"
+    },
+    {
+      "id": "youtube",
+      "reason": "credentials unavailable"
+    },
+    {
+      "id": "newsletter",
+      "reason": "credentials unavailable"
+    },
+    {
+      "id": "crm",
+      "reason": "credentials unavailable"
+    }
+  ],
+  "extensibility": {
+    "newPluginsWithoutOrchestratorChanges": true,
+    "registrationFile": "content/integrations/plugin-registry.json",
+    "consistentInterface": [
+      "connect",
+      "authenticate",
+      "health",
+      "validate",
+      "execute",
+      "rollback",
+      "disconnect"
+    ]
+  }
+}

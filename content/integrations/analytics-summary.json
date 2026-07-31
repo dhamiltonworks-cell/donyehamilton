@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "productionQueriesExecuted": false,
+  "provider": "google-analytics-4",
+  "credentialStatus": "unavailable",
+  "metricsSupported": [
+    "pageViews",
+    "sessions",
+    "users",
+    "engagement",
+    "acquisition",
+    "articlePerformance",
+    "organicTraffic",
+    "customMetrics"
+  ],
+  "currentData": {
+    "status": "unavailable",
+    "reason": "GA4 credentials unavailable"
+  },
+  "reportOnly": true
+}

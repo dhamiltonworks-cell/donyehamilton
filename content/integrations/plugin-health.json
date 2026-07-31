@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "plugins": [
+    {
+      "id": "google-search-console",
+      "availability": "available_locally",
+      "healthStatus": "waiting_for_credentials",
+      "dependenciesValid": true,
+      "latencyMs": null,
+      "quota": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "retries": {
+        "attempts": 0,
+        "maxRetries": 2
+      },
+      "lastChecked": "2026-07-31",
+      "errors": [
+        "credentials unavailable"
+      ]
+    },
+    {
+      "id": "google-analytics-4",
+      "availability": "available_locally",
+      "healthStatus": "waiting_for_credentials",
+      "dependenciesValid": true,
+      "latencyMs": null,
+      "quota": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "retries": {
+        "attempts": 0,
+        "maxRetries": 2
+      },
+      "lastChecked": "2026-07-31",
+      "errors": [
+        "credentials unavailable"
+      ]
+    },
+    {
+      "id": "github",
+      "availability": "available_locally",
+      "healthStatus": "waiting_for_credentials",
+      "dependenciesValid": true,
+      "latencyMs": null,
+      "quota": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "retries": {
+        "attempts": 0,
+        "maxRetries": 2
+      },
+      "lastChecked": "2026-07-31",
+      "errors": [
+        "credentials unavailable"
+      ]
+    },
+    {
+      "id": "vercel",
+      "availability": "available_locally",
+      "healthStatus": "waiting_for_credentials",
+      "dependenciesValid": true,
+      "latencyMs": null,
+      "quota": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "retries": {
+        "attempts": 0,
+        "maxRetries": 2
+      },
+      "lastChecked": "2026-07-31",
+      "errors": [
+        "credentials unavailable"
+      ]
+    },
+    {
+      "id": "linkedin",
+      "availability": "available_locally",
+      "healthStatus": "waiting_for_credentials",
+      "dependenciesValid": true,
+      "latencyMs": null,
+      "quota": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "retries": {
+        "attempts": 0,
+        "maxRetries": 2
+      },
+      "lastChecked": "2026-07-31",
+      "errors": [
+        "credentials unavailable"
+      ]
+    },
+    {
+      "id": "x",
+      "availability": "available_locally",
+      "healthStatus": "waiting_for_credentials",
+      "dependenciesValid": true,
+      "latencyMs": null,
+      "quota": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "retries": {
+        "attempts": 0,
+        "maxRetries": 2
+      },
+      "lastChecked": "2026-07-31",
+      "errors": [
+        "credentials unavailable"
+      ]
+    },
+    {
+      "id": "facebook",
+      "availability": "available_locally",
+      "healthStatus": "waiting_for_credentials",
+      "dependenciesValid": true,
+      "latencyMs": null,
+      "quota": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "retries": {
+        "attempts": 0,
+        "maxRetries": 2
+      },
+      "lastChecked": "2026-07-31",
+      "errors": [
+        "credentials unavailable"
+      ]
+    },
+    {
+      "id": "instagram",
+      "availability": "available_locally",
+      "healthStatus": "waiting_for_credentials",
+      "dependenciesValid": true,
+      "latencyMs": null,
+      "quota": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "retries": {
+        "attempts": 0,
+        "maxRetries": 2
+      },
+      "lastChecked": "2026-07-31",
+      "errors": [
+        "credentials unavailable"
+      ]
+    },
+    {
+      "id": "threads",
+      "availability": "available_locally",
+      "healthStatus": "waiting_for_credentials",
+      "dependenciesValid": true,
+      "latencyMs": null,
+      "quota": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "retries": {
+        "attempts": 0,
+        "maxRetries": 2
+      },
+      "lastChecked": "2026-07-31",
+      "errors": [
+        "credentials unavailable"
+      ]
+    },
+    {
+      "id": "youtube",
+      "availability": "available_locally",
+      "healthStatus": "waiting_for_credentials",
+      "dependenciesValid": true,
+      "latencyMs": null,
+      "quota": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "retries": {
+        "attempts": 0,
+        "maxRetries": 2
+      },
+      "lastChecked": "2026-07-31",
+      "errors": [
+        "credentials unavailable"
+      ]
+    },
+    {
+      "id": "newsletter",
+      "availability": "available_locally",
+      "healthStatus": "waiting_for_credentials",
+      "dependenciesValid": true,
+      "latencyMs": null,
+      "quota": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "retries": {
+        "attempts": 0,
+        "maxRetries": 2
+      },
+      "lastChecked": "2026-07-31",
+      "errors": [
+        "credentials unavailable"
+      ]
+    },
+    {
+      "id": "crm",
+      "availability": "available_locally",
+      "healthStatus": "waiting_for_credentials",
+      "dependenciesValid": true,
+      "latencyMs": null,
+      "quota": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "retries": {
+        "attempts": 0,
+        "maxRetries": 2
+      },
+      "lastChecked": "2026-07-31",
+      "errors": [
+        "credentials unavailable"
+      ]
+    }
+  ]
+}

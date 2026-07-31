@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "serviceAvailability": [
+    {
+      "id": "google-search-console",
+      "available": true,
+      "authenticated": false,
+      "health": "waiting_for_credentials"
+    },
+    {
+      "id": "google-analytics-4",
+      "available": true,
+      "authenticated": false,
+      "health": "waiting_for_credentials"
+    },
+    {
+      "id": "github",
+      "available": true,
+      "authenticated": false,
+      "health": "waiting_for_credentials"
+    },
+    {
+      "id": "vercel",
+      "available": true,
+      "authenticated": false,
+      "health": "waiting_for_credentials"
+    },
+    {
+      "id": "linkedin",
+      "available": true,
+      "authenticated": false,
+      "health": "waiting_for_credentials"
+    },
+    {
+      "id": "x",
+      "available": true,
+      "authenticated": false,
+      "health": "waiting_for_credentials"
+    },
+    {
+      "id": "facebook",
+      "available": true,
+      "authenticated": false,
+      "health": "waiting_for_credentials"
+    },
+    {
+      "id": "instagram",
+      "available": true,
+      "authenticated": false,
+      "health": "waiting_for_credentials"
+    },
+    {
+      "id": "threads",
+      "available": true,
+      "authenticated": false,
+      "health": "waiting_for_credentials"
+    },
+    {
+      "id": "youtube",
+      "available": true,
+      "authenticated": false,
+      "health": "waiting_for_credentials"
+    },
+    {
+      "id": "newsletter",
+      "available": true,
+      "authenticated": false,
+      "health": "waiting_for_credentials"
+    },
+    {
+      "id": "crm",
+      "available": true,
+      "authenticated": false,
+      "health": "waiting_for_credentials"
+    }
+  ],
+  "failedOperations": [],
+  "productionActionsBlocked": true
+}

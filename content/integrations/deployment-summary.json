@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "productionActionsExecuted": false,
+  "github": {
+    "credentialStatus": "unavailable",
+    "supports": [
+      "repositoryValidation",
+      "branchStatus",
+      "pullRequestPreparation",
+      "releasePreparation",
+      "deploymentReadiness",
+      "commitVerification"
+    ],
+    "pushExecuted": false,
+    "pullRequestCreated": false
+  },
+  "vercel": {
+    "credentialStatus": "unavailable",
+    "supports": [
+      "deploymentPreparation",
+      "deploymentStatusRetrieval",
+      "deploymentVerification",
+      "rollbackPlanning",
+      "productionVerification"
+    ],
+    "deploymentExecuted": false
+  },
+  "readiness": "plan_ready_credentials_pending",
+  "rollbackPlanningAvailable": true
+}

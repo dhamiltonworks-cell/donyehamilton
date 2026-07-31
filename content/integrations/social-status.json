@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "automaticPosting": false,
+  "productionActionsExecuted": false,
+  "platforms": [
+    {
+      "id": "linkedin",
+      "name": "Linkedin Social Plugin",
+      "credentialStatus": "unavailable",
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "automaticPosting": false,
+      "publishPayload": {
+        "status": "generated_template_only",
+        "requiresFounderApproval": true,
+        "longVersion": "Use approved social-package.json content after article approval.",
+        "shortVersion": "Approval-gated post payload placeholder.",
+        "cta": "Read after founder approval.",
+        "hashtags": [
+          "#PersonaOS",
+          "#SEO",
+          "#PersonalBranding"
+        ]
+      },
+      "analyticsRetrieval": {
+        "status": "planned",
+        "productionQueryExecuted": false
+      },
+      "postHistory": {
+        "status": "planned",
+        "productionQueryExecuted": false
+      }
+    },
+    {
+      "id": "x",
+      "name": "X Social Plugin",
+      "credentialStatus": "unavailable",
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "automaticPosting": false,
+      "publishPayload": {
+        "status": "generated_template_only",
+        "requiresFounderApproval": true,
+        "longVersion": "Use approved social-package.json content after article approval.",
+        "shortVersion": "Approval-gated post payload placeholder.",
+        "cta": "Read after founder approval.",
+        "hashtags": [
+          "#PersonaOS",
+          "#SEO",
+          "#PersonalBranding"
+        ]
+      },
+      "analyticsRetrieval": {
+        "status": "planned",
+        "productionQueryExecuted": false
+      },
+      "postHistory": {
+        "status": "planned",
+        "productionQueryExecuted": false
+      }
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook Social Plugin",
+      "credentialStatus": "unavailable",
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "automaticPosting": false,
+      "publishPayload": {
+        "status": "generated_template_only",
+        "requiresFounderApproval": true,
+        "longVersion": "Use approved social-package.json content after article approval.",
+        "shortVersion": "Approval-gated post payload placeholder.",
+        "cta": "Read after founder approval.",
+        "hashtags": [
+          "#PersonaOS",
+          "#SEO",
+          "#PersonalBranding"
+        ]
+      },
+      "analyticsRetrieval": {
+        "status": "planned",
+        "productionQueryExecuted": false
+      },
+      "postHistory": {
+        "status": "planned",
+        "productionQueryExecuted": false
+      }
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram Social Plugin",
+      "credentialStatus": "unavailable",
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "automaticPosting": false,
+      "publishPayload": {
+        "status": "generated_template_only",
+        "requiresFounderApproval": true,
+        "longVersion": "Use approved social-package.json content after article approval.",
+        "shortVersion": "Approval-gated post payload placeholder.",
+        "cta": "Read after founder approval.",
+        "hashtags": [
+          "#PersonaOS",
+          "#SEO",
+          "#PersonalBranding"
+        ]
+      },
+      "analyticsRetrieval": {
+        "status": "planned",
+        "productionQueryExecuted": false
+      },
+      "postHistory": {
+        "status": "planned",
+        "productionQueryExecuted": false
+      }
+    },
+    {
+      "id": "threads",
+      "name": "Threads Social Plugin",
+      "credentialStatus": "unavailable",
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "automaticPosting": false,
+      "publishPayload": {
+        "status": "generated_template_only",
+        "requiresFounderApproval": true,
+        "longVersion": "Use approved social-package.json content after article approval.",
+        "shortVersion": "Approval-gated post payload placeholder.",
+        "cta": "Read after founder approval.",
+        "hashtags": [
+          "#PersonaOS",
+          "#SEO",
+          "#PersonalBranding"
+        ]
+      },
+      "analyticsRetrieval": {
+        "status": "planned",
+        "productionQueryExecuted": false
+      },
+      "postHistory": {
+        "status": "planned",
+        "productionQueryExecuted": false
+      }
+    },
+    {
+      "id": "youtube",
+      "name": "Youtube Social Plugin",
+      "credentialStatus": "unavailable",
+      "capabilities": [
+        "authentication",
+        "profileValidation",
+        "publishingPreparation",
+        "schedulingPreparation",
+        "analyticsRetrieval",
+        "postHistory",
+        "healthMonitoring"
+      ],
+      "automaticPosting": false,
+      "publishPayload": {
+        "status": "generated_template_only",
+        "requiresFounderApproval": true,
+        "longVersion": "Use approved social-package.json content after article approval.",
+        "shortVersion": "Approval-gated post payload placeholder.",
+        "cta": "Read after founder approval.",
+        "hashtags": [
+          "#PersonaOS",
+          "#SEO",
+          "#PersonalBranding"
+        ]
+      },
+      "analyticsRetrieval": {
+        "status": "planned",
+        "productionQueryExecuted": false
+      },
+      "postHistory": {
+        "status": "planned",
+        "productionQueryExecuted": false
+      }
+    }
+  ]
+}

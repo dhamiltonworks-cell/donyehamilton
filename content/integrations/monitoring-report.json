@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "metrics": {
+    "authenticationFailures": [
+      "google-search-console",
+      "google-analytics-4",
+      "github",
+      "vercel",
+      "linkedin",
+      "x",
+      "facebook",
+      "instagram",
+      "threads",
+      "youtube",
+      "newsletter",
+      "crm"
+    ],
+    "expiredCredentials": [],
+    "apiQuotaUsage": {
+      "google-search-console": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "google-analytics-4": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "github": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "vercel": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "linkedin": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "x": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "facebook": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "instagram": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "threads": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "youtube": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "newsletter": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      },
+      "crm": {
+        "status": "unknown_until_authenticated",
+        "used": null,
+        "remaining": null
+      }
+    },
+    "retryAttempts": {
+      "google-search-console": 0,
+      "google-analytics-4": 0,
+      "github": 0,
+      "vercel": 0,
+      "linkedin": 0,
+      "x": 0,
+      "facebook": 0,
+      "instagram": 0,
+      "threads": 0,
+      "youtube": 0,
+      "newsletter": 0,
+      "crm": 0
+    },
+    "pluginAvailability": {
+      "google-search-console": "available_locally",
+      "google-analytics-4": "available_locally",
+      "github": "available_locally",
+      "vercel": "available_locally",
+      "linkedin": "available_locally",
+      "x": "available_locally",
+      "facebook": "available_locally",
+      "instagram": "available_locally",
+      "threads": "available_locally",
+      "youtube": "available_locally",
+      "newsletter": "available_locally",
+      "crm": "available_locally"
+    },
+    "serviceLatency": {
+      "google-search-console": null,
+      "google-analytics-4": null,
+      "github": null,
+      "vercel": null,
+      "linkedin": null,
+      "x": null,
+      "facebook": null,
+      "instagram": null,
+      "threads": null,
+      "youtube": null,
+      "newsletter": null,
+      "crm": null
+    },
+    "failedOperations": []
+  },
+  "monitoringMode": "local_report_only"
+}

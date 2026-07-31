@@ -21,7 +21,10 @@
     "test:publishing-engine": "node scripts/verify-publishing-engine.mjs",
     "personaos:orchestrate": "node scripts/personaos-orchestrator.mjs",
     "personaos:verify": "node scripts/personaos-orchestrator.mjs && node scripts/verify-personaos-orchestrator.mjs",
-    "test:personaos-orchestrator": "node scripts/verify-personaos-orchestrator.mjs"
+    "test:personaos-orchestrator": "node scripts/verify-personaos-orchestrator.mjs",
+    "integrations:prepare": "node scripts/integration-layer.mjs",
+    "integrations:verify": "node scripts/integration-layer.mjs && node scripts/verify-integration-layer.mjs",
+    "test:integration-layer": "node scripts/verify-integration-layer.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

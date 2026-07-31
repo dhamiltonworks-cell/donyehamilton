@@ -186,6 +186,32 @@ PersonaOS orchestrates: Idea → Research → Knowledge Validation → Article D
 
 It adds deterministic article states, a reusable task queue, approval actions, health monitoring, automation rules, and a service registry for future integrations such as Analytics, Search Console, social APIs, newsletter, email, CRM, and PersonaOS clients. It does not publish, deploy, push, index, or post.
 
+## Integration & Automation Layer workflow
+
+Prepare report-only external service integrations:
+
+```bash
+npm run integrations:prepare
+npm run integrations:verify
+```
+
+Generated dashboard reports:
+
+- `content/integrations/integration-status.json`
+- `content/integrations/plugin-health.json`
+- `content/integrations/credential-status.json`
+- `content/integrations/analytics-summary.json`
+- `content/integrations/deployment-summary.json`
+- `content/integrations/social-status.json`
+- `content/integrations/service-health.json`
+- `content/integrations/system-readiness.json`
+- `content/integrations/plugin-registry.json`
+- `content/integrations/monitoring-report.json`
+
+Every plugin exposes the same report-only interface: `connect()`, `authenticate()`, `health()`, `validate()`, `execute()`, `rollback()`, and `disconnect()`.
+
+Supported plugins include Google Search Console, GA4, GitHub, Vercel, LinkedIn, X, Facebook, Instagram, Threads, YouTube, newsletter, and CRM. Plugins register with the PersonaOS service registry automatically and report unavailable credentials without modifying production credentials.
+
 ## Safety rules
 
 - Do not publish drafts without founder approval.

@@ -4,34 +4,10 @@
   "extensionPattern": "register_service_without_changing_orchestrator_core",
   "services": [
     {
-      "id": "knowledge",
-      "name": "Knowledge Engine",
-      "status": "active",
-      "source": "content/knowledge",
-      "productionAction": false,
-      "registered": true
-    },
-    {
-      "id": "editorial",
-      "name": "Editorial Intelligence Engine",
-      "status": "active",
-      "source": "content/reports",
-      "productionAction": false,
-      "registered": true
-    },
-    {
-      "id": "publishing",
-      "name": "Publishing Engine",
-      "status": "active",
-      "source": "content/publishing",
-      "productionAction": false,
-      "registered": true
-    },
-    {
-      "id": "distribution",
-      "name": "Distribution Engine",
+      "id": "analytics",
+      "name": "Future Analytics Engine",
       "status": "planned",
-      "source": "content/publishing/social-package.json",
+      "source": "future",
       "productionAction": false,
       "registered": true
     },
@@ -44,66 +20,29 @@
       "registered": true
     },
     {
-      "id": "analytics",
-      "name": "Future Analytics Engine",
+      "id": "crm",
+      "pluginId": "crm",
+      "name": "CRM Plugin",
+      "status": "registered_credentials_pending",
+      "source": "content/integrations/plugin-registry.json",
+      "productionAction": false,
+      "registered": true,
+      "pluginVersion": "1.0.0",
+      "category": "audience"
+    },
+    {
+      "id": "distribution",
+      "name": "Distribution Engine",
       "status": "planned",
-      "source": "future",
+      "source": "content/publishing/social-package.json",
       "productionAction": false,
       "registered": true
     },
     {
-      "id": "searchConsole",
-      "name": "Google Search Console",
-      "status": "planned_credentials_required",
-      "source": "content/publishing/indexing-plan.json",
-      "productionAction": false,
-      "registered": true
-    },
-    {
-      "id": "linkedin",
-      "name": "LinkedIn API",
-      "status": "planned",
-      "source": "future",
-      "productionAction": false,
-      "registered": true
-    },
-    {
-      "id": "x",
-      "name": "X API",
-      "status": "planned",
-      "source": "future",
-      "productionAction": false,
-      "registered": true
-    },
-    {
-      "id": "facebook",
-      "name": "Facebook API",
-      "status": "planned",
-      "source": "future",
-      "productionAction": false,
-      "registered": true
-    },
-    {
-      "id": "instagram",
-      "name": "Instagram API",
-      "status": "planned",
-      "source": "future",
-      "productionAction": false,
-      "registered": true
-    },
-    {
-      "id": "youtube",
-      "name": "YouTube",
-      "status": "planned",
-      "source": "future",
-      "productionAction": false,
-      "registered": true
-    },
-    {
-      "id": "newsletter",
-      "name": "Newsletter",
-      "status": "planned",
-      "source": "future",
+      "id": "editorial",
+      "name": "Editorial Intelligence Engine",
+      "status": "active",
+      "source": "content/reports",
       "productionAction": false,
       "registered": true
     },
@@ -116,12 +55,89 @@
       "registered": true
     },
     {
-      "id": "crm",
-      "name": "CRM",
-      "status": "planned",
-      "source": "future",
+      "id": "facebook",
+      "pluginId": "facebook",
+      "name": "Facebook Social Plugin",
+      "status": "registered_credentials_pending",
+      "source": "content/integrations/plugin-registry.json",
+      "productionAction": false,
+      "registered": true,
+      "pluginVersion": "1.0.0",
+      "category": "social"
+    },
+    {
+      "id": "github",
+      "pluginId": "github",
+      "name": "GitHub Plugin",
+      "status": "registered_credentials_pending",
+      "source": "content/integrations/plugin-registry.json",
+      "productionAction": false,
+      "registered": true,
+      "pluginVersion": "1.0.0",
+      "category": "deployment"
+    },
+    {
+      "id": "google-analytics-4",
+      "pluginId": "google-analytics-4",
+      "name": "Google Analytics 4 Plugin",
+      "status": "registered_credentials_pending",
+      "source": "content/integrations/plugin-registry.json",
+      "productionAction": false,
+      "registered": true,
+      "pluginVersion": "1.0.0",
+      "category": "analytics"
+    },
+    {
+      "id": "google-search-console",
+      "pluginId": "google-search-console",
+      "name": "Google Search Console Plugin",
+      "status": "registered_credentials_pending",
+      "source": "content/integrations/plugin-registry.json",
+      "productionAction": false,
+      "registered": true,
+      "pluginVersion": "1.0.0",
+      "category": "search"
+    },
+    {
+      "id": "instagram",
+      "pluginId": "instagram",
+      "name": "Instagram Social Plugin",
+      "status": "registered_credentials_pending",
+      "source": "content/integrations/plugin-registry.json",
+      "productionAction": false,
+      "registered": true,
+      "pluginVersion": "1.0.0",
+      "category": "social"
+    },
+    {
+      "id": "knowledge",
+      "name": "Knowledge Engine",
+      "status": "active",
+      "source": "content/knowledge",
       "productionAction": false,
       "registered": true
+    },
+    {
+      "id": "linkedin",
+      "pluginId": "linkedin",
+      "name": "Linkedin Social Plugin",
+      "status": "registered_credentials_pending",
+      "source": "content/integrations/plugin-registry.json",
+      "productionAction": false,
+      "registered": true,
+      "pluginVersion": "1.0.0",
+      "category": "social"
+    },
+    {
+      "id": "newsletter",
+      "pluginId": "newsletter",
+      "name": "Newsletter Plugin",
+      "status": "registered_credentials_pending",
+      "source": "content/integrations/plugin-registry.json",
+      "productionAction": false,
+      "registered": true,
+      "pluginVersion": "1.0.0",
+      "category": "audience"
     },
     {
       "id": "personaosClients",
@@ -130,6 +146,66 @@
       "source": "future",
       "productionAction": false,
       "registered": true
+    },
+    {
+      "id": "publishing",
+      "name": "Publishing Engine",
+      "status": "active",
+      "source": "content/publishing",
+      "productionAction": false,
+      "registered": true
+    },
+    {
+      "id": "searchConsole",
+      "name": "Google Search Console",
+      "status": "planned_credentials_required",
+      "source": "content/publishing/indexing-plan.json",
+      "productionAction": false,
+      "registered": true
+    },
+    {
+      "id": "threads",
+      "pluginId": "threads",
+      "name": "Threads Social Plugin",
+      "status": "registered_credentials_pending",
+      "source": "content/integrations/plugin-registry.json",
+      "productionAction": false,
+      "registered": true,
+      "pluginVersion": "1.0.0",
+      "category": "social"
+    },
+    {
+      "id": "vercel",
+      "pluginId": "vercel",
+      "name": "Vercel Plugin",
+      "status": "registered_credentials_pending",
+      "source": "content/integrations/plugin-registry.json",
+      "productionAction": false,
+      "registered": true,
+      "pluginVersion": "1.0.0",
+      "category": "deployment"
+    },
+    {
+      "id": "x",
+      "pluginId": "x",
+      "name": "X Social Plugin",
+      "status": "registered_credentials_pending",
+      "source": "content/integrations/plugin-registry.json",
+      "productionAction": false,
+      "registered": true,
+      "pluginVersion": "1.0.0",
+      "category": "social"
+    },
+    {
+      "id": "youtube",
+      "pluginId": "youtube",
+      "name": "Youtube Social Plugin",
+      "status": "registered_credentials_pending",
+      "source": "content/integrations/plugin-registry.json",
+      "productionAction": false,
+      "registered": true,
+      "pluginVersion": "1.0.0",
+      "category": "social"
     }
   ]
 }
