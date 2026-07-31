@@ -129,6 +129,14 @@
       "category": "social"
     },
     {
+      "id": "live-services",
+      "name": "Live Service Activation Layer",
+      "status": "active_read_only",
+      "source": "content/live-services/live-services.json",
+      "productionAction": false,
+      "registered": true
+    },
+    {
       "id": "newsletter",
       "pluginId": "newsletter",
       "name": "Newsletter Plugin",

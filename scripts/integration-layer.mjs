@@ -310,7 +310,12 @@ function main() {
   ensureDirs();
   const previousRegistry = readJson(join(integrationDir, "plugin-registry.json"), { plugins: [], securityLayer: null });
   const previousSecurityById = new Map((previousRegistry.plugins ?? []).map((plugin) => [plugin.id, plugin.security]).filter(([, security]) => Boolean(security)));
-  const plugins = buildPlugins().map((plugin) => previousSecurityById.has(plugin.id) ? { ...plugin, security: previousSecurityById.get(plugin.id) } : plugin);
+  const previousLiveById = new Map((previousRegistry.plugins ?? []).map((plugin) => [plugin.id, plugin.liveService]).filter(([, liveService]) => Boolean(liveService)));
+  const plugins = buildPlugins().map((plugin) => ({
+    ...plugin,
+    ...(previousSecurityById.has(plugin.id) ? { security: previousSecurityById.get(plugin.id) } : {}),
+    ...(previousLiveById.has(plugin.id) ? { liveService: previousLiveById.get(plugin.id) } : {}),
+  }));
   const registry = {
     schemaVersion: 1,
     generatedAt,

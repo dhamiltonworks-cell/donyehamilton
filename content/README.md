@@ -237,6 +237,31 @@ The security layer centralizes credential metadata, encryption-at-rest utilities
 
 No credential values are written to repo. Phase 9 validates only metadata and environment variable mapping, and production actions remain blocked until explicit Founder approval.
 
+## Live Service Activation workflow
+
+Activate read-only service checks after the security layer is in place:
+
+```bash
+npm run live:services
+npm run live:verify
+```
+
+Generated dashboard reports:
+
+- `content/live-services/live-services.json`
+- `content/live-services/plugin-status.json`
+- `content/live-services/account-health.json`
+- `content/live-services/analytics-health.json`
+- `content/live-services/search-console-health.json`
+- `content/live-services/github-health.json`
+- `content/live-services/vercel-health.json`
+- `content/live-services/social-health.json`
+- `content/live-services/execution-readiness.json`
+- `content/live-services/monitoring.json`
+- `content/live-services/write-abort-log.jsonl`
+
+Phase 10 performs read-only live checks only when credentials are available from the environment. Missing credentials are reported as `Credential Missing`, not treated as hard failures. Write operations are always blocked, aborted, and logged until explicit Founder approval exists.
+
 ## Safety rules
 
 - Do not publish drafts without founder approval.

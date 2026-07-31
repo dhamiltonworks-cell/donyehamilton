@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "id": "google-search-console",
+  "status": "Credential Missing",
+  "capabilities": [
+    "property discovery",
+    "sitemap discovery",
+    "index coverage",
+    "crawl status",
+    "indexing history",
+    "search performance retrieval"
+  ],
+  "liveChecks": [],
+  "missingCredentials": [
+    "GOOGLE_SEARCH_CONSOLE_ACCESS_TOKEN"
+  ],
+  "indexingRequestsSubmitted": false,
+  "sitemapsModified": false,
+  "writeOperations": [
+    {
+      "operation": "submit URLs",
+      "allowed": false,
+      "requiredApproval": [
+        "Founder"
+      ],
+      "abortOnAttempt": true
+    },
+    {
+      "operation": "request indexing",
+      "allowed": false,
+      "requiredApproval": [
+        "Founder"
+      ],
+      "abortOnAttempt": true
+    },
+    {
+      "operation": "modify sitemaps",
+      "allowed": false,
+      "requiredApproval": [
+        "Founder"
+      ],
+      "abortOnAttempt": true
+    }
+  ]
+}

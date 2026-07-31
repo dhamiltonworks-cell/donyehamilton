@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "productionActionsBlocked": true,
+  "writeOperations": [
+    {
+      "operation": "publishing",
+      "allowed": false,
+      "requiredApproval": [
+        "Founder"
+      ],
+      "abortOnAttempt": true,
+      "auditLog": "content/live-services/write-abort-log.jsonl"
+    },
+    {
+      "operation": "deployments",
+      "allowed": false,
+      "requiredApproval": [
+        "Founder"
+      ],
+      "abortOnAttempt": true,
+      "auditLog": "content/live-services/write-abort-log.jsonl"
+    },
+    {
+      "operation": "indexing",
+      "allowed": false,
+      "requiredApproval": [
+        "Founder"
+      ],
+      "abortOnAttempt": true,
+      "auditLog": "content/live-services/write-abort-log.jsonl"
+    },
+    {
+      "operation": "PR creation",
+      "allowed": false,
+      "requiredApproval": [
+        "Founder"
+      ],
+      "abortOnAttempt": true,
+      "auditLog": "content/live-services/write-abort-log.jsonl"
+    },
+    {
+      "operation": "social posting",
+      "allowed": false,
+      "requiredApproval": [
+        "Founder"
+      ],
+      "abortOnAttempt": true,
+      "auditLog": "content/live-services/write-abort-log.jsonl"
+    },
+    {
+      "operation": "credential updates",
+      "allowed": false,
+      "requiredApproval": [
+        "Founder"
+      ],
+      "abortOnAttempt": true,
+      "auditLog": "content/live-services/write-abort-log.jsonl"
+    }
+  ],
+  "connectedServices": [],
+  "awaitingCredentials": [
+    "github",
+    "google-search-console",
+    "google-analytics-4",
+    "vercel",
+    "linkedin",
+    "x",
+    "facebook",
+    "instagram",
+    "threads",
+    "youtube"
+  ],
+  "executionMode": "read_only_authenticated_when_credentials_available",
+  "founderApprovalRequiredForWrites": true
+}

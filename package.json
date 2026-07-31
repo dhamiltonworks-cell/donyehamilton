@@ -27,7 +27,10 @@
     "test:integration-layer": "node scripts/verify-integration-layer.mjs",
     "security:prepare": "node scripts/security-layer.mjs",
     "security:verify": "node scripts/security-layer.mjs && node scripts/verify-security-layer.mjs",
-    "test:security-layer": "node scripts/verify-security-layer.mjs"
+    "test:security-layer": "node scripts/verify-security-layer.mjs",
+    "live:services": "node scripts/live-services.mjs",
+    "live:verify": "node scripts/live-services.mjs && node scripts/verify-live-services.mjs",
+    "test:live-services": "node scripts/verify-live-services.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

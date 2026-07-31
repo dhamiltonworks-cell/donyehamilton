@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "metrics": {
+    "apiLatency": [],
+    "authenticationFailures": [],
+    "quotaUsage": [],
+    "expiredCredentials": [],
+    "permissionFailures": [],
+    "connectivity": {
+      "github": "Credential Missing",
+      "google-search-console": "Credential Missing",
+      "google-analytics-4": "Credential Missing",
+      "vercel": "Credential Missing",
+      "linkedin": "Credential Missing",
+      "x": "Credential Missing",
+      "facebook": "Credential Missing",
+      "instagram": "Credential Missing",
+      "threads": "Credential Missing",
+      "youtube": "Credential Missing"
+    },
+    "serviceUptime": {
+      "github": "unknown_or_unavailable",
+      "google-search-console": "unknown_or_unavailable",
+      "google-analytics-4": "unknown_or_unavailable",
+      "vercel": "unknown_or_unavailable",
+      "linkedin": "unknown_or_unavailable",
+      "x": "unknown_or_unavailable",
+      "facebook": "unknown_or_unavailable",
+      "instagram": "unknown_or_unavailable",
+      "threads": "unknown_or_unavailable",
+      "youtube": "unknown_or_unavailable"
+    },
+    "retryAttempts": {
+      "github": 0,
+      "google-search-console": 0,
+      "google-analytics-4": 0,
+      "vercel": 0,
+      "linkedin": 0,
+      "x": 0,
+      "facebook": 0,
+      "instagram": 0,
+      "threads": 0,
+      "youtube": 0
+    }
+  },
+  "productionActionsExecuted": false
+}

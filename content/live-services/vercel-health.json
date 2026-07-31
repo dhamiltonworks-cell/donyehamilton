@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "id": "vercel",
+  "status": "Credential Missing",
+  "capabilities": [
+    "project discovery",
+    "deployment history",
+    "deployment status",
+    "environment discovery",
+    "production health"
+  ],
+  "liveChecks": [],
+  "missingCredentials": [
+    "VERCEL_TOKEN"
+  ],
+  "deploymentsTriggered": false,
+  "environmentModified": false,
+  "writeOperations": [
+    {
+      "operation": "deploy",
+      "allowed": false,
+      "requiredApproval": [
+        "Founder"
+      ],
+      "abortOnAttempt": true
+    },
+    {
+      "operation": "rollback",
+      "allowed": false,
+      "requiredApproval": [
+        "Founder"
+      ],
+      "abortOnAttempt": true
+    },
+    {
+      "operation": "modify environment variables",
+      "allowed": false,
+      "requiredApproval": [
+        "Founder"
+      ],
+      "abortOnAttempt": true
+    }
+  ]
+}

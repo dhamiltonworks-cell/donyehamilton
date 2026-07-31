@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "plugins": [
+    {
+      "id": "github",
+      "status": "Credential Missing",
+      "writeOperationsBlocked": true,
+      "productionActionsExecuted": false,
+      "requiredApprovalForWrites": [
+        "Founder"
+      ],
+      "lastChecked": "2026-07-31",
+      "credentialMissing": [
+        "GITHUB_TOKEN"
+      ]
+    },
+    {
+      "id": "google-search-console",
+      "status": "Credential Missing",
+      "writeOperationsBlocked": true,
+      "productionActionsExecuted": false,
+      "requiredApprovalForWrites": [
+        "Founder"
+      ],
+      "lastChecked": "2026-07-31",
+      "credentialMissing": [
+        "GOOGLE_SEARCH_CONSOLE_ACCESS_TOKEN"
+      ]
+    },
+    {
+      "id": "google-analytics-4",
+      "status": "Credential Missing",
+      "writeOperationsBlocked": true,
+      "productionActionsExecuted": false,
+      "requiredApprovalForWrites": [
+        "Founder"
+      ],
+      "lastChecked": "2026-07-31",
+      "credentialMissing": [
+        "GA4_ACCESS_TOKEN",
+        "GA4_PROPERTY_ID"
+      ]
+    },
+    {
+      "id": "vercel",
+      "status": "Credential Missing",
+      "writeOperationsBlocked": true,
+      "productionActionsExecuted": false,
+      "requiredApprovalForWrites": [
+        "Founder"
+      ],
+      "lastChecked": "2026-07-31",
+      "credentialMissing": [
+        "VERCEL_TOKEN"
+      ]
+    },
+    {
+      "id": "linkedin",
+      "status": "Credential Missing",
+      "writeOperationsBlocked": true,
+      "productionActionsExecuted": false,
+      "requiredApprovalForWrites": [
+        "Founder"
+      ],
+      "lastChecked": "2026-07-31",
+      "credentialMissing": [
+        "LINKEDIN_ACCESS_TOKEN"
+      ]
+    },
+    {
+      "id": "x",
+      "status": "Credential Missing",
+      "writeOperationsBlocked": true,
+      "productionActionsExecuted": false,
+      "requiredApprovalForWrites": [
+        "Founder"
+      ],
+      "lastChecked": "2026-07-31",
+      "credentialMissing": [
+        "X_BEARER_TOKEN"
+      ]
+    },
+    {
+      "id": "facebook",
+      "status": "Credential Missing",
+      "writeOperationsBlocked": true,
+      "productionActionsExecuted": false,
+      "requiredApprovalForWrites": [
+        "Founder"
+      ],
+      "lastChecked": "2026-07-31",
+      "credentialMissing": [
+        "META_ACCESS_TOKEN"
+      ]
+    },
+    {
+      "id": "instagram",
+      "status": "Credential Missing",
+      "writeOperationsBlocked": true,
+      "productionActionsExecuted": false,
+      "requiredApprovalForWrites": [
+        "Founder"
+      ],
+      "lastChecked": "2026-07-31",
+      "credentialMissing": [
+        "META_PAGE_ACCESS_TOKEN",
+        "INSTAGRAM_BUSINESS_ACCOUNT_ID"
+      ]
+    },
+    {
+      "id": "threads",
+      "status": "Credential Missing",
+      "writeOperationsBlocked": true,
+      "productionActionsExecuted": false,
+      "requiredApprovalForWrites": [
+        "Founder"
+      ],
+      "lastChecked": "2026-07-31",
+      "credentialMissing": [
+        "THREADS_ACCESS_TOKEN"
+      ]
+    },
+    {
+      "id": "youtube",
+      "status": "Credential Missing",
+      "writeOperationsBlocked": true,
+      "productionActionsExecuted": false,
+      "requiredApprovalForWrites": [
+        "Founder"
+      ],
+      "lastChecked": "2026-07-31",
+      "credentialMissing": [
+        "YOUTUBE_API_KEY"
+      ]
+    }
+  ],
+  "supportedStatuses": [
+    "Connected",
+    "Disconnected",
+    "Authentication Failed",
+    "Credential Missing",
+    "Permission Denied",
+    "Quota Limited",
+    "Ready"
+  ]
+}

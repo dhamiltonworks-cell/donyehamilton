@@ -79,6 +79,13 @@
         "auditLogging": true,
         "secureExecutionContext": true,
         "requiredRoleForExecute": "Founder"
+      },
+      "liveService": {
+        "status": "Credential Missing",
+        "writeOperationsBlocked": true,
+        "productionActionsExecuted": false,
+        "lastChecked": "2026-07-31",
+        "report": "content/live-services/search-console-health.json"
       }
     },
     {
@@ -131,6 +138,13 @@
         "auditLogging": true,
         "secureExecutionContext": true,
         "requiredRoleForExecute": "Founder"
+      },
+      "liveService": {
+        "status": "Credential Missing",
+        "writeOperationsBlocked": true,
+        "productionActionsExecuted": false,
+        "lastChecked": "2026-07-31",
+        "report": "content/live-services/analytics-health.json"
       }
     },
     {
@@ -182,6 +196,13 @@
         "auditLogging": true,
         "secureExecutionContext": true,
         "requiredRoleForExecute": "Founder"
+      },
+      "liveService": {
+        "status": "Credential Missing",
+        "writeOperationsBlocked": true,
+        "productionActionsExecuted": false,
+        "lastChecked": "2026-07-31",
+        "report": "content/live-services/github-health.json"
       }
     },
     {
@@ -234,6 +255,13 @@
         "auditLogging": true,
         "secureExecutionContext": true,
         "requiredRoleForExecute": "Founder"
+      },
+      "liveService": {
+        "status": "Credential Missing",
+        "writeOperationsBlocked": true,
+        "productionActionsExecuted": false,
+        "lastChecked": "2026-07-31",
+        "report": "content/live-services/vercel-health.json"
       }
     },
     {
@@ -288,6 +316,13 @@
         "auditLogging": true,
         "secureExecutionContext": true,
         "requiredRoleForExecute": "Founder"
+      },
+      "liveService": {
+        "status": "Credential Missing",
+        "writeOperationsBlocked": true,
+        "productionActionsExecuted": false,
+        "lastChecked": "2026-07-31",
+        "report": "content/live-services/social-health.json"
       }
     },
     {
@@ -344,6 +379,13 @@
         "auditLogging": true,
         "secureExecutionContext": true,
         "requiredRoleForExecute": "Founder"
+      },
+      "liveService": {
+        "status": "Credential Missing",
+        "writeOperationsBlocked": true,
+        "productionActionsExecuted": false,
+        "lastChecked": "2026-07-31",
+        "report": "content/live-services/social-health.json"
       }
     },
     {
@@ -399,6 +441,13 @@
         "auditLogging": true,
         "secureExecutionContext": true,
         "requiredRoleForExecute": "Founder"
+      },
+      "liveService": {
+        "status": "Credential Missing",
+        "writeOperationsBlocked": true,
+        "productionActionsExecuted": false,
+        "lastChecked": "2026-07-31",
+        "report": "content/live-services/social-health.json"
       }
     },
     {
@@ -454,6 +503,13 @@
         "auditLogging": true,
         "secureExecutionContext": true,
         "requiredRoleForExecute": "Founder"
+      },
+      "liveService": {
+        "status": "Credential Missing",
+        "writeOperationsBlocked": true,
+        "productionActionsExecuted": false,
+        "lastChecked": "2026-07-31",
+        "report": "content/live-services/social-health.json"
       }
     },
     {
@@ -508,6 +564,13 @@
         "auditLogging": true,
         "secureExecutionContext": true,
         "requiredRoleForExecute": "Founder"
+      },
+      "liveService": {
+        "status": "Credential Missing",
+        "writeOperationsBlocked": true,
+        "productionActionsExecuted": false,
+        "lastChecked": "2026-07-31",
+        "report": "content/live-services/social-health.json"
       }
     },
     {
@@ -562,6 +625,13 @@
         "auditLogging": true,
         "secureExecutionContext": true,
         "requiredRoleForExecute": "Founder"
+      },
+      "liveService": {
+        "status": "Credential Missing",
+        "writeOperationsBlocked": true,
+        "productionActionsExecuted": false,
+        "lastChecked": "2026-07-31",
+        "report": "content/live-services/social-health.json"
       }
     },
     {
@@ -611,6 +681,13 @@
         "auditLogging": true,
         "secureExecutionContext": true,
         "requiredRoleForExecute": "Founder"
+      },
+      "liveService": {
+        "status": "Disconnected",
+        "writeOperationsBlocked": true,
+        "productionActionsExecuted": false,
+        "lastChecked": "2026-07-31",
+        "report": "content/live-services/social-health.json"
       }
     },
     {
@@ -660,7 +737,20 @@
         "auditLogging": true,
         "secureExecutionContext": true,
         "requiredRoleForExecute": "Founder"
+      },
+      "liveService": {
+        "status": "Disconnected",
+        "writeOperationsBlocked": true,
+        "productionActionsExecuted": false,
+        "lastChecked": "2026-07-31",
+        "report": "content/live-services/social-health.json"
       }
     }
-  ]
+  ],
+  "liveServiceLayer": {
+    "enabled": true,
+    "mode": "read-only",
+    "source": "content/live-services/live-services.json",
+    "generatedAt": "2026-07-31"
+  }
 }

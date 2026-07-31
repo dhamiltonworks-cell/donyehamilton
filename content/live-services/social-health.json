@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "platforms": [
+    {
+      "id": "linkedin",
+      "status": "Credential Missing",
+      "capabilities": [
+        "account verification",
+        "profile information",
+        "page information",
+        "connected accounts",
+        "publishing capability detection",
+        "analytics retrieval"
+      ],
+      "liveChecks": [],
+      "missingCredentials": [
+        "LINKEDIN_ACCESS_TOKEN"
+      ],
+      "writeOperations": [
+        {
+          "operation": "publish posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "schedule posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "delete posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "modify profiles",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        }
+      ],
+      "productionActionsExecuted": false
+    },
+    {
+      "id": "x",
+      "status": "Credential Missing",
+      "capabilities": [
+        "account verification",
+        "profile information",
+        "page information",
+        "connected accounts",
+        "publishing capability detection",
+        "analytics retrieval"
+      ],
+      "liveChecks": [],
+      "missingCredentials": [
+        "X_BEARER_TOKEN"
+      ],
+      "writeOperations": [
+        {
+          "operation": "publish posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "schedule posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "delete posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "modify profiles",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        }
+      ],
+      "productionActionsExecuted": false
+    },
+    {
+      "id": "facebook",
+      "status": "Credential Missing",
+      "capabilities": [
+        "account verification",
+        "profile information",
+        "page information",
+        "connected accounts",
+        "publishing capability detection",
+        "analytics retrieval"
+      ],
+      "liveChecks": [],
+      "missingCredentials": [
+        "META_ACCESS_TOKEN"
+      ],
+      "writeOperations": [
+        {
+          "operation": "publish posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "schedule posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "delete posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "modify profiles",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        }
+      ],
+      "productionActionsExecuted": false
+    },
+    {
+      "id": "instagram",
+      "status": "Credential Missing",
+      "capabilities": [
+        "account verification",
+        "profile information",
+        "page information",
+        "connected accounts",
+        "publishing capability detection",
+        "analytics retrieval"
+      ],
+      "liveChecks": [],
+      "missingCredentials": [
+        "META_PAGE_ACCESS_TOKEN",
+        "INSTAGRAM_BUSINESS_ACCOUNT_ID"
+      ],
+      "writeOperations": [
+        {
+          "operation": "publish posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "schedule posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "delete posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "modify profiles",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        }
+      ],
+      "productionActionsExecuted": false
+    },
+    {
+      "id": "threads",
+      "status": "Credential Missing",
+      "capabilities": [
+        "account verification",
+        "profile information",
+        "page information",
+        "connected accounts",
+        "publishing capability detection",
+        "analytics retrieval"
+      ],
+      "liveChecks": [],
+      "missingCredentials": [
+        "THREADS_ACCESS_TOKEN"
+      ],
+      "writeOperations": [
+        {
+          "operation": "publish posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "schedule posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "delete posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "modify profiles",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        }
+      ],
+      "productionActionsExecuted": false
+    },
+    {
+      "id": "youtube",
+      "status": "Credential Missing",
+      "capabilities": [
+        "account verification",
+        "profile information",
+        "page information",
+        "connected accounts",
+        "publishing capability detection",
+        "analytics retrieval"
+      ],
+      "liveChecks": [],
+      "missingCredentials": [
+        "YOUTUBE_API_KEY"
+      ],
+      "writeOperations": [
+        {
+          "operation": "publish posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "schedule posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "delete posts",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        },
+        {
+          "operation": "modify profiles",
+          "allowed": false,
+          "requiredApproval": [
+            "Founder"
+          ],
+          "abortOnAttempt": true
+        }
+      ],
+      "productionActionsExecuted": false
+    }
+  ],
+  "productionActionsExecuted": false
+}

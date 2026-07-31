@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "productionAccountsModified": false,
+  "accounts": [
+    {
+      "id": "github",
+      "status": "Credential Missing",
+      "checks": 0,
+      "missingCredentials": [
+        "GITHUB_TOKEN"
+      ]
+    },
+    {
+      "id": "google-search-console",
+      "status": "Credential Missing",
+      "checks": 0,
+      "missingCredentials": [
+        "GOOGLE_SEARCH_CONSOLE_ACCESS_TOKEN"
+      ]
+    },
+    {
+      "id": "google-analytics-4",
+      "status": "Credential Missing",
+      "checks": 0,
+      "missingCredentials": [
+        "GA4_ACCESS_TOKEN",
+        "GA4_PROPERTY_ID"
+      ]
+    },
+    {
+      "id": "vercel",
+      "status": "Credential Missing",
+      "checks": 0,
+      "missingCredentials": [
+        "VERCEL_TOKEN"
+      ]
+    },
+    {
+      "id": "linkedin",
+      "status": "Credential Missing",
+      "checks": 0,
+      "missingCredentials": [
+        "LINKEDIN_ACCESS_TOKEN"
+      ]
+    },
+    {
+      "id": "x",
+      "status": "Credential Missing",
+      "checks": 0,
+      "missingCredentials": [
+        "X_BEARER_TOKEN"
+      ]
+    },
+    {
+      "id": "facebook",
+      "status": "Credential Missing",
+      "checks": 0,
+      "missingCredentials": [
+        "META_ACCESS_TOKEN"
+      ]
+    },
+    {
+      "id": "instagram",
+      "status": "Credential Missing",
+      "checks": 0,
+      "missingCredentials": [
+        "META_PAGE_ACCESS_TOKEN",
+        "INSTAGRAM_BUSINESS_ACCOUNT_ID"
+      ]
+    },
+    {
+      "id": "threads",
+      "status": "Credential Missing",
+      "checks": 0,
+      "missingCredentials": [
+        "THREADS_ACCESS_TOKEN"
+      ]
+    },
+    {
+      "id": "youtube",
+      "status": "Credential Missing",
+      "checks": 0,
+      "missingCredentials": [
+        "YOUTUBE_API_KEY"
+      ]
+    }
+  ]
+}

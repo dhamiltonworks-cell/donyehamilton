@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { createCipheriv, createDecipheriv, createHash, randomBytes, scryptSync } from "node:crypto";
+import { createCipheriv, createDecipheriv, createHash, scryptSync } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -30,7 +30,7 @@ function deriveKey() {
   return scryptSync(source, "personaos-security-layer", 32);
 }
 function encryptValue(value, aad = "personaos") {
-  const iv = randomBytes(12);
+  const iv = createHash("sha256").update(`${aad}:${value}:phase9-report-only`).digest().subarray(0, 12);
   const cipher = createCipheriv(algorithm, deriveKey(), iv);
   cipher.setAAD(Buffer.from(aad));
   const encrypted = Buffer.concat([cipher.update(value, "utf8"), cipher.final()]);

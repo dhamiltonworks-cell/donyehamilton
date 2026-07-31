@@ -30,7 +30,7 @@
   },
   "integrityVerification": {
     "method": "sha256_envelope_hash_plus_gcm_auth_tag",
-    "sampleEnvelopeHash": "f19dddedd68429dbec8158560ca2d07f6ab3f00e8d0c8579771c5d12ab6ad3eb"
+    "sampleEnvelopeHash": "d9f559a880899bc693c3d52d931914fe12e839d6a2f63ee26780b333254aaeac"
   },
   "demoRoundTripPassed": true,
   "plaintextPersisted": false

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "subsystem": "Live Service Activation",
+  "mode": "authenticated_read_only",
+  "supportedStatuses": [
+    "Connected",
+    "Disconnected",
+    "Authentication Failed",
+    "Credential Missing",
+    "Permission Denied",
+    "Quota Limited",
+    "Ready"
+  ],
+  "productionActionsBlocked": true,
+  "productionActionsExecuted": false,
+  "services": [
+    {
+      "id": "github",
+      "status": "Credential Missing"
+    },
+    {
+      "id": "google-search-console",
+      "status": "Credential Missing"
+    },
+    {
+      "id": "google-analytics-4",
+      "status": "Credential Missing"
+    },
+    {
+      "id": "vercel",
+      "status": "Credential Missing"
+    },
+    {
+      "id": "linkedin",
+      "status": "Credential Missing"
+    },
+    {
+      "id": "x",
+      "status": "Credential Missing"
+    },
+    {
+      "id": "facebook",
+      "status": "Credential Missing"
+    },
+    {
+      "id": "instagram",
+      "status": "Credential Missing"
+    },
+    {
+      "id": "threads",
+      "status": "Credential Missing"
+    },
+    {
+      "id": "youtube",
+      "status": "Credential Missing"
+    }
+  ]
+}
