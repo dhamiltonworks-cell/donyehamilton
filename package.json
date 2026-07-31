@@ -18,7 +18,10 @@
     "test:knowledge-engine": "node scripts/verify-knowledge-engine.mjs",
     "publishing:prepare": "node scripts/publishing-engine.mjs",
     "publishing:verify": "node scripts/publishing-engine.mjs && node scripts/verify-publishing-engine.mjs",
-    "test:publishing-engine": "node scripts/verify-publishing-engine.mjs"
+    "test:publishing-engine": "node scripts/verify-publishing-engine.mjs",
+    "personaos:orchestrate": "node scripts/personaos-orchestrator.mjs",
+    "personaos:verify": "node scripts/personaos-orchestrator.mjs && node scripts/verify-personaos-orchestrator.mjs",
+    "test:personaos-orchestrator": "node scripts/verify-personaos-orchestrator.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

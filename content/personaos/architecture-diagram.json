@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "diagram": [
+    {
+      "node": "Workflow Engine",
+      "next": "Knowledge Engine"
+    },
+    {
+      "node": "Knowledge Engine",
+      "next": "Editorial Engine"
+    },
+    {
+      "node": "Editorial Engine",
+      "next": "Publishing Engine"
+    },
+    {
+      "node": "Publishing Engine",
+      "next": "Distribution Engine"
+    },
+    {
+      "node": "Distribution Engine",
+      "next": "Approval Engine"
+    },
+    {
+      "node": "Approval Engine",
+      "next": "Future Analytics Engine"
+    },
+    {
+      "node": "Future Analytics Engine",
+      "next": null
+    }
+  ],
+  "productionActionsBlocked": true
+}

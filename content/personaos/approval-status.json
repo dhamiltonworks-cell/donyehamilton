@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "productionActionsBlocked": true,
+  "actions": {
+    "approve": {
+      "enabled": true,
+      "productionAction": false,
+      "effect": "records founder approval and unlocks future approved publish package only"
+    },
+    "reject": {
+      "enabled": true,
+      "productionAction": false,
+      "effect": "marks article blocked with rejection reason"
+    },
+    "requestChanges": {
+      "enabled": true,
+      "productionAction": false,
+      "effect": "returns article to revision queue"
+    },
+    "addComment": {
+      "enabled": true,
+      "productionAction": false,
+      "effect": "appends founder/operator comments"
+    }
+  },
+  "tracking": {
+    "whoApproved": null,
+    "when": null,
+    "version": "v1",
+    "changeHistory": []
+  },
+  "articles": [
+    {
+      "slug": "building-authority-online",
+      "approvalStatus": "not_requested",
+      "required": true,
+      "comments": [],
+      "version": "v1",
+      "history": []
+    },
+    {
+      "slug": "building-systems-instead-of-working-harder",
+      "approvalStatus": "not_requested",
+      "required": true,
+      "comments": [],
+      "version": "v1",
+      "history": []
+    },
+    {
+      "slug": "how-ai-is-changing-personal-branding",
+      "approvalStatus": "not_requested",
+      "required": true,
+      "comments": [],
+      "version": "v1",
+      "history": []
+    },
+    {
+      "slug": "how-i-built-hermes",
+      "approvalStatus": "not_requested",
+      "required": true,
+      "comments": [],
+      "version": "v1",
+      "history": []
+    },
+    {
+      "slug": "how-seo-compounds-like-investing",
+      "approvalStatus": "not_requested",
+      "required": true,
+      "comments": [],
+      "version": "v1",
+      "history": []
+    },
+    {
+      "slug": "lessons-learned-building-4scrn",
+      "approvalStatus": "not_requested",
+      "required": true,
+      "comments": [],
+      "version": "v1",
+      "history": []
+    },
+    {
+      "slug": "the-future-of-autonomous-businesses",
+      "approvalStatus": "not_requested",
+      "required": true,
+      "comments": [],
+      "version": "v1",
+      "history": []
+    },
+    {
+      "slug": "the-long-term-vision-behind-personaos",
+      "approvalStatus": "not_requested",
+      "required": true,
+      "comments": [],
+      "version": "v1",
+      "history": []
+    },
+    {
+      "slug": "why-every-founder-needs-an-ai-operating-system",
+      "approvalStatus": "not_requested",
+      "required": true,
+      "comments": [],
+      "version": "v1",
+      "history": []
+    },
+    {
+      "slug": "why-your-name-matters-more-than-your-company",
+      "approvalStatus": "not_requested",
+      "required": true,
+      "comments": [],
+      "version": "v1",
+      "history": []
+    }
+  ]
+}

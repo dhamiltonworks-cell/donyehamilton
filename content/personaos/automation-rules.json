@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "configurable": true,
+  "productionActionsBlocked": true,
+  "rules": [
+    {
+      "id": "research-complete-start-draft",
+      "when": {
+        "stage": "research",
+        "status": "completed"
+      },
+      "then": {
+        "enqueueStage": "draft"
+      },
+      "enabled": true,
+      "publishAutomatically": false,
+      "requiresFounderApprovalForProduction": true
+    },
+    {
+      "id": "draft-complete-run-editorial",
+      "when": {
+        "stage": "draft",
+        "status": "completed"
+      },
+      "then": {
+        "enqueueStage": "editorial"
+      },
+      "enabled": true,
+      "publishAutomatically": false,
+      "requiresFounderApprovalForProduction": true
+    },
+    {
+      "id": "editorial-passes-run-seo",
+      "when": {
+        "stage": "editorial",
+        "status": "passed"
+      },
+      "then": {
+        "enqueueStage": "seo"
+      },
+      "enabled": true,
+      "publishAutomatically": false,
+      "requiresFounderApprovalForProduction": true
+    },
+    {
+      "id": "seo-passes-generate-media",
+      "when": {
+        "stage": "seo",
+        "status": "passed"
+      },
+      "then": {
+        "enqueueStage": "media"
+      },
+      "enabled": true,
+      "publishAutomatically": false,
+      "requiresFounderApprovalForProduction": true
+    },
+    {
+      "id": "media-complete-wait-founder-approval",
+      "when": {
+        "stage": "media",
+        "status": "completed"
+      },
+      "then": {
+        "enqueueStage": "founder approval"
+      },
+      "enabled": true,
+      "publishAutomatically": false,
+      "requiresFounderApprovalForProduction": true
+    }
+  ]
+}

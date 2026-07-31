@@ -160,6 +160,32 @@ The Publishing & Distribution Engine validates draft frontmatter, metadata, stru
 
 Founder approval is required before any draft can move to `content/articles/published/` or before any production action can be executed.
 
+## PersonaOS Orchestrator workflow
+
+Coordinate the full content lifecycle without replacing any Phase 2-6 system:
+
+```bash
+npm run personaos:orchestrate
+npm run personaos:verify
+```
+
+Generated dashboard reports:
+
+- `content/personaos/workflow-status.json`
+- `content/personaos/article-status.json`
+- `content/personaos/approval-status.json`
+- `content/personaos/queue-status.json`
+- `content/personaos/project-overview.json`
+- `content/personaos/phase-summary.json`
+- `content/personaos/system-health.json`
+- `content/personaos/automation-rules.json`
+- `content/personaos/service-registry.json`
+- `content/personaos/architecture-diagram.json`
+
+PersonaOS orchestrates: Idea → Research → Knowledge Validation → Article Draft → Editorial Review → SEO Review → Media Package → Publishing Readiness → Founder Approval → Deployment Ready.
+
+It adds deterministic article states, a reusable task queue, approval actions, health monitoring, automation rules, and a service registry for future integrations such as Analytics, Search Console, social APIs, newsletter, email, CRM, and PersonaOS clients. It does not publish, deploy, push, index, or post.
+
 ## Safety rules
 
 - Do not publish drafts without founder approval.

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "status": "healthy_with_approval_bottleneck",
+  "productionActionsBlocked": true,
+  "metrics": {
+    "workflowFailures": 0,
+    "validationFailures": 10,
+    "blockedArticles": 10,
+    "missingKnowledge": [],
+    "missingCitations": [
+      "building-authority-online",
+      "building-systems-instead-of-working-harder",
+      "how-i-built-hermes",
+      "how-seo-compounds-like-investing",
+      "lessons-learned-building-4scrn",
+      "the-future-of-autonomous-businesses",
+      "the-long-term-vision-behind-personaos",
+      "why-every-founder-needs-an-ai-operating-system",
+      "why-your-name-matters-more-than-your-company"
+    ],
+    "orphanDrafts": [],
+    "approvalBottlenecks": [
+      "building-authority-online",
+      "building-systems-instead-of-working-harder",
+      "how-ai-is-changing-personal-branding",
+      "how-i-built-hermes",
+      "how-seo-compounds-like-investing",
+      "lessons-learned-building-4scrn",
+      "the-future-of-autonomous-businesses",
+      "the-long-term-vision-behind-personaos",
+      "why-every-founder-needs-an-ai-operating-system",
+      "why-your-name-matters-more-than-your-company"
+    ]
+  },
+  "dependencies": {
+    "knowledgeAvailable": true,
+    "publishingReadinessAvailable": true
+  }
+}

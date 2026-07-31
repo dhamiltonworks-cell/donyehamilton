@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "subsystem": "PersonaOS Orchestrator",
+  "productionActionsBlocked": true,
+  "stages": [
+    {
+      "id": "idea",
+      "name": "Idea",
+      "status": "available",
+      "progress": 0,
+      "dependencies": [],
+      "validation": {
+        "passed": true,
+        "source": "Phase 2-6 generated reports and verification scripts"
+      },
+      "timestamp": "2026-07-31",
+      "errors": []
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "status": "available",
+      "progress": 11,
+      "dependencies": [
+        "Idea"
+      ],
+      "validation": {
+        "passed": true,
+        "source": "Phase 2-6 generated reports and verification scripts"
+      },
+      "timestamp": "2026-07-31",
+      "errors": []
+    },
+    {
+      "id": "knowledge-validation",
+      "name": "Knowledge Validation",
+      "status": "available",
+      "progress": 22,
+      "dependencies": [
+        "Idea",
+        "Research"
+      ],
+      "validation": {
+        "passed": true,
+        "source": "Phase 2-6 generated reports and verification scripts"
+      },
+      "timestamp": "2026-07-31",
+      "errors": []
+    },
+    {
+      "id": "article-draft",
+      "name": "Article Draft",
+      "status": "available",
+      "progress": 33,
+      "dependencies": [
+        "Idea",
+        "Research",
+        "Knowledge Validation"
+      ],
+      "validation": {
+        "passed": true,
+        "source": "Phase 2-6 generated reports and verification scripts"
+      },
+      "timestamp": "2026-07-31",
+      "errors": []
+    },
+    {
+      "id": "editorial-review",
+      "name": "Editorial Review",
+      "status": "available",
+      "progress": 44,
+      "dependencies": [
+        "Idea",
+        "Research",
+        "Knowledge Validation",
+        "Article Draft"
+      ],
+      "validation": {
+        "passed": true,
+        "source": "Phase 2-6 generated reports and verification scripts"
+      },
+      "timestamp": "2026-07-31",
+      "errors": []
+    },
+    {
+      "id": "seo-review",
+      "name": "SEO Review",
+      "status": "available",
+      "progress": 56,
+      "dependencies": [
+        "Idea",
+        "Research",
+        "Knowledge Validation",
+        "Article Draft",
+        "Editorial Review"
+      ],
+      "validation": {
+        "passed": true,
+        "source": "Phase 2-6 generated reports and verification scripts"
+      },
+      "timestamp": "2026-07-31",
+      "errors": []
+    },
+    {
+      "id": "media-package",
+      "name": "Media Package",
+      "status": "available",
+      "progress": 67,
+      "dependencies": [
+        "Idea",
+        "Research",
+        "Knowledge Validation",
+        "Article Draft",
+        "Editorial Review",
+        "SEO Review"
+      ],
+      "validation": {
+        "passed": true,
+        "source": "Phase 2-6 generated reports and verification scripts"
+      },
+      "timestamp": "2026-07-31",
+      "errors": []
+    },
+    {
+      "id": "publishing-readiness",
+      "name": "Publishing Readiness",
+      "status": "available",
+      "progress": 78,
+      "dependencies": [
+        "Idea",
+        "Research",
+        "Knowledge Validation",
+        "Article Draft",
+        "Editorial Review",
+        "SEO Review",
+        "Media Package"
+      ],
+      "validation": {
+        "passed": true,
+        "source": "Phase 2-6 generated reports and verification scripts"
+      },
+      "timestamp": "2026-07-31",
+      "errors": []
+    },
+    {
+      "id": "founder-approval",
+      "name": "Founder Approval",
+      "status": "available",
+      "progress": 0,
+      "dependencies": [
+        "Idea",
+        "Research",
+        "Knowledge Validation",
+        "Article Draft",
+        "Editorial Review",
+        "SEO Review",
+        "Media Package",
+        "Publishing Readiness"
+      ],
+      "validation": {
+        "passed": true,
+        "source": "Phase 2-6 generated reports and verification scripts"
+      },
+      "timestamp": "2026-07-31",
+      "errors": []
+    },
+    {
+      "id": "deployment-ready",
+      "name": "Deployment Ready",
+      "status": "blocked_pending_founder_approval",
+      "progress": 100,
+      "dependencies": [
+        "Idea",
+        "Research",
+        "Knowledge Validation",
+        "Article Draft",
+        "Editorial Review",
+        "SEO Review",
+        "Media Package",
+        "Publishing Readiness",
+        "Founder Approval"
+      ],
+      "validation": {
+        "passed": true,
+        "source": "Phase 2-6 generated reports and verification scripts"
+      },
+      "timestamp": "2026-07-31",
+      "errors": []
+    }
+  ],
+  "currentBottleneck": "Founder Approval",
+  "articlesTracked": 10
+}

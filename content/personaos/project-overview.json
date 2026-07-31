@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "project": "DonyeHamilton.com PersonaOS Content Orchestrator",
+  "architecture": [
+    "Workflow Engine",
+    "Knowledge Engine",
+    "Editorial Engine",
+    "Publishing Engine",
+    "Distribution Engine",
+    "Approval Engine",
+    "Future Analytics Engine"
+  ],
+  "articleCount": 10,
+  "publishedArticles": 0,
+  "productionActionsBlocked": true,
+  "mission": "Coordinate the complete content lifecycle from idea generation through founder approval without executing production actions."
+}

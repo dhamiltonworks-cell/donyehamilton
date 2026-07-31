@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "priority": {
+    "levels": [
+      "urgent",
+      "high",
+      "normal",
+      "low"
+    ],
+    "default": "normal"
+  },
+  "retries": {
+    "defaultMaxRetries": 2,
+    "backoff": "manual_or_next_orchestrator_run"
+  },
+  "dependencyOrdering": "topological_by_article_and_stage",
+  "failureReporting": {
+    "enabled": true,
+    "report": "content/personaos/system-health.json"
+  },
+  "manualIntervention": {
+    "enabled": true,
+    "reasons": [
+      "missing knowledge",
+      "missing citations",
+      "approval required",
+      "validation failure"
+    ]
+  },
+  "queuedJobs": [
+    {
+      "id": "building-authority-online:research",
+      "article": "building-authority-online",
+      "task": "research",
+      "priority": "high",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [],
+      "status": "queued"
+    },
+    {
+      "id": "building-authority-online:knowledge",
+      "article": "building-authority-online",
+      "task": "knowledge validation",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "building-authority-online:research"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "building-authority-online:publishing-readiness",
+      "article": "building-authority-online",
+      "task": "publishing readiness",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "building-authority-online:knowledge"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "building-systems-instead-of-working-harder:research",
+      "article": "building-systems-instead-of-working-harder",
+      "task": "research",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [],
+      "status": "queued"
+    },
+    {
+      "id": "building-systems-instead-of-working-harder:knowledge",
+      "article": "building-systems-instead-of-working-harder",
+      "task": "knowledge validation",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "building-systems-instead-of-working-harder:research"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "building-systems-instead-of-working-harder:publishing-readiness",
+      "article": "building-systems-instead-of-working-harder",
+      "task": "publishing readiness",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "building-systems-instead-of-working-harder:knowledge"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "how-ai-is-changing-personal-branding:research",
+      "article": "how-ai-is-changing-personal-branding",
+      "task": "research",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [],
+      "status": "queued"
+    },
+    {
+      "id": "how-ai-is-changing-personal-branding:knowledge",
+      "article": "how-ai-is-changing-personal-branding",
+      "task": "knowledge validation",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "how-ai-is-changing-personal-branding:research"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "how-ai-is-changing-personal-branding:publishing-readiness",
+      "article": "how-ai-is-changing-personal-branding",
+      "task": "publishing readiness",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "how-ai-is-changing-personal-branding:knowledge"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "how-i-built-hermes:research",
+      "article": "how-i-built-hermes",
+      "task": "research",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [],
+      "status": "queued"
+    },
+    {
+      "id": "how-i-built-hermes:knowledge",
+      "article": "how-i-built-hermes",
+      "task": "knowledge validation",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "how-i-built-hermes:research"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "how-i-built-hermes:publishing-readiness",
+      "article": "how-i-built-hermes",
+      "task": "publishing readiness",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "how-i-built-hermes:knowledge"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "how-seo-compounds-like-investing:research",
+      "article": "how-seo-compounds-like-investing",
+      "task": "research",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [],
+      "status": "queued"
+    },
+    {
+      "id": "how-seo-compounds-like-investing:knowledge",
+      "article": "how-seo-compounds-like-investing",
+      "task": "knowledge validation",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "how-seo-compounds-like-investing:research"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "how-seo-compounds-like-investing:publishing-readiness",
+      "article": "how-seo-compounds-like-investing",
+      "task": "publishing readiness",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "how-seo-compounds-like-investing:knowledge"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "lessons-learned-building-4scrn:research",
+      "article": "lessons-learned-building-4scrn",
+      "task": "research",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [],
+      "status": "queued"
+    },
+    {
+      "id": "lessons-learned-building-4scrn:knowledge",
+      "article": "lessons-learned-building-4scrn",
+      "task": "knowledge validation",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "lessons-learned-building-4scrn:research"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "lessons-learned-building-4scrn:publishing-readiness",
+      "article": "lessons-learned-building-4scrn",
+      "task": "publishing readiness",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "lessons-learned-building-4scrn:knowledge"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "the-future-of-autonomous-businesses:research",
+      "article": "the-future-of-autonomous-businesses",
+      "task": "research",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [],
+      "status": "queued"
+    },
+    {
+      "id": "the-future-of-autonomous-businesses:knowledge",
+      "article": "the-future-of-autonomous-businesses",
+      "task": "knowledge validation",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "the-future-of-autonomous-businesses:research"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "the-future-of-autonomous-businesses:publishing-readiness",
+      "article": "the-future-of-autonomous-businesses",
+      "task": "publishing readiness",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "the-future-of-autonomous-businesses:knowledge"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "the-long-term-vision-behind-personaos:research",
+      "article": "the-long-term-vision-behind-personaos",
+      "task": "research",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [],
+      "status": "queued"
+    },
+    {
+      "id": "the-long-term-vision-behind-personaos:knowledge",
+      "article": "the-long-term-vision-behind-personaos",
+      "task": "knowledge validation",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "the-long-term-vision-behind-personaos:research"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "the-long-term-vision-behind-personaos:publishing-readiness",
+      "article": "the-long-term-vision-behind-personaos",
+      "task": "publishing readiness",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "the-long-term-vision-behind-personaos:knowledge"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "why-every-founder-needs-an-ai-operating-system:research",
+      "article": "why-every-founder-needs-an-ai-operating-system",
+      "task": "research",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [],
+      "status": "queued"
+    },
+    {
+      "id": "why-every-founder-needs-an-ai-operating-system:knowledge",
+      "article": "why-every-founder-needs-an-ai-operating-system",
+      "task": "knowledge validation",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "why-every-founder-needs-an-ai-operating-system:research"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "why-every-founder-needs-an-ai-operating-system:publishing-readiness",
+      "article": "why-every-founder-needs-an-ai-operating-system",
+      "task": "publishing readiness",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "why-every-founder-needs-an-ai-operating-system:knowledge"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "why-your-name-matters-more-than-your-company:research",
+      "article": "why-your-name-matters-more-than-your-company",
+      "task": "research",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [],
+      "status": "queued"
+    },
+    {
+      "id": "why-your-name-matters-more-than-your-company:knowledge",
+      "article": "why-your-name-matters-more-than-your-company",
+      "task": "knowledge validation",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "why-your-name-matters-more-than-your-company:research"
+      ],
+      "status": "queued"
+    },
+    {
+      "id": "why-your-name-matters-more-than-your-company:publishing-readiness",
+      "article": "why-your-name-matters-more-than-your-company",
+      "task": "publishing readiness",
+      "priority": "normal",
+      "retries": 0,
+      "maxRetries": 2,
+      "dependencies": [
+        "why-your-name-matters-more-than-your-company:knowledge"
+      ],
+      "status": "queued"
+    }
+  ]
+}
