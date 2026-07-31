@@ -15,7 +15,10 @@
     "test:editorial-intelligence": "node scripts/verify-editorial-intelligence.mjs",
     "knowledge:build": "node scripts/knowledge-engine.mjs",
     "knowledge:verify": "node scripts/knowledge-engine.mjs && node scripts/verify-knowledge-engine.mjs",
-    "test:knowledge-engine": "node scripts/verify-knowledge-engine.mjs"
+    "test:knowledge-engine": "node scripts/verify-knowledge-engine.mjs",
+    "publishing:prepare": "node scripts/publishing-engine.mjs",
+    "publishing:verify": "node scripts/publishing-engine.mjs && node scripts/verify-publishing-engine.mjs",
+    "test:publishing-engine": "node scripts/verify-publishing-engine.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

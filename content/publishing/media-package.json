@@ -1,0 +1,26 @@
+{
+  "article": {
+    "slug": "how-ai-is-changing-personal-branding",
+    "title": "How AI Is Changing Personal Branding"
+  },
+  "featuredImagePrompt": "A cinematic dark-mode editorial image of a founder at a desk with four glowing content panels around him: ideas, proof, audience, and systems. Subtle AI network lines in the background, clean futuristic workspace, premium black and cyan color palette, no text, no logos, realistic but slightly stylized, 16:9.",
+  "openGraphImagePrompt": "A cinematic dark-mode editorial image of a founder at a desk with four glowing content panels around him: ideas, proof, audience, and systems. Subtle AI network lines in the background, clean futuristic workspace, premium black and cyan color palette, no text, no logos, realistic but slightly stylized, 16:9. Compose for Open Graph 1200x630, strong subject on left, negative space for title overlay, no actual text rendered.",
+  "socialPreviewPrompt": "A cinematic dark-mode editorial image of a founder at a desk with four glowing content panels around him: ideas, proof, audience, and systems. Subtle AI network lines in the background, clean futuristic workspace, premium black and cyan color palette, no text, no logos, realistic but slightly stylized, 16:9. Adapt into a high-contrast social preview suitable for LinkedIn, X, Facebook, Instagram, and Threads.",
+  "altText": "Founder personal brand system with AI tools, content signals, proof, and audience trust",
+  "thumbnailRecommendations": [
+    "16:9 hero image for article header",
+    "1200x630 Open Graph crop",
+    "1:1 social thumbnail crop",
+    "9:16 vertical story/reel crop"
+  ],
+  "imageMetadata": {
+    "recommendedFormats": [
+      "webp",
+      "png"
+    ],
+    "minimumWidth": 1200,
+    "minimumHeight": 630,
+    "safeArea": "Keep important subject centered with no required text baked into image.",
+    "approvalRequired": true
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "article": {
+    "slug": "how-ai-is-changing-personal-branding",
+    "title": "How AI Is Changing Personal Branding"
+  },
+  "productionActionsExecuted": false,
+  "approvalRequired": true,
+  "steps": [
+    {
+      "id": "gitCommit",
+      "name": "Create local publish commit",
+      "execute": false,
+      "commandTemplate": "git add content src scripts package.json && git commit -m \"content: publish how-ai-is-changing-personal-branding\"",
+      "approvalRequired": true
+    },
+    {
+      "id": "gitPush",
+      "name": "Push feature branch",
+      "execute": false,
+      "commandTemplate": "git push -u origin HEAD",
+      "approvalRequired": true
+    },
+    {
+      "id": "pullRequest",
+      "name": "Create GitHub Pull Request",
+      "execute": false,
+      "commandTemplate": "gh pr create --title \"content: publish how-ai-is-changing-personal-branding\" --body \"Founder-approved publish package.\"",
+      "approvalRequired": true
+    },
+    {
+      "id": "vercelDeployment",
+      "name": "Allow Vercel deployment after merge",
+      "execute": false,
+      "commandTemplate": "Vercel deploys from GitHub after approved merge",
+      "approvalRequired": true
+    },
+    {
+      "id": "deploymentVerification",
+      "name": "Verify live URL, sitemap, metadata, canonical, structured data",
+      "execute": false,
+      "commandTemplate": "curl -I https://donyehamilton.com/articles/how-ai-is-changing-personal-branding && curl -s https://donyehamilton.com/sitemap.xml",
+      "approvalRequired": true
+    },
+    {
+      "id": "rollbackPlan",
+      "name": "Rollback if deployment fails",
+      "execute": false,
+      "commandTemplate": "revert publish commit or restore article to draft, redeploy previous known-good commit, re-check live URL and sitemap",
+      "approvalRequired": true
+    }
+  ],
+  "rollbackPlan": [
+    "Stop distribution",
+    "Revert publish commit or move article back to drafts",
+    "Open corrective PR",
+    "Verify prior live route and sitemap",
+    "Record incident in publish history"
+  ]
+}

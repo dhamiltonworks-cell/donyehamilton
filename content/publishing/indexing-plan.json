@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "article": {
+    "slug": "how-ai-is-changing-personal-branding",
+    "title": "How AI Is Changing Personal Branding",
+    "canonical": "https://donyehamilton.com/articles/how-ai-is-changing-personal-branding"
+  },
+  "productionActionsExecuted": false,
+  "credentials": {
+    "status": "unavailable",
+    "reason": "No Search Console credential/report is stored in this repository. Future indexing requests should fail gracefully until credentials are configured.",
+    "expectedCredentialOrReportPaths": [
+      "/root/.hermes/google_token.json",
+      "content/search-console/search-console-data.json",
+      "content/reports/search-console-data.json"
+    ]
+  },
+  "capabilities": {
+    "requestIndexing": {
+      "supported": true,
+      "executeNow": false,
+      "requires": [
+        "founder approval",
+        "published live URL",
+        "Search Console credentials"
+      ]
+    },
+    "checkIndexingStatus": {
+      "supported": true,
+      "executeNow": false,
+      "requires": [
+        "published live URL",
+        "Search Console credentials or report"
+      ]
+    },
+    "sitemapVerification": {
+      "supported": true,
+      "executeNow": false,
+      "sitemapUrl": "https://donyehamilton.com/sitemap.xml"
+    },
+    "indexingHistory": {
+      "supported": true,
+      "executeNow": false,
+      "historyFile": "content/publishing/publish-history.json"
+    },
+    "indexingReports": {
+      "supported": true,
+      "executeNow": false,
+      "reportFile": "content/publishing/indexing-plan.json"
+    }
+  },
+  "futureWorkflow": [
+    "Confirm article is founder-approved and live",
+    "Verify sitemap contains canonical URL",
+    "Request indexing through Search Console",
+    "Record indexing request timestamp",
+    "Track status in publish history"
+  ]
+}

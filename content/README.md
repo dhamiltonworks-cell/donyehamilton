@@ -136,6 +136,30 @@ The Knowledge Engine is independent from articles. Future drafts should reuse ap
 
 The verification report separates factual claims into: verified facts, needs verification, founder opinion, prediction, and marketing statement. Consistency corrections remain recommendations only.
 
+## Publishing & Distribution Engine workflow
+
+Prepare local-only publishing, deployment, indexing, social, and media reports:
+
+```bash
+npm run publishing:prepare
+npm run publishing:verify
+```
+
+Generated reports:
+
+- `content/publishing/publishing-pipeline.json`
+- `content/publishing/publish-readiness.json`
+- `content/publishing/deployment-plan.json`
+- `content/publishing/indexing-plan.json`
+- `content/publishing/social-package.json`
+- `content/publishing/media-package.json`
+- `content/publishing/publish-history.json`
+- `content/publishing/approval-report.json`
+
+The Publishing & Distribution Engine validates draft frontmatter, metadata, structured data, required internal links, featured images, canonical URLs, slug uniqueness, category consistency, knowledge references, and editorial approval. It generates readiness scores and plans, but never publishes, deploys, pushes, opens PRs, requests Search Console indexing, or posts to social media.
+
+Founder approval is required before any draft can move to `content/articles/published/` or before any production action can be executed.
+
 ## Safety rules
 
 - Do not publish drafts without founder approval.

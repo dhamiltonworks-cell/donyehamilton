@@ -1,0 +1,948 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "publishReadinessScore": 80,
+  "productionActionsExecuted": false,
+  "articles": [
+    {
+      "slug": "building-authority-online",
+      "title": "Building Authority Online",
+      "status": "draft",
+      "wordCount": 616,
+      "readinessScore": 80,
+      "canPublish": false,
+      "founderApproval": {
+        "status": "required",
+        "requiredBefore": [
+          "move draft to published",
+          "commit publish change",
+          "push branch",
+          "create pull request",
+          "deploy",
+          "request Search Console indexing",
+          "post to social media"
+        ]
+      },
+      "checks": [
+        {
+          "id": "frontmatter",
+          "label": "Draft frontmatter",
+          "passed": true,
+          "detail": "Required article metadata fields are present."
+        },
+        {
+          "id": "metadata",
+          "label": "Metadata",
+          "passed": true,
+          "detail": "SEO title and description are present and length-aware."
+        },
+        {
+          "id": "structuredData",
+          "label": "Structured data",
+          "passed": true,
+          "detail": "Article schema and FAQ schema are present."
+        },
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "passed": false,
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "featuredImage",
+          "label": "Featured image references",
+          "passed": true,
+          "detail": "Featured image and alt text are present."
+        },
+        {
+          "id": "canonicalUrls",
+          "label": "Canonical URL",
+          "passed": true,
+          "detail": "Expected canonical https://donyehamilton.com/articles/building-authority-online."
+        },
+        {
+          "id": "slugUniqueness",
+          "label": "Slug uniqueness",
+          "passed": true,
+          "detail": "Slug is unique across draft and published articles."
+        },
+        {
+          "id": "categoryConsistency",
+          "label": "Category consistency",
+          "passed": true,
+          "detail": "Category appears in Editorial Intelligence inventory."
+        },
+        {
+          "id": "knowledgeReferences",
+          "label": "Knowledge references",
+          "passed": true,
+          "detail": "Article category, tags, or keywords connect to Knowledge Engine entries."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "passed": false,
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ],
+      "blockers": [
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ]
+    },
+    {
+      "slug": "building-systems-instead-of-working-harder",
+      "title": "Building Systems Instead of Working Harder",
+      "status": "draft",
+      "wordCount": 606,
+      "readinessScore": 80,
+      "canPublish": false,
+      "founderApproval": {
+        "status": "required",
+        "requiredBefore": [
+          "move draft to published",
+          "commit publish change",
+          "push branch",
+          "create pull request",
+          "deploy",
+          "request Search Console indexing",
+          "post to social media"
+        ]
+      },
+      "checks": [
+        {
+          "id": "frontmatter",
+          "label": "Draft frontmatter",
+          "passed": true,
+          "detail": "Required article metadata fields are present."
+        },
+        {
+          "id": "metadata",
+          "label": "Metadata",
+          "passed": true,
+          "detail": "SEO title and description are present and length-aware."
+        },
+        {
+          "id": "structuredData",
+          "label": "Structured data",
+          "passed": true,
+          "detail": "Article schema and FAQ schema are present."
+        },
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "passed": false,
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "featuredImage",
+          "label": "Featured image references",
+          "passed": true,
+          "detail": "Featured image and alt text are present."
+        },
+        {
+          "id": "canonicalUrls",
+          "label": "Canonical URL",
+          "passed": true,
+          "detail": "Expected canonical https://donyehamilton.com/articles/building-systems-instead-of-working-harder."
+        },
+        {
+          "id": "slugUniqueness",
+          "label": "Slug uniqueness",
+          "passed": true,
+          "detail": "Slug is unique across draft and published articles."
+        },
+        {
+          "id": "categoryConsistency",
+          "label": "Category consistency",
+          "passed": true,
+          "detail": "Category appears in Editorial Intelligence inventory."
+        },
+        {
+          "id": "knowledgeReferences",
+          "label": "Knowledge references",
+          "passed": true,
+          "detail": "Article category, tags, or keywords connect to Knowledge Engine entries."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "passed": false,
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ],
+      "blockers": [
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ]
+    },
+    {
+      "slug": "how-ai-is-changing-personal-branding",
+      "title": "How AI Is Changing Personal Branding",
+      "status": "draft",
+      "wordCount": 2998,
+      "readinessScore": 80,
+      "canPublish": false,
+      "founderApproval": {
+        "status": "required",
+        "requiredBefore": [
+          "move draft to published",
+          "commit publish change",
+          "push branch",
+          "create pull request",
+          "deploy",
+          "request Search Console indexing",
+          "post to social media"
+        ]
+      },
+      "checks": [
+        {
+          "id": "frontmatter",
+          "label": "Draft frontmatter",
+          "passed": true,
+          "detail": "Required article metadata fields are present."
+        },
+        {
+          "id": "metadata",
+          "label": "Metadata",
+          "passed": false,
+          "detail": "SEO title and description are present and length-aware."
+        },
+        {
+          "id": "structuredData",
+          "label": "Structured data",
+          "passed": true,
+          "detail": "Article schema and FAQ schema are present."
+        },
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "passed": true,
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "featuredImage",
+          "label": "Featured image references",
+          "passed": true,
+          "detail": "Featured image and alt text are present."
+        },
+        {
+          "id": "canonicalUrls",
+          "label": "Canonical URL",
+          "passed": true,
+          "detail": "Expected canonical https://donyehamilton.com/articles/how-ai-is-changing-personal-branding."
+        },
+        {
+          "id": "slugUniqueness",
+          "label": "Slug uniqueness",
+          "passed": true,
+          "detail": "Slug is unique across draft and published articles."
+        },
+        {
+          "id": "categoryConsistency",
+          "label": "Category consistency",
+          "passed": true,
+          "detail": "Category appears in Editorial Intelligence inventory."
+        },
+        {
+          "id": "knowledgeReferences",
+          "label": "Knowledge references",
+          "passed": true,
+          "detail": "Article category, tags, or keywords connect to Knowledge Engine entries."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "passed": false,
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ],
+      "blockers": [
+        {
+          "id": "metadata",
+          "label": "Metadata",
+          "detail": "SEO title and description are present and length-aware."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ]
+    },
+    {
+      "slug": "how-i-built-hermes",
+      "title": "How I Built Hermes",
+      "status": "draft",
+      "wordCount": 610,
+      "readinessScore": 80,
+      "canPublish": false,
+      "founderApproval": {
+        "status": "required",
+        "requiredBefore": [
+          "move draft to published",
+          "commit publish change",
+          "push branch",
+          "create pull request",
+          "deploy",
+          "request Search Console indexing",
+          "post to social media"
+        ]
+      },
+      "checks": [
+        {
+          "id": "frontmatter",
+          "label": "Draft frontmatter",
+          "passed": true,
+          "detail": "Required article metadata fields are present."
+        },
+        {
+          "id": "metadata",
+          "label": "Metadata",
+          "passed": true,
+          "detail": "SEO title and description are present and length-aware."
+        },
+        {
+          "id": "structuredData",
+          "label": "Structured data",
+          "passed": true,
+          "detail": "Article schema and FAQ schema are present."
+        },
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "passed": false,
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "featuredImage",
+          "label": "Featured image references",
+          "passed": true,
+          "detail": "Featured image and alt text are present."
+        },
+        {
+          "id": "canonicalUrls",
+          "label": "Canonical URL",
+          "passed": true,
+          "detail": "Expected canonical https://donyehamilton.com/articles/how-i-built-hermes."
+        },
+        {
+          "id": "slugUniqueness",
+          "label": "Slug uniqueness",
+          "passed": true,
+          "detail": "Slug is unique across draft and published articles."
+        },
+        {
+          "id": "categoryConsistency",
+          "label": "Category consistency",
+          "passed": true,
+          "detail": "Category appears in Editorial Intelligence inventory."
+        },
+        {
+          "id": "knowledgeReferences",
+          "label": "Knowledge references",
+          "passed": true,
+          "detail": "Article category, tags, or keywords connect to Knowledge Engine entries."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "passed": false,
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ],
+      "blockers": [
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ]
+    },
+    {
+      "slug": "how-seo-compounds-like-investing",
+      "title": "How SEO Compounds Like Investing",
+      "status": "draft",
+      "wordCount": 616,
+      "readinessScore": 80,
+      "canPublish": false,
+      "founderApproval": {
+        "status": "required",
+        "requiredBefore": [
+          "move draft to published",
+          "commit publish change",
+          "push branch",
+          "create pull request",
+          "deploy",
+          "request Search Console indexing",
+          "post to social media"
+        ]
+      },
+      "checks": [
+        {
+          "id": "frontmatter",
+          "label": "Draft frontmatter",
+          "passed": true,
+          "detail": "Required article metadata fields are present."
+        },
+        {
+          "id": "metadata",
+          "label": "Metadata",
+          "passed": true,
+          "detail": "SEO title and description are present and length-aware."
+        },
+        {
+          "id": "structuredData",
+          "label": "Structured data",
+          "passed": true,
+          "detail": "Article schema and FAQ schema are present."
+        },
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "passed": false,
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "featuredImage",
+          "label": "Featured image references",
+          "passed": true,
+          "detail": "Featured image and alt text are present."
+        },
+        {
+          "id": "canonicalUrls",
+          "label": "Canonical URL",
+          "passed": true,
+          "detail": "Expected canonical https://donyehamilton.com/articles/how-seo-compounds-like-investing."
+        },
+        {
+          "id": "slugUniqueness",
+          "label": "Slug uniqueness",
+          "passed": true,
+          "detail": "Slug is unique across draft and published articles."
+        },
+        {
+          "id": "categoryConsistency",
+          "label": "Category consistency",
+          "passed": true,
+          "detail": "Category appears in Editorial Intelligence inventory."
+        },
+        {
+          "id": "knowledgeReferences",
+          "label": "Knowledge references",
+          "passed": true,
+          "detail": "Article category, tags, or keywords connect to Knowledge Engine entries."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "passed": false,
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ],
+      "blockers": [
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ]
+    },
+    {
+      "slug": "lessons-learned-building-4scrn",
+      "title": "Lessons Learned Building 4SCRN",
+      "status": "draft",
+      "wordCount": 612,
+      "readinessScore": 80,
+      "canPublish": false,
+      "founderApproval": {
+        "status": "required",
+        "requiredBefore": [
+          "move draft to published",
+          "commit publish change",
+          "push branch",
+          "create pull request",
+          "deploy",
+          "request Search Console indexing",
+          "post to social media"
+        ]
+      },
+      "checks": [
+        {
+          "id": "frontmatter",
+          "label": "Draft frontmatter",
+          "passed": true,
+          "detail": "Required article metadata fields are present."
+        },
+        {
+          "id": "metadata",
+          "label": "Metadata",
+          "passed": true,
+          "detail": "SEO title and description are present and length-aware."
+        },
+        {
+          "id": "structuredData",
+          "label": "Structured data",
+          "passed": true,
+          "detail": "Article schema and FAQ schema are present."
+        },
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "passed": false,
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "featuredImage",
+          "label": "Featured image references",
+          "passed": true,
+          "detail": "Featured image and alt text are present."
+        },
+        {
+          "id": "canonicalUrls",
+          "label": "Canonical URL",
+          "passed": true,
+          "detail": "Expected canonical https://donyehamilton.com/articles/lessons-learned-building-4scrn."
+        },
+        {
+          "id": "slugUniqueness",
+          "label": "Slug uniqueness",
+          "passed": true,
+          "detail": "Slug is unique across draft and published articles."
+        },
+        {
+          "id": "categoryConsistency",
+          "label": "Category consistency",
+          "passed": true,
+          "detail": "Category appears in Editorial Intelligence inventory."
+        },
+        {
+          "id": "knowledgeReferences",
+          "label": "Knowledge references",
+          "passed": true,
+          "detail": "Article category, tags, or keywords connect to Knowledge Engine entries."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "passed": false,
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ],
+      "blockers": [
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ]
+    },
+    {
+      "slug": "the-future-of-autonomous-businesses",
+      "title": "The Future of Autonomous Businesses",
+      "status": "draft",
+      "wordCount": 614,
+      "readinessScore": 80,
+      "canPublish": false,
+      "founderApproval": {
+        "status": "required",
+        "requiredBefore": [
+          "move draft to published",
+          "commit publish change",
+          "push branch",
+          "create pull request",
+          "deploy",
+          "request Search Console indexing",
+          "post to social media"
+        ]
+      },
+      "checks": [
+        {
+          "id": "frontmatter",
+          "label": "Draft frontmatter",
+          "passed": true,
+          "detail": "Required article metadata fields are present."
+        },
+        {
+          "id": "metadata",
+          "label": "Metadata",
+          "passed": true,
+          "detail": "SEO title and description are present and length-aware."
+        },
+        {
+          "id": "structuredData",
+          "label": "Structured data",
+          "passed": true,
+          "detail": "Article schema and FAQ schema are present."
+        },
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "passed": false,
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "featuredImage",
+          "label": "Featured image references",
+          "passed": true,
+          "detail": "Featured image and alt text are present."
+        },
+        {
+          "id": "canonicalUrls",
+          "label": "Canonical URL",
+          "passed": true,
+          "detail": "Expected canonical https://donyehamilton.com/articles/the-future-of-autonomous-businesses."
+        },
+        {
+          "id": "slugUniqueness",
+          "label": "Slug uniqueness",
+          "passed": true,
+          "detail": "Slug is unique across draft and published articles."
+        },
+        {
+          "id": "categoryConsistency",
+          "label": "Category consistency",
+          "passed": true,
+          "detail": "Category appears in Editorial Intelligence inventory."
+        },
+        {
+          "id": "knowledgeReferences",
+          "label": "Knowledge references",
+          "passed": true,
+          "detail": "Article category, tags, or keywords connect to Knowledge Engine entries."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "passed": false,
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ],
+      "blockers": [
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ]
+    },
+    {
+      "slug": "the-long-term-vision-behind-personaos",
+      "title": "The Long-Term Vision Behind PersonaOS",
+      "status": "draft",
+      "wordCount": 612,
+      "readinessScore": 80,
+      "canPublish": false,
+      "founderApproval": {
+        "status": "required",
+        "requiredBefore": [
+          "move draft to published",
+          "commit publish change",
+          "push branch",
+          "create pull request",
+          "deploy",
+          "request Search Console indexing",
+          "post to social media"
+        ]
+      },
+      "checks": [
+        {
+          "id": "frontmatter",
+          "label": "Draft frontmatter",
+          "passed": true,
+          "detail": "Required article metadata fields are present."
+        },
+        {
+          "id": "metadata",
+          "label": "Metadata",
+          "passed": true,
+          "detail": "SEO title and description are present and length-aware."
+        },
+        {
+          "id": "structuredData",
+          "label": "Structured data",
+          "passed": true,
+          "detail": "Article schema and FAQ schema are present."
+        },
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "passed": false,
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "featuredImage",
+          "label": "Featured image references",
+          "passed": true,
+          "detail": "Featured image and alt text are present."
+        },
+        {
+          "id": "canonicalUrls",
+          "label": "Canonical URL",
+          "passed": true,
+          "detail": "Expected canonical https://donyehamilton.com/articles/the-long-term-vision-behind-personaos."
+        },
+        {
+          "id": "slugUniqueness",
+          "label": "Slug uniqueness",
+          "passed": true,
+          "detail": "Slug is unique across draft and published articles."
+        },
+        {
+          "id": "categoryConsistency",
+          "label": "Category consistency",
+          "passed": true,
+          "detail": "Category appears in Editorial Intelligence inventory."
+        },
+        {
+          "id": "knowledgeReferences",
+          "label": "Knowledge references",
+          "passed": true,
+          "detail": "Article category, tags, or keywords connect to Knowledge Engine entries."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "passed": false,
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ],
+      "blockers": [
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ]
+    },
+    {
+      "slug": "why-every-founder-needs-an-ai-operating-system",
+      "title": "Why Every Founder Needs an AI Operating System",
+      "status": "draft",
+      "wordCount": 613,
+      "readinessScore": 80,
+      "canPublish": false,
+      "founderApproval": {
+        "status": "required",
+        "requiredBefore": [
+          "move draft to published",
+          "commit publish change",
+          "push branch",
+          "create pull request",
+          "deploy",
+          "request Search Console indexing",
+          "post to social media"
+        ]
+      },
+      "checks": [
+        {
+          "id": "frontmatter",
+          "label": "Draft frontmatter",
+          "passed": true,
+          "detail": "Required article metadata fields are present."
+        },
+        {
+          "id": "metadata",
+          "label": "Metadata",
+          "passed": true,
+          "detail": "SEO title and description are present and length-aware."
+        },
+        {
+          "id": "structuredData",
+          "label": "Structured data",
+          "passed": true,
+          "detail": "Article schema and FAQ schema are present."
+        },
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "passed": false,
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "featuredImage",
+          "label": "Featured image references",
+          "passed": true,
+          "detail": "Featured image and alt text are present."
+        },
+        {
+          "id": "canonicalUrls",
+          "label": "Canonical URL",
+          "passed": true,
+          "detail": "Expected canonical https://donyehamilton.com/articles/why-every-founder-needs-an-ai-operating-system."
+        },
+        {
+          "id": "slugUniqueness",
+          "label": "Slug uniqueness",
+          "passed": true,
+          "detail": "Slug is unique across draft and published articles."
+        },
+        {
+          "id": "categoryConsistency",
+          "label": "Category consistency",
+          "passed": true,
+          "detail": "Category appears in Editorial Intelligence inventory."
+        },
+        {
+          "id": "knowledgeReferences",
+          "label": "Knowledge references",
+          "passed": true,
+          "detail": "Article category, tags, or keywords connect to Knowledge Engine entries."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "passed": false,
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ],
+      "blockers": [
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ]
+    },
+    {
+      "slug": "why-your-name-matters-more-than-your-company",
+      "title": "Why Your Name Matters More Than Your Company",
+      "status": "draft",
+      "wordCount": 609,
+      "readinessScore": 80,
+      "canPublish": false,
+      "founderApproval": {
+        "status": "required",
+        "requiredBefore": [
+          "move draft to published",
+          "commit publish change",
+          "push branch",
+          "create pull request",
+          "deploy",
+          "request Search Console indexing",
+          "post to social media"
+        ]
+      },
+      "checks": [
+        {
+          "id": "frontmatter",
+          "label": "Draft frontmatter",
+          "passed": true,
+          "detail": "Required article metadata fields are present."
+        },
+        {
+          "id": "metadata",
+          "label": "Metadata",
+          "passed": true,
+          "detail": "SEO title and description are present and length-aware."
+        },
+        {
+          "id": "structuredData",
+          "label": "Structured data",
+          "passed": true,
+          "detail": "Article schema and FAQ schema are present."
+        },
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "passed": false,
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "featuredImage",
+          "label": "Featured image references",
+          "passed": true,
+          "detail": "Featured image and alt text are present."
+        },
+        {
+          "id": "canonicalUrls",
+          "label": "Canonical URL",
+          "passed": true,
+          "detail": "Expected canonical https://donyehamilton.com/articles/why-your-name-matters-more-than-your-company."
+        },
+        {
+          "id": "slugUniqueness",
+          "label": "Slug uniqueness",
+          "passed": true,
+          "detail": "Slug is unique across draft and published articles."
+        },
+        {
+          "id": "categoryConsistency",
+          "label": "Category consistency",
+          "passed": true,
+          "detail": "Category appears in Editorial Intelligence inventory."
+        },
+        {
+          "id": "knowledgeReferences",
+          "label": "Knowledge references",
+          "passed": true,
+          "detail": "Article category, tags, or keywords connect to Knowledge Engine entries."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "passed": false,
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ],
+      "blockers": [
+        {
+          "id": "internalLinks",
+          "label": "Required internal links",
+          "detail": "Internal article links are present and use site article paths."
+        },
+        {
+          "id": "editorialApproval",
+          "label": "Founder/editorial approval",
+          "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+        }
+      ]
+    }
+  ]
+}

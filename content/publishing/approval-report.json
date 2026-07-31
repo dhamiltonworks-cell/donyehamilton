@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "article": {
+    "slug": "how-ai-is-changing-personal-branding",
+    "title": "How AI Is Changing Personal Branding",
+    "status": "draft"
+  },
+  "productionActionsBlocked": true,
+  "founderApprovalRequired": true,
+  "executiveSummary": "How AI Is Changing Personal Branding is prepared as a draft-only publish candidate. It has a readiness score of 80/100 and cannot advance until founder approval is granted.",
+  "seoChecklist": [
+    {
+      "id": "metadata",
+      "label": "Metadata",
+      "passed": false,
+      "detail": "SEO title and description are present and length-aware."
+    },
+    {
+      "id": "canonicalUrls",
+      "label": "Canonical URL",
+      "passed": true,
+      "detail": "Expected canonical https://donyehamilton.com/articles/how-ai-is-changing-personal-branding."
+    },
+    {
+      "id": "slugUniqueness",
+      "label": "Slug uniqueness",
+      "passed": true,
+      "detail": "Slug is unique across draft and published articles."
+    },
+    {
+      "id": "categoryConsistency",
+      "label": "Category consistency",
+      "passed": true,
+      "detail": "Category appears in Editorial Intelligence inventory."
+    }
+  ],
+  "metadataSummary": {
+    "title": "How AI Is Changing Personal Branding",
+    "seoTitle": "How AI Is Changing Personal Branding | Donye Hamilton",
+    "description": "AI is making personal branding cheaper to start and harder to fake. The founders who win will have clear ideas, real proof, and a system for showing their work.",
+    "seoDescription": "AI is changing personal branding by making content easier to produce and trust harder to earn. Learn how founders can build authority with clarity, proof, and consistency.",
+    "canonical": "https://donyehamilton.com/articles/how-ai-is-changing-personal-branding",
+    "keywords": [
+      "AI personal branding",
+      "personal branding with AI",
+      "founder personal brand",
+      "AI content strategy",
+      "building authority online",
+      "personal brand strategy",
+      "AI for founders",
+      "thought leadership AI"
+    ]
+  },
+  "internalLinkSummary": {
+    "count": 5,
+    "links": [
+      {
+        "label": "Why Your Name Matters More Than Your Company",
+        "url": "/articles/why-your-name-matters-more-than-your-company"
+      },
+      {
+        "label": "Building Authority Online",
+        "url": "/articles/building-authority-online"
+      },
+      {
+        "label": "Why Every Founder Needs an AI Operating System",
+        "url": "/articles/why-every-founder-needs-an-ai-operating-system"
+      },
+      {
+        "label": "How SEO Compounds Like Investing",
+        "url": "/articles/how-seo-compounds-like-investing"
+      },
+      {
+        "label": "The Long-Term Vision Behind PersonaOS",
+        "url": "/articles/the-long-term-vision-behind-personaos"
+      }
+    ]
+  },
+  "externalCitationSummary": {
+    "count": 4,
+    "citations": [
+      {
+        "label": "Google Search Central: Creating helpful, reliable, people-first content",
+        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+      },
+      {
+        "label": "Pew Research Center: Artificial intelligence research and public attitudes",
+        "url": "https://www.pewresearch.org/topic/internet-technology/artificial-intelligence/"
+      },
+      {
+        "label": "Edelman Trust Barometer",
+        "url": "https://www.edelman.com/trust/trust-barometer"
+      },
+      {
+        "label": "McKinsey: The state of AI",
+        "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+      }
+    ],
+    "note": "Citations remain suggestions unless live-verified before publishing."
+  },
+  "structuredDataSummary": {
+    "articleType": "Article",
+    "faqCount": 5,
+    "hasFaqSchema": true
+  },
+  "knowledgeVerificationSummary": {
+    "knowledgeAvailable": true,
+    "verificationCounts": {
+      "Needs verification": 3,
+      "Verified": 4,
+      "Founder opinion": 3
+    },
+    "relatedKnowledgeCategories": [
+      "AI",
+      "SEO",
+      "Personal Branding"
+    ]
+  },
+  "publishReadinessReport": {
+    "slug": "how-ai-is-changing-personal-branding",
+    "title": "How AI Is Changing Personal Branding",
+    "status": "draft",
+    "wordCount": 2998,
+    "readinessScore": 80,
+    "canPublish": false,
+    "founderApproval": {
+      "status": "required",
+      "requiredBefore": [
+        "move draft to published",
+        "commit publish change",
+        "push branch",
+        "create pull request",
+        "deploy",
+        "request Search Console indexing",
+        "post to social media"
+      ]
+    },
+    "checks": [
+      {
+        "id": "frontmatter",
+        "label": "Draft frontmatter",
+        "passed": true,
+        "detail": "Required article metadata fields are present."
+      },
+      {
+        "id": "metadata",
+        "label": "Metadata",
+        "passed": false,
+        "detail": "SEO title and description are present and length-aware."
+      },
+      {
+        "id": "structuredData",
+        "label": "Structured data",
+        "passed": true,
+        "detail": "Article schema and FAQ schema are present."
+      },
+      {
+        "id": "internalLinks",
+        "label": "Required internal links",
+        "passed": true,
+        "detail": "Internal article links are present and use site article paths."
+      },
+      {
+        "id": "featuredImage",
+        "label": "Featured image references",
+        "passed": true,
+        "detail": "Featured image and alt text are present."
+      },
+      {
+        "id": "canonicalUrls",
+        "label": "Canonical URL",
+        "passed": true,
+        "detail": "Expected canonical https://donyehamilton.com/articles/how-ai-is-changing-personal-branding."
+      },
+      {
+        "id": "slugUniqueness",
+        "label": "Slug uniqueness",
+        "passed": true,
+        "detail": "Slug is unique across draft and published articles."
+      },
+      {
+        "id": "categoryConsistency",
+        "label": "Category consistency",
+        "passed": true,
+        "detail": "Category appears in Editorial Intelligence inventory."
+      },
+      {
+        "id": "knowledgeReferences",
+        "label": "Knowledge references",
+        "passed": true,
+        "detail": "Article category, tags, or keywords connect to Knowledge Engine entries."
+      },
+      {
+        "id": "editorialApproval",
+        "label": "Founder/editorial approval",
+        "passed": false,
+        "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+      }
+    ],
+    "blockers": [
+      {
+        "id": "metadata",
+        "label": "Metadata",
+        "detail": "SEO title and description are present and length-aware."
+      },
+      {
+        "id": "editorialApproval",
+        "label": "Founder/editorial approval",
+        "detail": "Founder approval has not been granted in Phase 6. Publishing remains blocked."
+      }
+    ]
+  },
+  "requiredApprovalStatement": "Founder approval must be explicit before moving any draft to published, committing a publish package, pushing, creating a PR, deploying, requesting indexing, or posting social content."
+}

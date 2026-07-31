@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "phase": "Phase 6 - Publishing & Distribution Engine",
+  "productionActionsExecuted": false,
+  "publishActionsEnabled": false,
+  "approvalGate": {
+    "founderApprovalRequired": true,
+    "status": "required",
+    "noPublishWithoutApproval": true
+  },
+  "validationChecks": [
+    {
+      "id": "frontmatter",
+      "passed": 10,
+      "failed": 0,
+      "status": "pass"
+    },
+    {
+      "id": "metadata",
+      "passed": 9,
+      "failed": 1,
+      "status": "blocked_or_needs_review"
+    },
+    {
+      "id": "structuredData",
+      "passed": 10,
+      "failed": 0,
+      "status": "pass"
+    },
+    {
+      "id": "internalLinks",
+      "passed": 1,
+      "failed": 9,
+      "status": "blocked_or_needs_review"
+    },
+    {
+      "id": "featuredImage",
+      "passed": 10,
+      "failed": 0,
+      "status": "pass"
+    },
+    {
+      "id": "canonicalUrls",
+      "passed": 10,
+      "failed": 0,
+      "status": "pass"
+    },
+    {
+      "id": "slugUniqueness",
+      "passed": 10,
+      "failed": 0,
+      "status": "pass"
+    },
+    {
+      "id": "categoryConsistency",
+      "passed": 10,
+      "failed": 0,
+      "status": "pass"
+    },
+    {
+      "id": "knowledgeReferences",
+      "passed": 10,
+      "failed": 0,
+      "status": "pass"
+    },
+    {
+      "id": "editorialApproval",
+      "passed": 0,
+      "failed": 10,
+      "status": "blocked_or_needs_review"
+    }
+  ],
+  "workflow": [
+    "draft validation",
+    "founder approval report",
+    "publish readiness report",
+    "deployment plan",
+    "indexing plan",
+    "social package",
+    "media package",
+    "publish history"
+  ],
+  "reportDirectory": "content/publishing"
+}
