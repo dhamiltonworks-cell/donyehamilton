@@ -170,6 +170,7 @@ function makeServiceRegistry() {
     ["publishing", "Publishing Engine", "active", "content/publishing"],
     ["distribution", "Distribution Engine", "planned", "content/publishing/social-package.json"],
     ["approval", "Approval Engine", "active", "content/personaos/approval-status.json"],
+    ["security", "Security & Identity Layer", "active_report_only", "content/security/security-status.json"],
     ["analytics", "Future Analytics Engine", "planned", "future"],
     ["searchConsole", "Google Search Console", "planned_credentials_required", "content/publishing/indexing-plan.json"],
     ["linkedin", "LinkedIn API", "planned", "future"],

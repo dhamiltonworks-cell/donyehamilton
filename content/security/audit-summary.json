@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "immutable": true,
+  "appendOnlyLog": "content/security/security-events.jsonl",
+  "eventTypes": [
+    "approvals",
+    "rejections",
+    "authentication events",
+    "credential changes",
+    "plugin access",
+    "workflow execution",
+    "failed authorization"
+  ],
+  "hashChain": {
+    "algorithm": "sha256",
+    "firstHash": "f11ada2a05940f2ee634baa3e5b1dd35331524291b2eb0f77e4957598b9db352",
+    "lastHash": "b997d60c67a631fca15cd36c082178c63bf8393f04fab5e9bf9eda85dac98f9c",
+    "eventCount": 4
+  },
+  "credentialValuesLogged": false,
+  "summary": {
+    "approvals": 0,
+    "rejections": 0,
+    "authentication events": 1,
+    "credential changes": 0,
+    "plugin access": 1,
+    "workflow execution": 1,
+    "failed authorization": 1
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "configurable": true,
+  "policies": [
+    {
+      "action": "publishing",
+      "enabled": true,
+      "productionAction": true,
+      "requiredApproverRoles": [
+        "Founder"
+      ],
+      "secondaryApprovalRoles": [],
+      "auditRequired": true,
+      "immutableAuditEvent": true,
+      "dryRunAllowedWithoutApproval": true,
+      "executeAllowedWithoutApproval": false
+    },
+    {
+      "action": "deployment",
+      "enabled": true,
+      "productionAction": true,
+      "requiredApproverRoles": [
+        "Founder"
+      ],
+      "secondaryApprovalRoles": [],
+      "auditRequired": true,
+      "immutableAuditEvent": true,
+      "dryRunAllowedWithoutApproval": true,
+      "executeAllowedWithoutApproval": false
+    },
+    {
+      "action": "indexing",
+      "enabled": true,
+      "productionAction": true,
+      "requiredApproverRoles": [
+        "Founder"
+      ],
+      "secondaryApprovalRoles": [],
+      "auditRequired": true,
+      "immutableAuditEvent": true,
+      "dryRunAllowedWithoutApproval": true,
+      "executeAllowedWithoutApproval": false
+    },
+    {
+      "action": "social posting",
+      "enabled": true,
+      "productionAction": true,
+      "requiredApproverRoles": [
+        "Founder"
+      ],
+      "secondaryApprovalRoles": [],
+      "auditRequired": true,
+      "immutableAuditEvent": true,
+      "dryRunAllowedWithoutApproval": true,
+      "executeAllowedWithoutApproval": false
+    },
+    {
+      "action": "PR creation",
+      "enabled": true,
+      "productionAction": true,
+      "requiredApproverRoles": [
+        "Founder"
+      ],
+      "secondaryApprovalRoles": [],
+      "auditRequired": true,
+      "immutableAuditEvent": true,
+      "dryRunAllowedWithoutApproval": true,
+      "executeAllowedWithoutApproval": false
+    },
+    {
+      "action": "credential updates",
+      "enabled": true,
+      "productionAction": true,
+      "requiredApproverRoles": [
+        "Founder"
+      ],
+      "secondaryApprovalRoles": [
+        "Administrator"
+      ],
+      "auditRequired": true,
+      "immutableAuditEvent": true,
+      "dryRunAllowedWithoutApproval": true,
+      "executeAllowedWithoutApproval": false
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "productionActionsBlocked": true,
+  "overallRisk": "medium_until_credentials_connected",
+  "risks": [
+    {
+      "id": "missing-credentials",
+      "severity": "medium",
+      "affected": [
+        "google-search-console",
+        "google-analytics-4",
+        "github",
+        "vercel",
+        "linkedin",
+        "x",
+        "facebook",
+        "instagram",
+        "threads",
+        "youtube",
+        "newsletter",
+        "crm"
+      ],
+      "mitigation": "connect credentials through secure manager only when founder approves live validation"
+    },
+    {
+      "id": "production-action-without-approval",
+      "severity": "high",
+      "affected": [
+        "publishing",
+        "deployment",
+        "indexing",
+        "social posting",
+        "PR creation",
+        "credential updates"
+      ],
+      "mitigation": "central approval policies require Founder role"
+    },
+    {
+      "id": "plugin-execution-context",
+      "severity": "low",
+      "affected": [
+        "google-search-console",
+        "google-analytics-4",
+        "github",
+        "vercel",
+        "linkedin",
+        "x",
+        "facebook",
+        "instagram",
+        "threads",
+        "youtube",
+        "newsletter",
+        "crm"
+      ],
+      "mitigation": "all plugins require secure execution context and audit logging"
+    }
+  ],
+  "recommendations": [
+    "Add encrypted token store before live OAuth callbacks.",
+    "Introduce MFA/SSO before multi-user client workspaces.",
+    "Run live read-only credential validation only after founder approval."
+  ]
+}

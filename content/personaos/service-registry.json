@@ -164,6 +164,14 @@
       "registered": true
     },
     {
+      "id": "security",
+      "name": "Security & Identity Layer",
+      "status": "active_report_only",
+      "source": "content/security/security-status.json",
+      "productionAction": false,
+      "registered": true
+    },
+    {
       "id": "threads",
       "pluginId": "threads",
       "name": "Threads Social Plugin",

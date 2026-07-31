@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "subsystem": "PersonaOS Security & Identity Layer",
+  "productionActionsBlocked": true,
+  "liveCredentialsConnected": false,
+  "credentialsModified": false,
+  "externalSystemsModified": false,
+  "status": "security_foundation_ready_report_only",
+  "managedDomains": [
+    "credentials",
+    "encryption",
+    "identity",
+    "roles",
+    "approval policies",
+    "audit logging",
+    "plugin security"
+  ],
+  "pluginCount": 12,
+  "futureReadiness": [
+    "multi-user organizations",
+    "multiple client workspaces",
+    "API keys",
+    "OAuth providers",
+    "SSO",
+    "MFA"
+  ]
+}

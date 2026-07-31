@@ -308,10 +308,13 @@ function registerPluginsWithPersonaOS(plugins) {
 }
 function main() {
   ensureDirs();
-  const plugins = buildPlugins();
+  const previousRegistry = readJson(join(integrationDir, "plugin-registry.json"), { plugins: [], securityLayer: null });
+  const previousSecurityById = new Map((previousRegistry.plugins ?? []).map((plugin) => [plugin.id, plugin.security]).filter(([, security]) => Boolean(security)));
+  const plugins = buildPlugins().map((plugin) => previousSecurityById.has(plugin.id) ? { ...plugin, security: previousSecurityById.get(plugin.id) } : plugin);
   const registry = {
     schemaVersion: 1,
     generatedAt,
+    securityLayer: previousRegistry.securityLayer ?? null,
     pluginSystem: {
       interface: pluginInterface,
       supports: ["plugin registration", "plugin discovery", "plugin versioning", "plugin configuration", "plugin health monitoring", "dependency validation"],

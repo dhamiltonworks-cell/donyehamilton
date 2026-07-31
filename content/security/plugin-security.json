@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "plugins": [
+    {
+      "id": "google-search-console",
+      "permissionValidation": true,
+      "credentialValidation": true,
+      "approvalValidation": true,
+      "auditLogging": true,
+      "secureExecutionContext": true,
+      "requiredRoleForExecute": "Founder",
+      "allowedReportOnlyRoles": [
+        "Founder",
+        "Administrator",
+        "Automation"
+      ],
+      "credentialProvider": "google-search-console",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "google-analytics-4",
+      "permissionValidation": true,
+      "credentialValidation": true,
+      "approvalValidation": true,
+      "auditLogging": true,
+      "secureExecutionContext": true,
+      "requiredRoleForExecute": "Founder",
+      "allowedReportOnlyRoles": [
+        "Founder",
+        "Administrator",
+        "Automation"
+      ],
+      "credentialProvider": "google-analytics-4",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "github",
+      "permissionValidation": true,
+      "credentialValidation": true,
+      "approvalValidation": true,
+      "auditLogging": true,
+      "secureExecutionContext": true,
+      "requiredRoleForExecute": "Founder",
+      "allowedReportOnlyRoles": [
+        "Founder",
+        "Administrator",
+        "Automation"
+      ],
+      "credentialProvider": "github",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "vercel",
+      "permissionValidation": true,
+      "credentialValidation": true,
+      "approvalValidation": true,
+      "auditLogging": true,
+      "secureExecutionContext": true,
+      "requiredRoleForExecute": "Founder",
+      "allowedReportOnlyRoles": [
+        "Founder",
+        "Administrator",
+        "Automation"
+      ],
+      "credentialProvider": "vercel",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "linkedin",
+      "permissionValidation": true,
+      "credentialValidation": true,
+      "approvalValidation": true,
+      "auditLogging": true,
+      "secureExecutionContext": true,
+      "requiredRoleForExecute": "Founder",
+      "allowedReportOnlyRoles": [
+        "Founder",
+        "Administrator",
+        "Automation"
+      ],
+      "credentialProvider": "linkedin",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "x",
+      "permissionValidation": true,
+      "credentialValidation": true,
+      "approvalValidation": true,
+      "auditLogging": true,
+      "secureExecutionContext": true,
+      "requiredRoleForExecute": "Founder",
+      "allowedReportOnlyRoles": [
+        "Founder",
+        "Administrator",
+        "Automation"
+      ],
+      "credentialProvider": "x",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "facebook",
+      "permissionValidation": true,
+      "credentialValidation": true,
+      "approvalValidation": true,
+      "auditLogging": true,
+      "secureExecutionContext": true,
+      "requiredRoleForExecute": "Founder",
+      "allowedReportOnlyRoles": [
+        "Founder",
+        "Administrator",
+        "Automation"
+      ],
+      "credentialProvider": "facebook",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "instagram",
+      "permissionValidation": true,
+      "credentialValidation": true,
+      "approvalValidation": true,
+      "auditLogging": true,
+      "secureExecutionContext": true,
+      "requiredRoleForExecute": "Founder",
+      "allowedReportOnlyRoles": [
+        "Founder",
+        "Administrator",
+        "Automation"
+      ],
+      "credentialProvider": "instagram",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "threads",
+      "permissionValidation": true,
+      "credentialValidation": true,
+      "approvalValidation": true,
+      "auditLogging": true,
+      "secureExecutionContext": true,
+      "requiredRoleForExecute": "Founder",
+      "allowedReportOnlyRoles": [
+        "Founder",
+        "Administrator",
+        "Automation"
+      ],
+      "credentialProvider": "threads",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "youtube",
+      "permissionValidation": true,
+      "credentialValidation": true,
+      "approvalValidation": true,
+      "auditLogging": true,
+      "secureExecutionContext": true,
+      "requiredRoleForExecute": "Founder",
+      "allowedReportOnlyRoles": [
+        "Founder",
+        "Administrator",
+        "Automation"
+      ],
+      "credentialProvider": "youtube",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "newsletter",
+      "permissionValidation": true,
+      "credentialValidation": true,
+      "approvalValidation": true,
+      "auditLogging": true,
+      "secureExecutionContext": true,
+      "requiredRoleForExecute": "Founder",
+      "allowedReportOnlyRoles": [
+        "Founder",
+        "Administrator",
+        "Automation"
+      ],
+      "credentialProvider": "newsletter",
+      "productionActionsBlocked": true
+    },
+    {
+      "id": "crm",
+      "permissionValidation": true,
+      "credentialValidation": true,
+      "approvalValidation": true,
+      "auditLogging": true,
+      "secureExecutionContext": true,
+      "requiredRoleForExecute": "Founder",
+      "allowedReportOnlyRoles": [
+        "Founder",
+        "Administrator",
+        "Automation"
+      ],
+      "credentialProvider": "crm",
+      "productionActionsBlocked": true
+    }
+  ]
+}

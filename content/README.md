@@ -212,6 +212,31 @@ Every plugin exposes the same report-only interface: `connect()`, `authenticate(
 
 Supported plugins include Google Search Console, GA4, GitHub, Vercel, LinkedIn, X, Facebook, Instagram, Threads, YouTube, newsletter, and CRM. Plugins register with the PersonaOS service registry automatically and report unavailable credentials without modifying production credentials.
 
+## Security & Identity Layer workflow
+
+Prepare the report-only security foundation before live integrations:
+
+```bash
+npm run security:prepare
+npm run security:verify
+```
+
+Generated dashboard reports:
+
+- `content/security/security-status.json`
+- `content/security/credential-inventory.json`
+- `content/security/role-permissions.json`
+- `content/security/approval-policies.json`
+- `content/security/audit-summary.json`
+- `content/security/encryption-status.json`
+- `content/security/risk-report.json`
+- `content/security/plugin-security.json`
+- `content/security/security-events.jsonl`
+
+The security layer centralizes credential metadata, encryption-at-rest utilities, RBAC roles, founder approval policies, immutable audit logging, plugin permission checks, and future readiness for multi-user organizations, client workspaces, API keys, OAuth providers, SSO, and MFA.
+
+No credential values are written to repo. Phase 9 validates only metadata and environment variable mapping, and production actions remain blocked until explicit Founder approval.
+
 ## Safety rules
 
 - Do not publish drafts without founder approval.

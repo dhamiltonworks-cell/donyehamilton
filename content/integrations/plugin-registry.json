@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-07-31",
+  "securityLayer": {
+    "enabled": true,
+    "source": "content/security/plugin-security.json",
+    "generatedAt": "2026-07-31"
+  },
   "pluginSystem": {
     "interface": [
       "connect",
@@ -66,7 +71,15 @@
       "providerAgnostic": false,
       "credentialStatus": "unavailable",
       "healthStatus": "waiting_for_credentials",
-      "productionActionsBlocked": true
+      "productionActionsBlocked": true,
+      "security": {
+        "permissionValidation": true,
+        "credentialValidation": true,
+        "approvalValidation": true,
+        "auditLogging": true,
+        "secureExecutionContext": true,
+        "requiredRoleForExecute": "Founder"
+      }
     },
     {
       "id": "google-analytics-4",
@@ -110,7 +123,15 @@
       "providerAgnostic": false,
       "credentialStatus": "unavailable",
       "healthStatus": "waiting_for_credentials",
-      "productionActionsBlocked": true
+      "productionActionsBlocked": true,
+      "security": {
+        "permissionValidation": true,
+        "credentialValidation": true,
+        "approvalValidation": true,
+        "auditLogging": true,
+        "secureExecutionContext": true,
+        "requiredRoleForExecute": "Founder"
+      }
     },
     {
       "id": "github",
@@ -153,7 +174,15 @@
       "providerAgnostic": false,
       "credentialStatus": "unavailable",
       "healthStatus": "waiting_for_credentials",
-      "productionActionsBlocked": true
+      "productionActionsBlocked": true,
+      "security": {
+        "permissionValidation": true,
+        "credentialValidation": true,
+        "approvalValidation": true,
+        "auditLogging": true,
+        "secureExecutionContext": true,
+        "requiredRoleForExecute": "Founder"
+      }
     },
     {
       "id": "vercel",
@@ -197,7 +226,15 @@
       "providerAgnostic": false,
       "credentialStatus": "unavailable",
       "healthStatus": "waiting_for_credentials",
-      "productionActionsBlocked": true
+      "productionActionsBlocked": true,
+      "security": {
+        "permissionValidation": true,
+        "credentialValidation": true,
+        "approvalValidation": true,
+        "auditLogging": true,
+        "secureExecutionContext": true,
+        "requiredRoleForExecute": "Founder"
+      }
     },
     {
       "id": "linkedin",
@@ -243,7 +280,15 @@
       "providerAgnostic": false,
       "credentialStatus": "unavailable",
       "healthStatus": "waiting_for_credentials",
-      "productionActionsBlocked": true
+      "productionActionsBlocked": true,
+      "security": {
+        "permissionValidation": true,
+        "credentialValidation": true,
+        "approvalValidation": true,
+        "auditLogging": true,
+        "secureExecutionContext": true,
+        "requiredRoleForExecute": "Founder"
+      }
     },
     {
       "id": "x",
@@ -291,7 +336,15 @@
       "providerAgnostic": false,
       "credentialStatus": "unavailable",
       "healthStatus": "waiting_for_credentials",
-      "productionActionsBlocked": true
+      "productionActionsBlocked": true,
+      "security": {
+        "permissionValidation": true,
+        "credentialValidation": true,
+        "approvalValidation": true,
+        "auditLogging": true,
+        "secureExecutionContext": true,
+        "requiredRoleForExecute": "Founder"
+      }
     },
     {
       "id": "facebook",
@@ -338,7 +391,15 @@
       "providerAgnostic": false,
       "credentialStatus": "unavailable",
       "healthStatus": "waiting_for_credentials",
-      "productionActionsBlocked": true
+      "productionActionsBlocked": true,
+      "security": {
+        "permissionValidation": true,
+        "credentialValidation": true,
+        "approvalValidation": true,
+        "auditLogging": true,
+        "secureExecutionContext": true,
+        "requiredRoleForExecute": "Founder"
+      }
     },
     {
       "id": "instagram",
@@ -385,7 +446,15 @@
       "providerAgnostic": false,
       "credentialStatus": "unavailable",
       "healthStatus": "waiting_for_credentials",
-      "productionActionsBlocked": true
+      "productionActionsBlocked": true,
+      "security": {
+        "permissionValidation": true,
+        "credentialValidation": true,
+        "approvalValidation": true,
+        "auditLogging": true,
+        "secureExecutionContext": true,
+        "requiredRoleForExecute": "Founder"
+      }
     },
     {
       "id": "threads",
@@ -431,7 +500,15 @@
       "providerAgnostic": false,
       "credentialStatus": "unavailable",
       "healthStatus": "waiting_for_credentials",
-      "productionActionsBlocked": true
+      "productionActionsBlocked": true,
+      "security": {
+        "permissionValidation": true,
+        "credentialValidation": true,
+        "approvalValidation": true,
+        "auditLogging": true,
+        "secureExecutionContext": true,
+        "requiredRoleForExecute": "Founder"
+      }
     },
     {
       "id": "youtube",
@@ -477,7 +554,15 @@
       "providerAgnostic": false,
       "credentialStatus": "unavailable",
       "healthStatus": "waiting_for_credentials",
-      "productionActionsBlocked": true
+      "productionActionsBlocked": true,
+      "security": {
+        "permissionValidation": true,
+        "credentialValidation": true,
+        "approvalValidation": true,
+        "auditLogging": true,
+        "secureExecutionContext": true,
+        "requiredRoleForExecute": "Founder"
+      }
     },
     {
       "id": "newsletter",
@@ -518,7 +603,15 @@
       "providerAgnostic": true,
       "credentialStatus": "unavailable",
       "healthStatus": "waiting_for_credentials",
-      "productionActionsBlocked": true
+      "productionActionsBlocked": true,
+      "security": {
+        "permissionValidation": true,
+        "credentialValidation": true,
+        "approvalValidation": true,
+        "auditLogging": true,
+        "secureExecutionContext": true,
+        "requiredRoleForExecute": "Founder"
+      }
     },
     {
       "id": "crm",
@@ -559,7 +652,15 @@
       "providerAgnostic": true,
       "credentialStatus": "unavailable",
       "healthStatus": "waiting_for_credentials",
-      "productionActionsBlocked": true
+      "productionActionsBlocked": true,
+      "security": {
+        "permissionValidation": true,
+        "credentialValidation": true,
+        "approvalValidation": true,
+        "auditLogging": true,
+        "secureExecutionContext": true,
+        "requiredRoleForExecute": "Founder"
+      }
     }
   ]
 }

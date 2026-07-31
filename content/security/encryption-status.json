@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "subsystem": "Encryption Layer",
+  "algorithm": "aes-256-gcm",
+  "capabilities": [
+    "encryption at rest",
+    "decryption",
+    "key management abstraction",
+    "integrity verification",
+    "secure serialization"
+  ],
+  "keyManagement": {
+    "abstraction": "environment_or_future_KMS",
+    "keyId": "local-env-derived-key-v1",
+    "rawKeyExposed": false,
+    "productionKeyGenerated": false
+  },
+  "secureSerialization": {
+    "format": "json_envelope",
+    "includes": [
+      "algorithm",
+      "keyId",
+      "iv",
+      "authTag",
+      "ciphertext",
+      "aad"
+    ],
+    "plaintextPersisted": false
+  },
+  "integrityVerification": {
+    "method": "sha256_envelope_hash_plus_gcm_auth_tag",
+    "sampleEnvelopeHash": "f19dddedd68429dbec8158560ca2d07f6ab3f00e8d0c8579771c5d12ab6ad3eb"
+  },
+  "demoRoundTripPassed": true,
+  "plaintextPersisted": false
+}

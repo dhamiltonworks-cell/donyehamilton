@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "roles": [
+    {
+      "role": "Founder",
+      "permissions": [
+        "approve_production",
+        "manage_credentials",
+        "manage_users",
+        "override_blocks",
+        "view_all_reports"
+      ],
+      "scopes": [
+        "all"
+      ],
+      "serviceAccess": [
+        "all_services"
+      ],
+      "approvalAuthority": [
+        "publishing",
+        "deployment",
+        "indexing",
+        "social posting",
+        "PR creation",
+        "credential updates"
+      ]
+    },
+    {
+      "role": "Administrator",
+      "permissions": [
+        "configure_plugins",
+        "view_credentials_metadata",
+        "run_validations",
+        "prepare_deployments"
+      ],
+      "scopes": [
+        "admin",
+        "reports",
+        "integrations"
+      ],
+      "serviceAccess": [
+        "content",
+        "personaos",
+        "integrations",
+        "security"
+      ],
+      "approvalAuthority": []
+    },
+    {
+      "role": "Editor",
+      "permissions": [
+        "edit_drafts",
+        "request_review",
+        "view_editorial_reports"
+      ],
+      "scopes": [
+        "content",
+        "editorial"
+      ],
+      "serviceAccess": [
+        "content",
+        "knowledge",
+        "editorial"
+      ],
+      "approvalAuthority": []
+    },
+    {
+      "role": "Reviewer",
+      "permissions": [
+        "review_content",
+        "comment",
+        "request_changes"
+      ],
+      "scopes": [
+        "review"
+      ],
+      "serviceAccess": [
+        "content",
+        "publishing",
+        "approval"
+      ],
+      "approvalAuthority": []
+    },
+    {
+      "role": "Automation",
+      "permissions": [
+        "run_report_only_jobs",
+        "enqueue_tasks",
+        "read_service_health"
+      ],
+      "scopes": [
+        "automation",
+        "reports"
+      ],
+      "serviceAccess": [
+        "personaos",
+        "integrations",
+        "security"
+      ],
+      "approvalAuthority": []
+    },
+    {
+      "role": "Future Client",
+      "permissions": [
+        "view_workspace_reports",
+        "submit_approval_request"
+      ],
+      "scopes": [
+        "client_workspace"
+      ],
+      "serviceAccess": [
+        "own_workspace_only"
+      ],
+      "approvalAuthority": []
+    }
+  ]
+}
