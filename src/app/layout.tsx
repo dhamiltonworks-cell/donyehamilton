@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/next";
+import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import {
   abraxasOrganizationJsonLd,
   organizationJsonLd,
@@ -96,6 +97,7 @@ export default function RootLayout({
             __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
           }}
         />
+        <GoogleAnalytics />
         {children}
         <Analytics />
       </body>
