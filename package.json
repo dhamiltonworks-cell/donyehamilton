@@ -2,6 +2,7 @@
   "name": "donyehamilton-com",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -31,7 +32,8 @@
     "live:services": "node scripts/live-services.mjs",
     "live:verify": "node scripts/live-services.mjs && node scripts/verify-live-services.mjs",
     "test:live-services": "node scripts/verify-live-services.mjs",
-    "dashboard:verify": "node scripts/verify-dashboard.mjs"
+    "dashboard:verify": "node scripts/verify-dashboard.mjs",
+    "vault:verify": "node scripts/verify-founder-intelligence-vault.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

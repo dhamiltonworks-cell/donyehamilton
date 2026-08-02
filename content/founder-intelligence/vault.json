@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "description": "PersonaOS Founder Intelligence Vault MVP. Private by default. Public use requires explicit founder approval.",
+  "safety": {
+    "defaultVisibility": "private",
+    "publicUseRequiresFounderApproval": true,
+    "publishingIntegrationEnabled": false,
+    "conversationalWorkflowsEnabled": false
+  },
+  "entries": []
+}
