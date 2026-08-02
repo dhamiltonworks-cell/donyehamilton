@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "description": "PersonaOS Draft Generation Engine MVP. Private draft package assembly layer. It prepares drafts but never publishes, deploys, indexes, or creates public articles automatically.",
+  "safety": {
+    "defaultVisibility": "private",
+    "founderApprovalRequired": true,
+    "draftPreparationEnabled": true,
+    "automaticArticleGenerationEnabled": false,
+    "automaticPublishingEnabled": false,
+    "automaticDeploymentEnabled": false,
+    "automaticIndexingEnabled": false,
+    "publicDraftExposureEnabled": false
+  },
+  "drafts": []
+}

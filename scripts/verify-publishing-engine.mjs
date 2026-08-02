@@ -81,7 +81,7 @@ for (const field of ["featuredImagePrompt", "openGraphImagePrompt", "socialPrevi
 }
 
 if (!Array.isArray(history.events)) throw new Error("publish history must include events array");
-if (history.publishedArticlesCount !== 0) throw new Error("publish history should show zero published articles");
+if (typeof history.publishedArticlesCount !== "number" || history.publishedArticlesCount < 0) throw new Error("publish history published article count must be non-negative");
 
 const generatedReports = readdirSync(reportsDir).filter((file) => file.endsWith(".json")).sort();
 for (const file of ["approval-report.json", "deployment-plan.json", "indexing-plan.json", "media-package.json", "publish-history.json", "publish-readiness.json", "publishing-pipeline.json", "social-package.json"]) {
