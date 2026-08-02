@@ -1,5 +1,8 @@
 import { FounderHome } from "@/components/FounderHome";
+import { getAllArticles, toArticleSummary } from "@/lib/articles";
 
 export default function Home() {
-  return <FounderHome />;
+  const publishedArticles = getAllArticles().map(toArticleSummary);
+
+  return <FounderHome publishedArticles={publishedArticles} />;
 }

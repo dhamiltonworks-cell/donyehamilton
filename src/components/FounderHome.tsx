@@ -1,8 +1,10 @@
 "use client";
 
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import Link from "next/link";
 import { useState } from "react";
 import type { ReactNode } from "react";
+import type { ArticleSummary } from "@/lib/articles";
 import { navigation, siteConfig } from "@/lib/site";
 
 const fadeUp = {
@@ -180,40 +182,13 @@ const ecosystemProjects = [
   },
 ] as const;
 
-const insightCategories = [
-  {
-    title: "Technology",
-    description: "Practical software, product strategy, and emerging platforms.",
-  },
-  {
-    title: "Artificial Intelligence",
-    description: "AI automation, intelligent workflows, and applied tools.",
-  },
-  {
-    title: "Entrepreneurship",
-    description: "Company building, resilience, and early-stage execution.",
-  },
-  {
-    title: "Leadership",
-    description: "Decision-making, discipline, teams, and long-term thinking.",
-  },
-  {
-    title: "Business",
-    description: "Markets, strategy, positioning, and durable operations.",
-  },
-  {
-    title: "Marketing",
-    description: "Brand, audience, storytelling, and launch strategy.",
-  },
-  {
-    title: "Productivity",
-    description: "Focus, systems, workflows, and better use of time.",
-  },
-  {
-    title: "Personal Development",
-    description: "Lessons from sports, music, entrepreneurship, and technology.",
-  },
-] as const;
+function formatPublishedDate(value: string) {
+  return new Intl.DateTimeFormat("en", {
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+  }).format(new Date(`${value}T00:00:00`));
+}
 
 function ExpandableSection({
   id,
@@ -848,69 +823,76 @@ function ProjectsSection() {
   );
 }
 
-function InsightsSection() {
+function ArticlesSection({ articles }: { articles: ArticleSummary[] }) {
   return (
     <ExpandableSection
-      id="insights"
-      eyebrow="Insights"
-      title="The future SEO engine for ideas and expertise."
-      summary="No fake articles are published here. The structure is ready for original writing across technology, AI, entrepreneurship, and leadership."
+      id="articles"
+      eyebrow="Articles"
+      title="Original writing connected to the publishing engine."
+      summary="Founder-approved articles appear here automatically after they move from drafts to published."
     >
       <div className="mx-auto grid max-w-5xl gap-10 lg:grid-cols-[0.42fr_0.58fr] lg:items-start">
         <div className="text-center lg:text-left">
           <p className="mx-auto max-w-md text-base leading-7 text-slate-400 lg:mx-0">
-            Future articles can become the long-term source of record for
-            Donye&apos;s ideas, product lessons, and company-building perspective.
+            This section reads from the approved publishing directory, so every
+            future published article can appear here without changing the
+            homepage code.
           </p>
         </div>
         <div className="premium-card rounded-[2rem] p-6 sm:p-8">
           <div className="flex items-center justify-between gap-4 border-b border-white/10 pb-5">
             <div>
               <h3 className="text-2xl font-semibold tracking-[-0.035em]">
-                Editorial Categories
+                Published Articles
               </h3>
               <p className="mt-2 text-sm text-slate-500">
-                Ready for future long-form publishing.
+                Pulled automatically from content/articles/published.
               </p>
             </div>
             <span className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-xs text-slate-400">
-              Coming Soon
+              {articles.length} Live
             </span>
           </div>
-          <div className="relative mt-6 grid gap-3 sm:grid-cols-2">
-            {insightCategories.map((category) => (
-              <article
-                key={category.title}
-                className="rounded-[1.25rem] border border-white/10 bg-black/25 p-4"
-              >
-                <h4 className="text-sm font-semibold text-slate-100">
-                  {category.title}
-                </h4>
-                <p className="mt-2 text-xs leading-5 text-slate-500">
-                  {category.description}
-                </p>
-              </article>
-            ))}
-          </div>
-          <div className="relative mt-8 grid gap-4 sm:grid-cols-2">
-            {["Long-form article", "Founder note"].map((slot) => (
-              <div
-                key={slot}
-                className="min-h-48 rounded-[1.5rem] border border-dashed border-white/14 bg-white/[0.025] p-5"
-              >
-                <p className="text-sm uppercase tracking-[0.2em] text-slate-500">
-                  {slot}
-                </p>
-                <p className="mt-8 text-lg font-semibold text-white">
-                  Reserved for original insights.
-                </p>
-                <p className="mt-3 text-sm leading-6 text-slate-500">
-                  SEO-ready placeholder with category, title, excerpt, publish
-                  date, and schema support to be added when content is real.
-                </p>
-              </div>
-            ))}
-          </div>
+          {articles.length ? (
+            <div className="relative mt-6 grid gap-4">
+              {articles.map((article) => (
+                <Link
+                  key={article.slug}
+                  href={article.url}
+                  className="group rounded-[1.5rem] border border-white/10 bg-black/25 p-5 text-left transition duration-300 hover:-translate-y-1 hover:border-cyan-300/30 hover:bg-white/[0.04]"
+                >
+                  <div className="flex flex-wrap items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">
+                    <span>{article.category}</span>
+                    {article.date ? <span>{formatPublishedDate(article.date)}</span> : null}
+                  </div>
+                  <h4 className="mt-4 text-2xl font-semibold tracking-[-0.035em] text-white transition group-hover:text-cyan-100">
+                    {article.title}
+                  </h4>
+                  {article.description ? (
+                    <p className="mt-3 text-sm leading-6 text-slate-500">
+                      {article.description}
+                    </p>
+                  ) : null}
+                  <span className="mt-5 inline-flex text-sm font-semibold text-cyan-200">
+                    Read article <span aria-hidden="true" className="ml-2">&rarr;</span>
+                  </span>
+                </Link>
+              ))}
+            </div>
+          ) : (
+            <div className="relative mt-8 min-h-48 rounded-[1.5rem] border border-dashed border-white/14 bg-white/[0.025] p-5">
+              <p className="text-sm uppercase tracking-[0.2em] text-slate-500">
+                No published articles yet
+              </p>
+              <p className="mt-8 text-lg font-semibold text-white">
+                The publishing engine is ready.
+              </p>
+              <p className="mt-3 text-sm leading-6 text-slate-500">
+                Founder-approved MDX files will appear here automatically after
+                they move into content/articles/published.
+              </p>
+            </div>
+          )}
         </div>
       </div>
     </ExpandableSection>
@@ -1035,7 +1017,7 @@ function SiteFooter() {
   );
 }
 
-export function FounderHome() {
+export function FounderHome({ publishedArticles }: { publishedArticles: ArticleSummary[] }) {
   return (
     <main className="relative isolate overflow-hidden bg-[#05060a] text-white">
       <div className="noise-overlay pointer-events-none fixed inset-0 z-[-1] opacity-[0.04]" />
@@ -1054,7 +1036,7 @@ export function FounderHome() {
       <SectionDivider />
       <PhilosophySection />
       <SectionDivider />
-      <InsightsSection />
+      <ArticlesSection articles={publishedArticles} />
       <SectionDivider />
       <ContactSection />
       <SiteFooter />
