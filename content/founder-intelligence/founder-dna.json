@@ -1,0 +1,33 @@
+{
+  "id": "fdna_default",
+  "version": "1.0.0",
+  "createdAt": "2026-08-02T00:00:00.000Z",
+  "updatedAt": "2026-08-02T00:00:00.000Z",
+  "visibility": "private",
+  "safety": {
+    "privateByDefault": true,
+    "publicUseRequiresFounderApproval": true,
+    "publishingIntegrationEnabled": false,
+    "conversationCaptureEnabled": false
+  },
+  "founderName": "",
+  "publicBiography": "",
+  "mission": "",
+  "vision": "",
+  "coreValues": [],
+  "writingStyle": "",
+  "communicationStyle": "",
+  "brandVoice": "",
+  "publicPositioning": "",
+  "topicsToOwn": [],
+  "topicsToAvoid": [],
+  "preferredTerminology": [],
+  "products": [],
+  "companies": [],
+  "longTermGoals": [],
+  "areasOfExpertise": [],
+  "founderPhilosophy": "",
+  "preferredArticleTone": "",
+  "preferredArticleLength": "",
+  "preferredReadingLevel": ""
+}

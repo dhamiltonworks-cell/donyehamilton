@@ -33,7 +33,8 @@
     "live:verify": "node scripts/live-services.mjs && node scripts/verify-live-services.mjs",
     "test:live-services": "node scripts/verify-live-services.mjs",
     "dashboard:verify": "node scripts/verify-dashboard.mjs",
-    "vault:verify": "node scripts/verify-founder-intelligence-vault.mjs"
+    "vault:verify": "node scripts/verify-founder-intelligence-vault.mjs",
+    "founder-dna:verify": "node scripts/verify-founder-dna-profile.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
