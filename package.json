@@ -42,7 +42,8 @@
     "news:verify": "node scripts/verify-news-intelligence-engine.mjs",
     "weekly-objectives:verify": "node scripts/verify-weekly-founder-objective-system.mjs",
     "interviews:verify": "node scripts/verify-founder-interview-engine.mjs",
-    "drafts:verify": "node scripts/verify-draft-generation-engine.mjs"
+    "drafts:verify": "node scripts/verify-draft-generation-engine.mjs",
+    "reviews:verify": "node scripts/verify-founder-review-approval-system.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

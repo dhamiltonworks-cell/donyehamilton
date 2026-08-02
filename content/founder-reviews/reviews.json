@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "description": "PersonaOS Founder Review & Approval System MVP. Central private approval layer for future public actions.",
+  "safety": {
+    "defaultVisibility": "private",
+    "founderApprovalRequired": true,
+    "automaticApprovalsEnabled": false,
+    "automaticPublishingEnabled": false,
+    "automaticDeploymentEnabled": false,
+    "automaticIndexingEnabled": false,
+    "publicReviewExposureEnabled": false
+  },
+  "reviews": []
+}
