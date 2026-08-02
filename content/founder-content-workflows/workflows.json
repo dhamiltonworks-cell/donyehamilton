@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "description": "PersonaOS Founder Content Workflow Engine MVP. Private-by-default guided workflow coordination layer.",
+  "safety": {
+    "defaultVisibility": "private",
+    "founderApprovalRequiredBeforePublication": true,
+    "automaticArticleGenerationEnabled": false,
+    "autonomousResearchEnabled": false,
+    "automaticPublishingEnabled": false,
+    "newsIntelligenceEnabled": false,
+    "publicWorkflowExposureEnabled": false
+  },
+  "workflows": []
+}
