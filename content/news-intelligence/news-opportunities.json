@@ -1,0 +1,34 @@
+{
+  "version": "1.0.0",
+  "description": "PersonaOS News Intelligence Engine MVP. Private-by-default opportunity framework. No live retrieval or automatic execution.",
+  "safety": {
+    "defaultVisibility": "private",
+    "founderApprovalRequired": true,
+    "liveWebCrawlingEnabled": false,
+    "autonomousNewsMonitoringEnabled": false,
+    "automaticArticleGenerationEnabled": false,
+    "automaticWorkflowExecutionEnabled": false,
+    "automaticPublishingEnabled": false,
+    "publicOpportunityExposureEnabled": false
+  },
+  "trackedTopics": [
+    "OpenAI",
+    "ChatGPT",
+    "GPT models",
+    "Apple",
+    "Google",
+    "Gemini",
+    "Anthropic",
+    "Claude",
+    "Microsoft AI",
+    "Meta AI",
+    "xAI",
+    "OpenClaw",
+    "PersonaOS",
+    "Hermes",
+    "4SCRN",
+    "SEO",
+    "AI Agents"
+  ],
+  "opportunities": []
+}
