@@ -35,7 +35,8 @@
     "dashboard:verify": "node scripts/verify-dashboard.mjs",
     "vault:verify": "node scripts/verify-founder-intelligence-vault.mjs",
     "founder-dna:verify": "node scripts/verify-founder-dna-profile.mjs",
-    "founder-memory:verify": "node scripts/verify-founder-memory-engine.mjs"
+    "founder-memory:verify": "node scripts/verify-founder-memory-engine.mjs",
+    "founder-assistant:verify": "node scripts/verify-hermes-founder-assistant.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
