@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "description": "PersonaOS Weekly Founder Objective System MVP. Private-by-default weekly starting point for founder content workflows.",
+  "safety": {
+    "defaultVisibility": "private",
+    "founderApprovalRequired": true,
+    "automaticInterviewsEnabled": false,
+    "automaticArticleGenerationEnabled": false,
+    "automaticPublishingEnabled": false,
+    "automaticWorkflowExecutionEnabled": false,
+    "publicObjectiveExposureEnabled": false
+  },
+  "objectives": []
+}
