@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "description": "PersonaOS Founder Memory Engine MVP. Private-by-default conversation layer. Public use requires explicit Founder approval.",
+  "safety": {
+    "defaultVisibility": "private",
+    "publicUseRequiresFounderApproval": true,
+    "automaticConversationCaptureEnabled": false,
+    "publishingIntegrationEnabled": false,
+    "voiceMemoIngestionEnabled": false,
+    "semanticRetrievalEnabled": false,
+    "researchIntelligenceEnabled": false
+  },
+  "conversations": []
+}
