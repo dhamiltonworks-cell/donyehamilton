@@ -1,7 +1,45 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-07-31",
-  "publishedArticlesCount": 0,
-  "events": [],
-  "note": "No publish events have occurred in Phase 6. Future approved publishes should append publish, deployment, indexing, and rollback events here."
+  "publishedArticlesCount": 1,
+  "events": [
+    {
+      "type": "founder_approval",
+      "slug": "how-ai-is-changing-personal-branding",
+      "title": "How AI Is Changing Personal Branding",
+      "version": "1.0.0",
+      "status": "granted",
+      "timestamp": "2026-08-02T17:24:47.856Z",
+      "actor": "Founder",
+      "approvalSource": "Step 12 Founder Approval: GRANTED",
+      "productionActionsAuthorized": [
+        "move draft to published",
+        "deploy production website",
+        "request Google indexing"
+      ]
+    },
+    {
+      "type": "article_published",
+      "slug": "how-ai-is-changing-personal-branding",
+      "title": "How AI Is Changing Personal Branding",
+      "version": "1.0.0",
+      "status": "published_locally",
+      "timestamp": "2026-08-02T17:24:47.856Z",
+      "sourcePath": "content/articles/drafts/how-ai-is-changing-personal-branding.mdx",
+      "publishedPath": "content/articles/published/how-ai-is-changing-personal-branding.mdx",
+      "snapshotPath": "content/publishing/version-history/how-ai-is-changing-personal-branding-v1.0.0.json",
+      "productionActionsExecuted": [
+        "moved draft to published"
+      ]
+    }
+  ],
+  "note": "No publish events have occurred in Phase 6. Future approved publishes should append publish, deployment, indexing, and rollback events here.",
+  "lastPublishedArticle": {
+    "slug": "how-ai-is-changing-personal-branding",
+    "title": "How AI Is Changing Personal Branding",
+    "version": "1.0.0",
+    "timestamp": "2026-08-02T17:24:47.856Z",
+    "publishedPath": "content/articles/published/how-ai-is-changing-personal-branding.mdx",
+    "snapshotPath": "content/publishing/version-history/how-ai-is-changing-personal-branding-v1.0.0.json"
+  }
 }

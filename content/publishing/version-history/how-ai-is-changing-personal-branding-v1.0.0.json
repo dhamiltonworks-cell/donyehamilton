@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "snapshotType": "pre-publish",
+  "title": "How AI Is Changing Personal Branding",
+  "slug": "how-ai-is-changing-personal-branding",
+  "version": "1.0.0",
+  "publishStatus": "Pending Founder Approval",
+  "createdAt": "2026-08-02T17:14:47.201Z",
+  "source": {
+    "draftPath": "content/articles/drafts/how-ai-is-changing-personal-branding.mdx",
+    "publishedPath": "content/articles/published/how-ai-is-changing-personal-branding.mdx",
+    "draftSha256": "c570af537822713cdeca275e5fea133ac0fad589e3657a55c350104401a472ec"
+  },
+  "safety": {
+    "published": false,
+    "movedFromDrafts": false,
+    "indexingRequested": false,
+    "deployed": false,
+    "targetInDrafts": true,
+    "targetInPublished": false
+  },
+  "metadata": {
+    "title": "How AI Is Changing Personal Branding",
+    "description": "AI is making personal branding cheaper to start and harder to fake. The founders who win will have clear ideas, real proof, and a system for showing their work.",
+    "keywords": [
+      "AI personal branding",
+      "personal branding with AI",
+      "founder personal brand",
+      "AI content strategy",
+      "building authority online",
+      "personal brand strategy",
+      "AI for founders",
+      "thought leadership AI"
+    ],
+    "author": "Donye Hamilton",
+    "date": "2026-07-30",
+    "updated": "2026-07-30",
+    "category": "Personal Branding",
+    "tags": [
+      "AI",
+      "Personal Branding",
+      "Founder Content",
+      "SEO",
+      "Authority"
+    ],
+    "canonical": "https://donyehamilton.com/articles/how-ai-is-changing-personal-branding",
+    "seoTitle": "How AI Is Changing Personal Branding | Donye Hamilton",
+    "seoDescription": "AI is changing personal branding by making content easier to produce and trust harder to earn. Learn how founders build authority with clarity, proof, and consistency.",
+    "featuredImage": "/social-preview.svg",
+    "featuredImageAlt": "Founder personal brand system with AI tools, content signals, proof, and audience trust",
+    "featuredImagePrompt": "A cinematic dark-mode editorial image of a founder at a desk with four glowing content panels around him: ideas, proof, audience, and systems. Subtle AI network lines in the background, clean futuristic workspace, premium black and cyan color palette, no text, no logos, realistic but slightly stylized, 16:9.",
+    "draft": true,
+    "featured": true,
+    "cluster": "Personal Branding",
+    "pillar": true,
+    "schema": {
+      "faq": [
+        {
+          "question": "How is AI changing personal branding?",
+          "answer": "AI is making it easier to create content, repurpose ideas, research topics, and stay consistent. At the same time, it is making trust more valuable because audiences can tell when a brand has volume but no real point of view."
+        },
+        {
+          "question": "Can AI build a personal brand for you?",
+          "answer": "AI can help organize ideas, draft content, analyze topics, and speed up production, but it cannot replace lived experience, judgment, reputation, or proof. A strong personal brand still needs a real person behind it."
+        },
+        {
+          "question": "What should founders use AI for in personal branding?",
+          "answer": "Founders should use AI for research, outlines, editing, repurposing, content operations, and consistency. They should keep final judgment, claims, stories, and strategic positioning under human control."
+        },
+        {
+          "question": "What is the biggest personal branding mistake with AI?",
+          "answer": "The biggest mistake is using AI to sound polished before the founder has a clear point of view. That creates generic content. The better move is to use AI to make real thinking easier to publish and easier to find."
+        },
+        {
+          "question": "How do you make AI-assisted content sound human?",
+          "answer": "Start with real experience, use specific examples, write in a natural voice, remove generic phrases, avoid exaggerated claims, and make sure every article teaches something useful."
+        }
+      ],
+      "articleType": "Article"
+    }
+  },
+  "internalLinks": [
+    {
+      "label": "Why Your Name Matters More Than Your Company",
+      "url": "/articles/why-your-name-matters-more-than-your-company"
+    },
+    {
+      "label": "Building Authority Online",
+      "url": "/articles/building-authority-online"
+    },
+    {
+      "label": "Why Every Founder Needs an AI Operating System",
+      "url": "/articles/why-every-founder-needs-an-ai-operating-system"
+    },
+    {
+      "label": "How SEO Compounds Like Investing",
+      "url": "/articles/how-seo-compounds-like-investing"
+    },
+    {
+      "label": "The Long-Term Vision Behind PersonaOS",
+      "url": "/articles/the-long-term-vision-behind-personaos"
+    }
+  ],
+  "externalCitations": [
+    {
+      "label": "Google Search Central: Creating helpful, reliable, people-first content",
+      "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+    },
+    {
+      "label": "Pew Research Center: Artificial intelligence research and public attitudes",
+      "url": "https://www.pewresearch.org/topic/internet-technology/artificial-intelligence/"
+    },
+    {
+      "label": "Edelman Trust Barometer",
+      "url": "https://www.edelman.com/trust/trust-barometer"
+    },
+    {
+      "label": "McKinsey: The state of AI",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai"
+    }
+  ],
+  "diagramRecommendation": {
+    "title": "Founder Content Operating Layer",
+    "description": "A simple left-to-right diagram showing raw founder thinking flowing through AI assist, metadata, citations, internal links, public-safety checks, and founder approval before becoming a published source-of-record article. Bottom guardrail: No draft becomes public without founder judgment.",
+    "generateNow": false
+  },
+  "wordCount": 3973,
+  "readability": {
+    "fleschReadingEase": 67.5,
+    "averageSentenceWords": 11.7,
+    "h2Count": 14,
+    "h3Count": 22,
+    "founderNarrativeWords": 308
+  },
+  "validationResults": {
+    "contentValidation": {
+      "command": "npm run content:validate",
+      "status": "PASS",
+      "summary": "10 articles checked; 10 passed; 0 failed; Knowledge Engine available."
+    },
+    "publishingValidation": {
+      "command": "npm run publishing:prepare && npm run test:publishing-engine",
+      "status": "PASS",
+      "summary": "Publishing reports generated; production_actions_executed=false; publishing-engine verification passed."
+    },
+    "founderVoice": {
+      "id": "founderVoice",
+      "label": "Founder Voice",
+      "passed": true,
+      "detail": "Founder-led first-person voice; no generic AI-marketing phrase hits."
+    },
+    "eeat": {
+      "id": "eeat",
+      "label": "EEAT",
+      "passed": true,
+      "detail": "Proof standard, approval gates, public-safety language, and citation suggestions present."
+    },
+    "seo": {
+      "id": "seo",
+      "label": "SEO",
+      "passed": true,
+      "detail": "Keywords covered; metadata length-aware; canonical valid."
+    },
+    "metadata": {
+      "id": "metadata",
+      "label": "Metadata",
+      "passed": true,
+      "detail": "Required frontmatter/schema/image fields present; draft true."
+    },
+    "internalLinks": {
+      "id": "internalLinks",
+      "label": "Internal Links",
+      "passed": true,
+      "detail": "5 internal article links with /articles/ paths."
+    },
+    "publicSafety": {
+      "id": "publicSafety",
+      "label": "Public Safety",
+      "passed": true,
+      "detail": "No private credential/internal terms, no exaggerated metrics, no removed company body reference."
+    },
+    "readability": {
+      "id": "readability",
+      "label": "Readability",
+      "passed": true,
+      "detail": "Flesch 67.5, words 3973, H2 14, H3 22."
+    }
+  },
+  "finalQualityScores": {
+    "publishingEngineReadinessScore": 90,
+    "articleQualityScore": 100,
+    "overallPublishingPipelineScore": 81,
+    "canPublish": false,
+    "blocker": "Founder/editorial approval has not been granted. Publishing remains blocked."
+  },
+  "buildVerification": {
+    "command": "npm run build",
+    "status": "PASS",
+    "summary": "Next.js production build compiled successfully; lint/type checks passed during build; 14 static pages generated."
+  }
+}
