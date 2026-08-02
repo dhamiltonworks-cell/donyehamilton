@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "description": "PersonaOS Research Intelligence Engine MVP. Private-by-default verified research layer. Public use requires explicit Founder approval.",
+  "safety": {
+    "defaultVisibility": "private",
+    "publicUseRequiresFounderApproval": true,
+    "autonomousWebResearchEnabled": false,
+    "newsIntelligenceEnabled": false,
+    "articleGenerationEnabled": false,
+    "publishingIntegrationEnabled": false,
+    "researchContentExposedPublicly": false
+  },
+  "sourceRegistry": [
+    { "id": "official-company-newsrooms", "name": "Official company newsrooms", "tier": "tier_1", "category": "official_company_newsroom", "trusted": true },
+    { "id": "official-blogs", "name": "Official blogs", "tier": "tier_1", "category": "official_blog", "trusted": true },
+    { "id": "official-documentation", "name": "Official documentation", "tier": "tier_1", "category": "official_documentation", "trusted": true },
+    { "id": "developer-documentation", "name": "Developer documentation", "tier": "tier_1", "category": "developer_documentation", "trusted": true },
+    { "id": "government-agencies", "name": "Government agencies", "tier": "tier_1", "category": "government_agency", "trusted": true },
+    { "id": "academic-publications", "name": "Academic publications", "tier": "tier_1", "category": "academic_publication", "trusted": true },
+    { "id": "reuters", "name": "Reuters", "tier": "tier_2", "category": "high_authority_journalism", "trusted": true },
+    { "id": "associated-press", "name": "Associated Press", "tier": "tier_2", "category": "high_authority_journalism", "trusted": true },
+    { "id": "bloomberg", "name": "Bloomberg", "tier": "tier_2", "category": "high_authority_journalism", "trusted": true },
+    { "id": "technical-publications", "name": "Respected technical publications", "tier": "tier_3", "category": "technical_publication", "trusted": true },
+    { "id": "industry-experts", "name": "Industry experts", "tier": "tier_3", "category": "industry_expert", "trusted": true },
+    { "id": "reddit", "name": "Reddit", "tier": "tier_4", "category": "community_discussion", "trusted": false },
+    { "id": "public-forums", "name": "Public forums", "tier": "tier_4", "category": "community_discussion", "trusted": false }
+  ],
+  "packages": []
+}
