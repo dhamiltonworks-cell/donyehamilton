@@ -40,7 +40,8 @@
     "research:verify": "node scripts/verify-research-intelligence-engine.mjs",
     "workflow:verify": "node scripts/verify-founder-content-workflow-engine.mjs",
     "news:verify": "node scripts/verify-news-intelligence-engine.mjs",
-    "weekly-objectives:verify": "node scripts/verify-weekly-founder-objective-system.mjs"
+    "weekly-objectives:verify": "node scripts/verify-weekly-founder-objective-system.mjs",
+    "interviews:verify": "node scripts/verify-founder-interview-engine.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

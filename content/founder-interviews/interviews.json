@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "description": "PersonaOS Founder Interview Engine MVP. Private-by-default guided question framework before drafting.",
+  "safety": {
+    "defaultVisibility": "private",
+    "founderApprovalRequired": true,
+    "automaticInterviewsEnabled": false,
+    "aiGeneratedQuestionsEnabled": false,
+    "articleGenerationEnabled": false,
+    "draftCreationEnabled": false,
+    "publishingEnabled": false,
+    "publicResponseExposureEnabled": false
+  },
+  "questionTemplates": {
+    "weekly_article": [
+      "What should this week's article help the reader understand?",
+      "What founder experience makes this topic real for you?",
+      "What should stay private or unclaimed in this article?",
+      "What action should the reader take after reading?"
+    ],
+    "breaking_news_article": [
+      "What happened, and why does it matter to your audience?",
+      "What is your founder perspective on this development?",
+      "What facts still need verification before drafting?",
+      "What is the safest public angle for this news?"
+    ],
+    "founder_story": [
+      "What moment or lesson should this story center on?",
+      "What changed in your thinking because of this experience?",
+      "What details are safe to share publicly?",
+      "What should another founder learn from this?"
+    ],
+    "product_announcement": [
+      "What changed in the product?",
+      "Who is this announcement for?",
+      "What user problem does this solve?",
+      "What claims must be avoided until proven?"
+    ],
+    "seo_pillar": [
+      "What core topic should this pillar own?",
+      "What subtopics must be covered?",
+      "What founder POV makes this different from generic SEO content?",
+      "What proof or citations are required before drafting?"
+    ],
+    "thought_leadership": [
+      "What strong point of view should this piece defend?",
+      "What founder experience supports that point of view?",
+      "What objection should the article address?",
+      "What should the reader believe or do differently?"
+    ],
+    "executive_briefing": [
+      "What decision should this briefing help the founder make?",
+      "What are the key risks and opportunities?",
+      "What evidence should be reviewed before recommendations?",
+      "What next action should remain founder-approved?"
+    ]
+  },
+  "interviews": []
+}
