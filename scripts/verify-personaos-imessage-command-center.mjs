@@ -77,6 +77,9 @@ const requiredCommands = [
   "monthly_report",
   "seo_summary",
   "brand_growth_summary",
+  "workflow_next_action",
+  "workflow_stage",
+  "workflow_blockers",
 ];
 const catalogIds = commandCenter.IMESSAGE_COMMAND_CATALOG.map((item) => item.id);
 for (const commandId of requiredCommands) {
@@ -105,6 +108,11 @@ for (const phrase of [
   "Monthly report",
   "SEO summary",
   "Brand growth summary",
+  "What should I do next?",
+  "Where am I in my workflow?",
+  "What's blocking me?",
+  "Show current workflow",
+  "Show next step",
 ]) {
   const normalized = commandCenter.normalizePersonaOSCommand(phrase);
   if (!normalized.commandId) throw new Error(`Could not normalize phrase: ${phrase}`);

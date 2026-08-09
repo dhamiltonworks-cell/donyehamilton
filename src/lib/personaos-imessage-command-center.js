@@ -12,6 +12,7 @@ import { getFounderInterviewSummary } from "./founder-interview-engine.js";
 import { createDraftPackage, getDraftGenerationSummary, getDraftGenerationHermesBrief } from "./draft-generation-engine.js";
 import { approveReview, rejectReview, searchReviewPackages, getFounderReviewSummary, getFounderReviewHermesBrief } from "./founder-review-approval-system.js";
 import { getFounderMorningRoutine, formatFounderMorningRoutineForIMessage } from "./personaos-morning-routine.js";
+import { getFounderWorkflowOrchestrator, formatFounderWorkflowOrchestratorForIMessage } from "./personaos-workflow-orchestrator.js";
 
 export const PERSONAOS_IMESSAGE_SAFETY = Object.freeze({
   privateByDefault: true,
@@ -55,6 +56,9 @@ export const IMESSAGE_COMMAND_CATALOG = Object.freeze([
   { id: "monthly_report", category: "Executive", phrases: ["monthly report"] },
   { id: "seo_summary", category: "Executive", phrases: ["seo summary"] },
   { id: "brand_growth_summary", category: "Executive", phrases: ["brand growth summary"] },
+  { id: "workflow_next_action", category: "Workflow", phrases: ["what should i do next", "show next step"] },
+  { id: "workflow_stage", category: "Workflow", phrases: ["where am i in my workflow", "show current workflow"] },
+  { id: "workflow_blockers", category: "Workflow", phrases: ["what's blocking me", "whats blocking me"] },
 ]);
 
 const PROTECTED_ACTION_COMMAND_IDS = new Set([
@@ -402,6 +406,11 @@ function brandGrowthSummary() {
   ], { assistant, dna });
 }
 
+function workflowOrchestrator(commandId, input) {
+  const workflowOrchestrator = getFounderWorkflowOrchestrator(input);
+  return response(commandId, "completed", workflowOrchestrator.sections.map((item) => makeSection(item.title, item.items)), { workflowOrchestrator });
+}
+
 export function executePersonaOSCommand(message, input = {}) {
   const normalized = normalizePersonaOSCommand(message);
   if (!normalized.commandId) throw new Error(`Unsupported PersonaOS iMessage command: ${message}`);
@@ -457,6 +466,10 @@ export function executePersonaOSCommand(message, input = {}) {
       return seoSummary();
     case "brand_growth_summary":
       return brandGrowthSummary();
+    case "workflow_next_action":
+    case "workflow_stage":
+    case "workflow_blockers":
+      return workflowOrchestrator(normalized.commandId, input);
     default:
       throw new Error(`Unsupported PersonaOS iMessage command: ${message}`);
   }
@@ -465,6 +478,9 @@ export function executePersonaOSCommand(message, input = {}) {
 export function formatPersonaOSCommandResponse(result) {
   if (result.commandId === "good_morning" && result.data?.morningRoutine) {
     return formatFounderMorningRoutineForIMessage(result.data.morningRoutine);
+  }
+  if (["workflow_next_action", "workflow_stage", "workflow_blockers"].includes(result.commandId) && result.data?.workflowOrchestrator) {
+    return formatFounderWorkflowOrchestratorForIMessage(result.data.workflowOrchestrator);
   }
   const lines = [`PersonaOS ${result.category}: ${commandMeta(result.commandId).phrases[0]}`];
   for (const section of result.sections || []) {
