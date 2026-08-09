@@ -47,7 +47,8 @@
     "imessage:verify": "node scripts/verify-personaos-imessage-command-center.mjs",
     "morning:verify": "node scripts/verify-personaos-morning-routine.mjs",
     "workflow-orchestrator:verify": "node scripts/verify-personaos-workflow-orchestrator.mjs",
-    "publishing-integration:verify": "node scripts/verify-personaos-publishing-integration.mjs"
+    "publishing-integration:verify": "node scripts/verify-personaos-publishing-integration.mjs",
+    "google-intelligence:verify": "node scripts/verify-personaos-google-intelligence.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

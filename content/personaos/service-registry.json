@@ -134,7 +134,8 @@
       "status": "active_read_only",
       "source": "content/live-services/live-services.json",
       "productionAction": false,
-      "registered": true
+      "registered": true,
+      "category": "operations"
     },
     {
       "id": "newsletter",

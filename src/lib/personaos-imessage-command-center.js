@@ -1,5 +1,3 @@
-import fs from "node:fs";
-import path from "node:path";
 import { getHermesFounderAssistantSummary, executeFounderAssistantAction, prepareManualSave, showRecentIdeas, searchFounderVault } from "./hermes-founder-assistant.js";
 import { getFounderDNASummary } from "./founder-dna-profile.js";
 import { getFounderMemorySummary } from "./founder-memory-engine.js";
@@ -14,6 +12,7 @@ import { approveReview, rejectReview, searchReviewPackages, getFounderReviewSumm
 import { getFounderMorningRoutine, formatFounderMorningRoutineForIMessage } from "./personaos-morning-routine.js";
 import { getFounderWorkflowOrchestrator, formatFounderWorkflowOrchestratorForIMessage } from "./personaos-workflow-orchestrator.js";
 import { getPersonaOSPublishingIntegration, formatPersonaOSPublishingIntegrationForIMessage } from "./personaos-publishing-integration.js";
+import { getPersonaOSGoogleIntelligence, formatPersonaOSGoogleIntelligenceForIMessage } from "./personaos-google-intelligence.js";
 
 export const PERSONAOS_IMESSAGE_SAFETY = Object.freeze({
   privateByDefault: true,
@@ -55,7 +54,12 @@ export const IMESSAGE_COMMAND_CATALOG = Object.freeze([
   { id: "executive_briefing", category: "Executive", phrases: ["executive briefing"] },
   { id: "weekly_report", category: "Executive", phrases: ["weekly report"] },
   { id: "monthly_report", category: "Executive", phrases: ["monthly report"] },
-  { id: "seo_summary", category: "Executive", phrases: ["seo summary"] },
+  { id: "seo_summary", category: "Google", phrases: ["seo summary"] },
+  { id: "google_summary", category: "Google", phrases: ["google summary"] },
+  { id: "search_console_status", category: "Google", phrases: ["search console status"] },
+  { id: "analytics_summary", category: "Google", phrases: ["analytics summary"] },
+  { id: "website_performance", category: "Google", phrases: ["website performance", "how is my website doing"] },
+  { id: "top_performing_page", category: "Google", phrases: ["top performing page"] },
   { id: "brand_growth_summary", category: "Executive", phrases: ["brand growth summary"] },
   { id: "workflow_next_action", category: "Workflow", phrases: ["what should i do next", "show next step"] },
   { id: "workflow_stage", category: "Workflow", phrases: ["where am i in my workflow", "show current workflow"] },
@@ -124,27 +128,6 @@ function response(commandId, status, sections, data = {}, extraSafety = {}) {
   };
 }
 
-function reportPath(...parts) {
-  return path.join(process.cwd(), ...parts);
-}
-
-function readJsonIfExists(filePath) {
-  try {
-    if (!fs.existsSync(filePath)) return null;
-    return JSON.parse(fs.readFileSync(filePath, "utf8"));
-  } catch {
-    return null;
-  }
-}
-
-function getPublishedArticleCount() {
-  const publishedPath = reportPath("content", "articles", "published");
-  try {
-    return fs.readdirSync(publishedPath).filter((file) => /\.mdx?$/.test(file)).length;
-  } catch {
-    return 0;
-  }
-}
 
 function systemSnapshots(limit = 5) {
   return {
@@ -168,20 +151,6 @@ function currentObjectiveLine(summary) {
   return `${current.title} (${current.status}) — ${current.objective}`;
 }
 
-function getPublishingStatus() {
-  const publishReadiness = readJsonIfExists(reportPath("content", "publishing", "publish-readiness.json"));
-  const pipeline = readJsonIfExists(reportPath("content", "publishing", "publishing-pipeline.json"));
-  const publishHistory = readJsonIfExists(reportPath("content", "publishing", "publish-history.json"));
-  return {
-    publishedArticleCount: getPublishedArticleCount(),
-    publishReadinessAvailable: Boolean(publishReadiness),
-    pipelineAvailable: Boolean(pipeline),
-    publishHistoryAvailable: Boolean(publishHistory),
-    canPublish: publishReadiness?.canPublish === true,
-    founderApprovalRequired: true,
-    automaticPublishingEnabled: false,
-  };
-}
 
 function formatItems(items, formatter, empty = "None found.") {
   if (!items?.length) return [empty];
@@ -386,13 +355,9 @@ function executiveBriefing(input, commandId = "executive_briefing") {
   ], { snapshots: s, date: input.date });
 }
 
-function seoSummary() {
-  const drafts = getDraftGenerationSummary();
-  const research = getResearchIntelligenceSummary();
-  const publishing = getPublishingStatus();
-  return response("seo_summary", "completed", [
-    makeSection("SEO Summary", [line("Drafts", drafts.totalDrafts), line("Average readiness", `${drafts.dashboard.averageReadinessScore}%`), line("Research packages", research.totalResearchPackages), line("Published articles", publishing.publishedArticleCount)]),
-  ], { drafts, research, publishing });
+function googleIntelligence(commandId, input) {
+  const googleIntelligence = getPersonaOSGoogleIntelligence(input);
+  return response(commandId, "completed", googleIntelligence.sections.map((item) => makeSection(item.title, item.items)), { googleIntelligence });
 }
 
 function brandGrowthSummary() {
@@ -465,7 +430,12 @@ export function executePersonaOSCommand(message, input = {}) {
     case "monthly_report":
       return executiveBriefing(input, "monthly_report");
     case "seo_summary":
-      return seoSummary();
+    case "google_summary":
+    case "search_console_status":
+    case "analytics_summary":
+    case "website_performance":
+    case "top_performing_page":
+      return googleIntelligence(normalized.commandId, input);
     case "brand_growth_summary":
       return brandGrowthSummary();
     case "workflow_next_action":
@@ -490,6 +460,9 @@ export function formatPersonaOSCommandResponse(result) {
   }
   if (["publishing_status", "article_publish_readiness", "articles_waiting", "ready_for_founder_approval"].includes(result.commandId) && result.data?.publishingIntegration) {
     return formatPersonaOSPublishingIntegrationForIMessage(result.data.publishingIntegration);
+  }
+  if (["seo_summary", "google_summary", "search_console_status", "analytics_summary", "website_performance", "top_performing_page"].includes(result.commandId) && result.data?.googleIntelligence) {
+    return formatPersonaOSGoogleIntelligenceForIMessage(result.data.googleIntelligence);
   }
   const lines = [`PersonaOS ${result.category}: ${commandMeta(result.commandId).phrases[0]}`];
   for (const section of result.sections || []) {

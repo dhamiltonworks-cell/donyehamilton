@@ -16,13 +16,13 @@
   "localRepository": {
     "repository": "dhamiltonworks-cell/donyehamilton",
     "branch": "feat/content-seo-publishing-engine",
-    "head": "670ee1069e86921cc6c5a1b390b15e97ad8e1f87",
+    "head": "0b9626c478d29efa058376d74c9145f635978884",
     "recentCommits": [
-      "670ee10 feat: add security identity layer",
-      "dc59523 feat: add integration automation layer",
-      "69f7468 feat: add personaos orchestrator",
-      "776c17e feat: add publishing distribution engine",
-      "d15df34 feat: add knowledge research engine"
+      "0b9626c feat: add PersonaOS publishing integration",
+      "5842899 feat: add PersonaOS founder workflow orchestrator",
+      "cb3ae83 feat: add PersonaOS founder morning routine",
+      "9b3317f fix: show iMessage safety footer only for protected actions",
+      "3d36f3a feat: add PersonaOS iMessage command center"
     ]
   },
   "liveChecks": [],

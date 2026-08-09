@@ -9,6 +9,7 @@ import { getNewsIntelligenceSummary } from "./news-intelligence-engine.js";
 import { getWeeklyObjectiveSummary } from "./weekly-founder-objective-system.js";
 import { getDraftGenerationSummary } from "./draft-generation-engine.js";
 import { getFounderReviewSummary } from "./founder-review-approval-system.js";
+import { getPersonaOSGoogleIntelligence, GOOGLE_INTELLIGENCE_AWAITING } from "./personaos-google-intelligence.js";
 
 export const MORNING_ROUTINE_PRIORITY_ORDER = Object.freeze([
   "founder_reviews_waiting",
@@ -70,14 +71,12 @@ function countPublishedArticles() {
   }
 }
 
-function getWebsiteStatus() {
+function getWebsiteStatus(google) {
   const sitemapRoute = fs.existsSync(reportPath("src", "app", "sitemap.ts"));
-  const searchConsole = readJsonIfExists(reportPath("content", "live-services", "search-console-health.json"));
-  const searchConsoleLive = searchConsole?.status === "Connected" || searchConsole?.status === "Ready";
   return {
     publishedArticleCount: countPublishedArticles(),
     sitemapStatus: sitemapRoute ? "Sitemap healthy" : "Sitemap status unavailable",
-    searchConsoleStatus: searchConsoleLive ? searchConsole.status : "Awaiting live integration.",
+    searchConsoleStatus: google.searchConsole.propertyStatus === GOOGLE_INTELLIGENCE_AWAITING ? GOOGLE_INTELLIGENCE_AWAITING : google.searchConsole.propertyStatus,
   };
 }
 
@@ -168,7 +167,7 @@ function founderItems(assistant, dna, ideas, vault) {
   return items;
 }
 
-function businessItems({ assistant, dna, research, news, objectives, drafts, reviews, website }) {
+function businessItems({ assistant, dna, research, news, objectives, drafts, reviews, website, google }) {
   const operational = [assistant.privateByDefault, dna.privateByDefault, research.privateByDefault, news.privateByDefault, objectives.privateByDefault, drafts.privateByDefault, reviews.privateByDefault].every(Boolean);
   const items = [];
   items.push(`System health: ${operational ? "Operational" : "Needs review"}`);
@@ -177,6 +176,17 @@ function businessItems({ assistant, dna, research, news, objectives, drafts, rev
   if (research.totalResearchPackages > 0) seoSignals.push(`${plural(research.totalResearchPackages, "research package")}`);
   if (seoSignals.length > 0) items.push(`SEO summary: ${seoSignals.join(", ")}`);
   items.push(`Website status: ${plural(website.publishedArticleCount, "published article")}; ${website.sitemapStatus}; Search Console: ${website.searchConsoleStatus}`);
+  if (google.searchConsole.totalImpressions !== GOOGLE_INTELLIGENCE_AWAITING) {
+    items.push(`Search Console: ${google.searchConsole.propertyStatus}`);
+    items.push(`Impressions: ${google.searchConsole.totalImpressions.toLocaleString("en-US")}`);
+    items.push(`Clicks: ${google.searchConsole.totalClicks.toLocaleString("en-US")}`);
+    items.push(`Average Position: ${google.searchConsole.averagePosition}`);
+  } else {
+    items.push(`Search Console: ${GOOGLE_INTELLIGENCE_AWAITING}`);
+  }
+  if (google.analytics.users !== GOOGLE_INTELLIGENCE_AWAITING) {
+    items.push(`Analytics: ${google.analytics.users.toLocaleString("en-US")} users this week`);
+  }
   return items;
 }
 
@@ -193,8 +203,9 @@ export function getFounderMorningRoutine(input = {}) {
   const objectives = getWeeklyObjectiveSummary(date, 5);
   const drafts = getDraftGenerationSummary(5);
   const reviews = getFounderReviewSummary(5);
+  const google = getPersonaOSGoogleIntelligence({ date });
   const publishing = getPublishingStatus();
-  const website = getWebsiteStatus();
+  const website = getWebsiteStatus(google);
   const recommended = highestPriorityTask({ reviews, objectives, drafts, research, news, memory });
 
   const focusItems = [];
@@ -206,7 +217,7 @@ export function getFounderMorningRoutine(input = {}) {
     section("Projects", projectItems(drafts, reviews, publishing)),
     section("Research", researchItems(research, news)),
     section("Founder", founderItems(assistant, dna, ideas, vault)),
-    section("Business", businessItems({ assistant, dna, research, news, objectives, drafts, reviews, website })),
+    section("Business", businessItems({ assistant, dna, research, news, objectives, drafts, reviews, website, google })),
     section("Suggested Next Action", [recommended.text]),
   ].filter(Boolean);
 
@@ -231,6 +242,7 @@ export function getFounderMorningRoutine(input = {}) {
         reviews,
         publishing,
         website,
+        google,
       },
     },
     safety: { ...SAFETY },

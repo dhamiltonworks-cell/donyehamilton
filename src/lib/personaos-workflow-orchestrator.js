@@ -11,6 +11,7 @@ import { getWeeklyObjectiveSummary } from "./weekly-founder-objective-system.js"
 import { getFounderInterviewSummary } from "./founder-interview-engine.js";
 import { getDraftGenerationSummary } from "./draft-generation-engine.js";
 import { getFounderReviewSummary } from "./founder-review-approval-system.js";
+import { getPersonaOSGoogleIntelligence } from "./personaos-google-intelligence.js";
 
 export const FOUNDER_WORKFLOW_STAGES = Object.freeze([
   "Planning",
@@ -129,6 +130,7 @@ function collectSnapshots(date) {
     interviews: getFounderInterviewSummary(5),
     drafts: getDraftGenerationSummary(5),
     reviews: getFounderReviewSummary(5),
+    google: getPersonaOSGoogleIntelligence({ date }),
     publishedArticleCount: countPublishedArticles(),
   };
 }
@@ -211,11 +213,12 @@ function determineDecision(s) {
   }
 
   if (s.publishedArticleCount > 0) {
+    const googleSignal = s.google.workflowSignals?.[0];
     return {
       priority: "monitoring_published_content",
       stage: "Monitoring",
       nextStage: "Monitoring",
-      action: "Monitor published content and wait for live integration data.",
+      action: googleSignal || "Monitor published content and wait for live integration data.",
       blockers: [],
     };
   }
@@ -281,6 +284,12 @@ function summaryMetrics(s) {
       totalConversations: s.memory.totalConversations,
       recentCount: s.memory.recentConversations?.length || 0,
     },
+    google: {
+      searchConsoleStatus: s.google.searchConsole.propertyStatus,
+      analyticsStatus: s.google.analytics.status,
+      topPerformingPage: s.google.topPerformingPage.page,
+      workflowSignals: s.google.workflowSignals,
+    },
     publishedArticleCount: s.publishedArticleCount,
   };
 }
@@ -304,6 +313,7 @@ export function getFounderWorkflowOrchestrator(input = {}) {
     section("Completed Stages", completed.length ? completed : ["None completed yet."]),
     section("Next Stage", [decision.nextStage || nextStageFor(decision.stage)]),
     section("Recommended Action", [recommendedAction.text]),
+    ...(snapshots.google.workflowSignals?.length ? [section("Google Signals", snapshots.google.workflowSignals.slice(0, 2))] : []),
   ];
 
   return {
