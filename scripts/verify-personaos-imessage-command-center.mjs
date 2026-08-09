@@ -202,7 +202,8 @@ const review = reviews.createReviewPackage({
 
 const daily = commandCenter.executePersonaOSCommand("Good morning", { date: "2026-08-04" });
 if (daily.commandId !== "good_morning" || daily.category !== "Daily") throw new Error("Good morning command returned wrong command metadata");
-if (!daily.sections.some((section) => section.title === "Today")) throw new Error("Good morning response needs Today section");
+if (!daily.data?.morningRoutine) throw new Error("Good morning response must use Founder Morning Routine service");
+if (!daily.sections.some((section) => section.title === "Today's Focus" || section.title === "Suggested Next Action")) throw new Error("Good morning response needs Morning Routine sections");
 if (daily.safety.automaticPublishingPerformed !== false) throw new Error("Daily command must not publish");
 if (daily.safety.privateByDefault !== true) throw new Error("Daily command must remain private");
 const formattedDaily = commandCenter.formatPersonaOSCommandResponse(daily);

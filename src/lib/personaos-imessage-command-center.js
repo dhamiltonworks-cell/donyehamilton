@@ -11,6 +11,7 @@ import { getWeeklyObjectiveSummary, getWeeklyObjectiveHermesBrief, getCurrentWee
 import { getFounderInterviewSummary } from "./founder-interview-engine.js";
 import { createDraftPackage, getDraftGenerationSummary, getDraftGenerationHermesBrief } from "./draft-generation-engine.js";
 import { approveReview, rejectReview, searchReviewPackages, getFounderReviewSummary, getFounderReviewHermesBrief } from "./founder-review-approval-system.js";
+import { getFounderMorningRoutine, formatFounderMorningRoutineForIMessage } from "./personaos-morning-routine.js";
 
 export const PERSONAOS_IMESSAGE_SAFETY = Object.freeze({
   privateByDefault: true,
@@ -194,6 +195,10 @@ export function listPersonaOSCommands() {
 }
 
 function dailyResponse(commandId, input) {
+  if (commandId === "good_morning") {
+    const morningRoutine = getFounderMorningRoutine(input);
+    return response(commandId, "completed", morningRoutine.sections.map((item) => makeSection(item.title, item.items)), { morningRoutine });
+  }
   const snapshots = systemSnapshots();
   const newsBrief = getNewsHermesBrief({ question: "What changed overnight?" });
   return response(commandId, "completed", [
@@ -458,6 +463,9 @@ export function executePersonaOSCommand(message, input = {}) {
 }
 
 export function formatPersonaOSCommandResponse(result) {
+  if (result.commandId === "good_morning" && result.data?.morningRoutine) {
+    return formatFounderMorningRoutineForIMessage(result.data.morningRoutine);
+  }
   const lines = [`PersonaOS ${result.category}: ${commandMeta(result.commandId).phrases[0]}`];
   for (const section of result.sections || []) {
     if (section.title === "Safety") continue;
