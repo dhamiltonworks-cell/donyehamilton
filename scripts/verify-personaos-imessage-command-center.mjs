@@ -205,6 +205,9 @@ if (daily.commandId !== "good_morning" || daily.category !== "Daily") throw new 
 if (!daily.sections.some((section) => section.title === "Today")) throw new Error("Good morning response needs Today section");
 if (daily.safety.automaticPublishingPerformed !== false) throw new Error("Daily command must not publish");
 if (daily.safety.privateByDefault !== true) throw new Error("Daily command must remain private");
+const formattedDaily = commandCenter.formatPersonaOSCommandResponse(daily);
+if (formattedDaily.includes("No publishing, deployment, indexing, posting, or approval actions")) throw new Error("Good morning must not display protected-action safety footer");
+if (formattedDaily.includes("Safety\n")) throw new Error("Good morning must not display a safety footer section");
 
 const work = commandCenter.executePersonaOSCommand("What should I work on today?", { date: "2026-08-04" });
 if (!work.sections.some((section) => /Weekly Objective/.test(section.title))) throw new Error("Today's work command must use weekly objective system");
@@ -214,6 +217,8 @@ if (created.commandId !== "create_weekly_article") throw new Error("Create weekl
 if (!created.data?.draft?.draftId) throw new Error("Create weekly article should create or return a private draft package");
 if (created.safety.automaticArticlePublished !== false || created.safety.founderApprovalRequired !== true) throw new Error("Create weekly article safety flags failed");
 if (drafts.searchDraftPackages({}).length < 2) throw new Error("Create weekly article should use Draft Generation Engine storage");
+const formattedCreate = commandCenter.formatPersonaOSCommandResponse(created);
+if (!formattedCreate.includes("Safety\n• No publishing, deployment, indexing, posting, or approval actions will occur without Founder approval.")) throw new Error("Create weekly article must display the standard protected-action safety footer");
 
 const readiness = commandCenter.executePersonaOSCommand("Show article readiness");
 if (!readiness.sections.some((section) => section.title === "Article Readiness")) throw new Error("Article readiness section missing");
@@ -224,6 +229,7 @@ if (!pending.data?.pendingReviews?.some((item) => item.reviewId === review.revie
 
 const approvalWithoutId = commandCenter.executePersonaOSCommand("Approve article");
 if (approvalWithoutId.status !== "needs_review_id" || approvalWithoutId.safety.automaticApprovalPerformed !== false) throw new Error("Approve article without id must not approve automatically");
+if (!commandCenter.formatPersonaOSCommandResponse(approvalWithoutId).includes("Safety\n• No publishing, deployment, indexing, posting, or approval actions will occur without Founder approval.")) throw new Error("Approve article prompt must display protected-action safety footer");
 const approved = commandCenter.executePersonaOSCommand(`Approve article ${review.reviewId}`);
 if (approved.status !== "completed" || approved.data.review.currentStatus !== "Approved") throw new Error("Approve article with review id failed");
 if (approved.safety.published !== false || approved.safety.deployed !== false || approved.safety.indexed !== false) throw new Error("Approve article must not publish/deploy/index");
@@ -255,10 +261,13 @@ for (const phrase of ["System health", "Publishing status", "Review queue", "Res
   if (!Array.isArray(response.sections) || response.sections.length === 0) throw new Error(`Command response missing sections for ${phrase}`);
   if (response.safety.privateByDefault !== true) throw new Error(`Command must stay private: ${phrase}`);
   if (response.safety.automaticPublishingPerformed !== false) throw new Error(`Command must not publish: ${phrase}`);
+  const formatted = commandCenter.formatPersonaOSCommandResponse(response);
+  if (formatted.includes("No publishing, deployment, indexing, posting, or approval actions")) throw new Error(`Informational command must not display protected-action safety footer: ${phrase}`);
 }
 
 const formatted = commandCenter.formatPersonaOSCommandResponse(commandCenter.executePersonaOSCommand("Executive briefing", { date: "2026-08-04" }));
-if (!formatted.includes("PersonaOS") || !formatted.includes("Founder approval required")) throw new Error("Formatted iMessage response missing expected safety copy");
+if (!formatted.includes("PersonaOS")) throw new Error("Formatted iMessage response missing PersonaOS heading");
+if (formatted.includes("Founder approval required")) throw new Error("Executive briefing must not display safety footer copy");
 if (formatted.length > 1800) throw new Error("Formatted iMessage response should stay concise for SMS/iMessage");
 
 try {

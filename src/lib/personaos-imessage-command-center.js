@@ -56,6 +56,14 @@ export const IMESSAGE_COMMAND_CATALOG = Object.freeze([
   { id: "brand_growth_summary", category: "Executive", phrases: ["brand growth summary"] },
 ]);
 
+const PROTECTED_ACTION_COMMAND_IDS = new Set([
+  "create_weekly_article",
+  "approve_article",
+  "reject_article",
+]);
+
+const STANDARD_PROTECTED_ACTION_FOOTER = "No publishing, deployment, indexing, posting, or approval actions will occur without Founder approval.";
+
 function normalizeText(value) {
   return String(value ?? "").trim();
 }
@@ -103,6 +111,7 @@ function response(commandId, status, sections, data = {}, extraSafety = {}) {
     sections: sections.filter((section) => section.lines.length > 0),
     data,
     safety: { ...PERSONAOS_IMESSAGE_SAFETY, ...extraSafety },
+    displaySafetyFooter: PROTECTED_ACTION_COMMAND_IDS.has(commandId),
   };
 }
 
@@ -191,7 +200,6 @@ function dailyResponse(commandId, input) {
     makeSection("Today", [currentObjectiveLine(snapshots.objectives)]),
     makeSection("Article", [line("Drafts ready", snapshots.drafts.dashboard.draftsReadyForReview), line("Pending reviews", snapshots.reviews.dashboard.pendingReviews)]),
     makeSection("Changes", [line("New news opportunities", snapshots.news.newOpportunities), line("Research needing review", snapshots.research.packagesRequiringReview)]),
-    makeSection("Safety", ["Private by default. Founder approval required before anything public."]),
   ], { ...snapshots, newsBrief, date: input.date });
 }
 
@@ -211,7 +219,6 @@ function overnightChanges() {
   return response("overnight_changes", "completed", [
     makeSection("Overnight Changes", [line("Stored news opportunities", snapshots.news.totalOpportunities), line("High priority opportunities", snapshots.news.highPriorityOpportunities.length), line("Recent workflows", snapshots.workflow.recentWorkflows?.length || 0)]),
     makeSection("News", formatItems(newsBrief.items, (item) => `${item.title} (${item.topic}, ${item.priority})`, "No stored news opportunities. No live retrieval performed.")),
-    makeSection("Safety", ["No live crawling or automatic workflow execution performed."]),
   ], { snapshots, newsBrief });
 }
 
@@ -232,7 +239,6 @@ function createWeeklyArticle(input) {
   });
   return response("create_weekly_article", "completed", [
     makeSection("Private Draft Package", [`${draft.title}: ${draft.draftReadinessScore}% ready`, line("Draft ID", draft.draftId), line("Status", draft.draftStatus)]),
-    makeSection("Safety", ["Created a private draft package only. No article was published, deployed, indexed, or approved."]),
   ], { draft }, { automaticArticlePublished: false });
 }
 
@@ -270,7 +276,6 @@ function approveArticle(message) {
   const review = approveReview(reviewId, { reviewer: "Founder via Hermes iMessage" });
   return response("approve_article", "completed", [
     makeSection("Approved", [`${review.title} — ${review.currentStatus}`, line("Review ID", review.reviewId)]),
-    makeSection("Safety", ["Approval recorded only. No publishing, deployment, or indexing was executed."]),
   ], { review });
 }
 
@@ -285,7 +290,6 @@ function rejectArticle(message) {
   const review = rejectReview(reviewId, reason, { reviewer: "Founder via Hermes iMessage" });
   return response("reject_article", "completed", [
     makeSection("Rejected", [`${review.title} — ${review.currentStatus}`, line("Reason", review.rejectionReason)]),
-    makeSection("Safety", ["Rejection recorded only. No content was published or deleted."]),
   ], { review });
 }
 
@@ -294,7 +298,6 @@ function rememberThis(message) {
   const prepared = prepareManualSave({ title: "Founder iMessage memory", content, source: "hermes_imessage", tags: ["imessage"] });
   return response("remember_this", "pending_confirmation", [
     makeSection("Prepared Memory", [prepared.preview.summary, "Reply with the existing Founder Assistant confirmation flow to save it."]),
-    makeSection("Safety", ["Nothing was written yet. Confirmation is required."]),
   ], prepared);
 }
 
@@ -374,7 +377,6 @@ function executiveBriefing(input, commandId = "executive_briefing") {
   return response(commandId, "completed", [
     makeSection("Executive Briefing", [currentObjectiveLine(s.objectives), line("Saved founder conversations", s.memory.totalConversations), line("Research packages", s.research.totalResearchPackages), line("News opportunities", s.news.totalOpportunities), line("Drafts ready", s.drafts.dashboard.draftsReadyForReview), line("Pending reviews", s.reviews.dashboard.pendingReviews)]),
     makeSection("Decision Needed", formatItems(s.reviews.pendingReviews, (item) => `Review ${item.title} — ${item.reviewId}`, "No pending founder approvals.")),
-    makeSection("Safety", ["Founder approval required before publishing, deployment, indexing, or public use."]),
   ], { snapshots: s, date: input.date });
 }
 
@@ -392,7 +394,6 @@ function brandGrowthSummary() {
   const dna = getFounderDNASummary();
   return response("brand_growth_summary", "completed", [
     makeSection("Brand Growth Summary", [line("Founder stories", assistant.totalFounderStories), line("Product ideas", assistant.totalProductIdeas), line("Business ideas", assistant.totalBusinessIdeas), line("Topics to own", (dna.activeTopics || []).join(", ") || "Not set")]),
-    makeSection("Safety", ["Brand growth remains approval-first. No social posting or publishing executed."]),
   ], { assistant, dna });
 }
 
@@ -459,9 +460,12 @@ export function executePersonaOSCommand(message, input = {}) {
 export function formatPersonaOSCommandResponse(result) {
   const lines = [`PersonaOS ${result.category}: ${commandMeta(result.commandId).phrases[0]}`];
   for (const section of result.sections || []) {
+    if (section.title === "Safety") continue;
     lines.push("", section.title);
     for (const item of section.lines || []) lines.push(`- ${item}`);
   }
-  lines.push("", "Safety", "- Private by default", "- Founder approval required", "- No publishing, deployment, indexing, social posting, live API write, or automatic approval executed");
+  if (result.displaySafetyFooter === true) {
+    lines.push("", "Safety", `• ${STANDARD_PROTECTED_ACTION_FOOTER}`);
+  }
   return lines.join("\n").slice(0, 1800);
 }
