@@ -18,9 +18,9 @@
     },
     {
       "id": "metadata",
-      "passed": 9,
-      "failed": 1,
-      "status": "blocked_or_needs_review"
+      "passed": 10,
+      "failed": 0,
+      "status": "pass"
     },
     {
       "id": "structuredData",

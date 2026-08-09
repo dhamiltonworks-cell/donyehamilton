@@ -46,7 +46,8 @@
     "reviews:verify": "node scripts/verify-founder-review-approval-system.mjs",
     "imessage:verify": "node scripts/verify-personaos-imessage-command-center.mjs",
     "morning:verify": "node scripts/verify-personaos-morning-routine.mjs",
-    "workflow-orchestrator:verify": "node scripts/verify-personaos-workflow-orchestrator.mjs"
+    "workflow-orchestrator:verify": "node scripts/verify-personaos-workflow-orchestrator.mjs",
+    "publishing-integration:verify": "node scripts/verify-personaos-publishing-integration.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

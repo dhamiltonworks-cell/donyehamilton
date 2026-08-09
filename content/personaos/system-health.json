@@ -5,7 +5,7 @@
   "productionActionsBlocked": true,
   "metrics": {
     "workflowFailures": 0,
-    "validationFailures": 10,
+    "validationFailures": 9,
     "blockedArticles": 10,
     "missingKnowledge": [],
     "missingCitations": [

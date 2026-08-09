@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-07-31",
-  "publishReadinessScore": 80,
+  "publishReadinessScore": 81,
   "productionActionsExecuted": false,
   "articles": [
     {
@@ -195,9 +195,9 @@
     {
       "slug": "how-ai-is-changing-personal-branding",
       "title": "How AI Is Changing Personal Branding",
-      "status": "draft",
-      "wordCount": 2998,
-      "readinessScore": 80,
+      "status": "published",
+      "wordCount": 3973,
+      "readinessScore": 90,
       "canPublish": false,
       "founderApproval": {
         "status": "required",
@@ -221,7 +221,7 @@
         {
           "id": "metadata",
           "label": "Metadata",
-          "passed": false,
+          "passed": true,
           "detail": "SEO title and description are present and length-aware."
         },
         {
@@ -274,11 +274,6 @@
         }
       ],
       "blockers": [
-        {
-          "id": "metadata",
-          "label": "Metadata",
-          "detail": "SEO title and description are present and length-aware."
-        },
         {
           "id": "editorialApproval",
           "label": "Founder/editorial approval",

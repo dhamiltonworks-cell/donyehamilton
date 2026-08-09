@@ -80,6 +80,9 @@ const requiredCommands = [
   "workflow_next_action",
   "workflow_stage",
   "workflow_blockers",
+  "article_publish_readiness",
+  "articles_waiting",
+  "ready_for_founder_approval",
 ];
 const catalogIds = commandCenter.IMESSAGE_COMMAND_CATALOG.map((item) => item.id);
 for (const commandId of requiredCommands) {
@@ -113,6 +116,10 @@ for (const phrase of [
   "What's blocking me?",
   "Show current workflow",
   "Show next step",
+  "Is this article ready to publish?",
+  "What articles are waiting?",
+  "Show publishing queue",
+  "What is ready for founder approval?",
 ]) {
   const normalized = commandCenter.normalizePersonaOSCommand(phrase);
   if (!normalized.commandId) throw new Error(`Could not normalize phrase: ${phrase}`);

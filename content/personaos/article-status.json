@@ -286,7 +286,7 @@
       "title": "How AI Is Changing Personal Branding",
       "state": "published",
       "workflowStage": "Deployment Ready",
-      "progress": 80,
+      "progress": 90,
       "productionActionsBlocked": true,
       "dependencies": [
         "content",
@@ -305,7 +305,7 @@
         {
           "id": "metadata",
           "label": "Metadata",
-          "passed": false,
+          "passed": true,
           "detail": "SEO title and description are present and length-aware."
         },
         {
@@ -358,11 +358,6 @@
         }
       ],
       "errors": [
-        {
-          "id": "metadata",
-          "label": "Metadata",
-          "detail": "SEO title and description are present and length-aware."
-        },
         {
           "id": "editorialApproval",
           "label": "Founder/editorial approval",

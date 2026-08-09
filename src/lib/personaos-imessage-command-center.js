@@ -13,6 +13,7 @@ import { createDraftPackage, getDraftGenerationSummary, getDraftGenerationHermes
 import { approveReview, rejectReview, searchReviewPackages, getFounderReviewSummary, getFounderReviewHermesBrief } from "./founder-review-approval-system.js";
 import { getFounderMorningRoutine, formatFounderMorningRoutineForIMessage } from "./personaos-morning-routine.js";
 import { getFounderWorkflowOrchestrator, formatFounderWorkflowOrchestratorForIMessage } from "./personaos-workflow-orchestrator.js";
+import { getPersonaOSPublishingIntegration, formatPersonaOSPublishingIntegrationForIMessage } from "./personaos-publishing-integration.js";
 
 export const PERSONAOS_IMESSAGE_SAFETY = Object.freeze({
   privateByDefault: true,
@@ -47,7 +48,7 @@ export const IMESSAGE_COMMAND_CATALOG = Object.freeze([
   { id: "weekly_objective", category: "Founder", phrases: ["show weekly objective", "weekly objective"] },
   { id: "goals", category: "Founder", phrases: ["show my goals", "my goals"] },
   { id: "system_health", category: "Business", phrases: ["system health"] },
-  { id: "publishing_status", category: "Business", phrases: ["publishing status"] },
+  { id: "publishing_status", category: "Publishing", phrases: ["publishing status"] },
   { id: "review_queue", category: "Business", phrases: ["review queue"] },
   { id: "research_summary", category: "Business", phrases: ["research summary"] },
   { id: "news_summary", category: "Business", phrases: ["news summary"] },
@@ -59,6 +60,9 @@ export const IMESSAGE_COMMAND_CATALOG = Object.freeze([
   { id: "workflow_next_action", category: "Workflow", phrases: ["what should i do next", "show next step"] },
   { id: "workflow_stage", category: "Workflow", phrases: ["where am i in my workflow", "show current workflow"] },
   { id: "workflow_blockers", category: "Workflow", phrases: ["what's blocking me", "whats blocking me"] },
+  { id: "article_publish_readiness", category: "Publishing", phrases: ["is this article ready to publish"] },
+  { id: "articles_waiting", category: "Publishing", phrases: ["what articles are waiting", "show publishing queue"] },
+  { id: "ready_for_founder_approval", category: "Publishing", phrases: ["what is ready for founder approval"] },
 ]);
 
 const PROTECTED_ACTION_COMMAND_IDS = new Set([
@@ -349,13 +353,6 @@ function systemHealth() {
   ], s);
 }
 
-function publishingStatus() {
-  const status = getPublishingStatus();
-  return response("publishing_status", "completed", [
-    makeSection("Publishing Status", [line("Published articles", status.publishedArticleCount), line("Readiness report", status.publishReadinessAvailable ? "Available" : "Missing"), line("Can publish now", status.canPublish ? "Yes, with explicit approval" : "No"), line("Automatic publishing", "Disabled")]),
-  ], status);
-}
-
 function reviewQueue() {
   const summary = getFounderReviewSummary();
   const brief = getFounderReviewHermesBrief({ question: "Review queue" });
@@ -411,6 +408,11 @@ function workflowOrchestrator(commandId, input) {
   return response(commandId, "completed", workflowOrchestrator.sections.map((item) => makeSection(item.title, item.items)), { workflowOrchestrator });
 }
 
+function publishingIntegration(commandId, input) {
+  const publishingIntegration = getPersonaOSPublishingIntegration(input);
+  return response(commandId, "completed", publishingIntegration.sections.map((item) => makeSection(item.title, item.items)), { publishingIntegration });
+}
+
 export function executePersonaOSCommand(message, input = {}) {
   const normalized = normalizePersonaOSCommand(message);
   if (!normalized.commandId) throw new Error(`Unsupported PersonaOS iMessage command: ${message}`);
@@ -449,7 +451,7 @@ export function executePersonaOSCommand(message, input = {}) {
     case "system_health":
       return systemHealth();
     case "publishing_status":
-      return publishingStatus();
+      return publishingIntegration(normalized.commandId, input);
     case "review_queue":
       return reviewQueue();
     case "research_summary":
@@ -470,6 +472,10 @@ export function executePersonaOSCommand(message, input = {}) {
     case "workflow_stage":
     case "workflow_blockers":
       return workflowOrchestrator(normalized.commandId, input);
+    case "article_publish_readiness":
+    case "articles_waiting":
+    case "ready_for_founder_approval":
+      return publishingIntegration(normalized.commandId, input);
     default:
       throw new Error(`Unsupported PersonaOS iMessage command: ${message}`);
   }
@@ -481,6 +487,9 @@ export function formatPersonaOSCommandResponse(result) {
   }
   if (["workflow_next_action", "workflow_stage", "workflow_blockers"].includes(result.commandId) && result.data?.workflowOrchestrator) {
     return formatFounderWorkflowOrchestratorForIMessage(result.data.workflowOrchestrator);
+  }
+  if (["publishing_status", "article_publish_readiness", "articles_waiting", "ready_for_founder_approval"].includes(result.commandId) && result.data?.publishingIntegration) {
+    return formatPersonaOSPublishingIntegrationForIMessage(result.data.publishingIntegration);
   }
   const lines = [`PersonaOS ${result.category}: ${commandMeta(result.commandId).phrases[0]}`];
   for (const section of result.sections || []) {

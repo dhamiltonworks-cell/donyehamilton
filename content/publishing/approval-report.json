@@ -4,16 +4,16 @@
   "article": {
     "slug": "how-ai-is-changing-personal-branding",
     "title": "How AI Is Changing Personal Branding",
-    "status": "draft"
+    "status": "published"
   },
   "productionActionsBlocked": true,
   "founderApprovalRequired": true,
-  "executiveSummary": "How AI Is Changing Personal Branding is prepared as a draft-only publish candidate. It has a readiness score of 80/100 and cannot advance until founder approval is granted.",
+  "executiveSummary": "How AI Is Changing Personal Branding is prepared as a draft-only publish candidate. It has a readiness score of 90/100 and cannot advance until founder approval is granted.",
   "seoChecklist": [
     {
       "id": "metadata",
       "label": "Metadata",
-      "passed": false,
+      "passed": true,
       "detail": "SEO title and description are present and length-aware."
     },
     {
@@ -39,7 +39,7 @@
     "title": "How AI Is Changing Personal Branding",
     "seoTitle": "How AI Is Changing Personal Branding | Donye Hamilton",
     "description": "AI is making personal branding cheaper to start and harder to fake. The founders who win will have clear ideas, real proof, and a system for showing their work.",
-    "seoDescription": "AI is changing personal branding by making content easier to produce and trust harder to earn. Learn how founders can build authority with clarity, proof, and consistency.",
+    "seoDescription": "AI is changing personal branding by making content easier to produce and trust harder to earn. Learn how founders build authority with clarity, proof, and consistency.",
     "canonical": "https://donyehamilton.com/articles/how-ai-is-changing-personal-branding",
     "keywords": [
       "AI personal branding",
@@ -120,9 +120,9 @@
   "publishReadinessReport": {
     "slug": "how-ai-is-changing-personal-branding",
     "title": "How AI Is Changing Personal Branding",
-    "status": "draft",
-    "wordCount": 2998,
-    "readinessScore": 80,
+    "status": "published",
+    "wordCount": 3973,
+    "readinessScore": 90,
     "canPublish": false,
     "founderApproval": {
       "status": "required",
@@ -146,7 +146,7 @@
       {
         "id": "metadata",
         "label": "Metadata",
-        "passed": false,
+        "passed": true,
         "detail": "SEO title and description are present and length-aware."
       },
       {
@@ -199,11 +199,6 @@
       }
     ],
     "blockers": [
-      {
-        "id": "metadata",
-        "label": "Metadata",
-        "detail": "SEO title and description are present and length-aware."
-      },
       {
         "id": "editorialApproval",
         "label": "Founder/editorial approval",
