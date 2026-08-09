@@ -49,6 +49,10 @@ function loadArticles() {
 function moduleStatus(path) {
   return existsSync(join(root, path)) ? "present" : "missing";
 }
+function phase3Status() {
+  const slug = "how-ai-is-changing-personal-branding.mdx";
+  return moduleStatus(join("content", "articles", "drafts", slug)) === "present" || moduleStatus(join("content", "articles", "published", slug)) === "present" ? "present" : "missing";
+}
 function stageForArticle(article, readinessBySlug) {
   if (article.state === "published") return "Deployment Ready";
   const readiness = readinessBySlug.get(article.slug);
@@ -240,7 +244,7 @@ function makePhaseSummary() {
     generatedAt,
     phases: [
       { phase: "Phase 2", name: "Content Engine", status: moduleStatus("scripts/content-engine.mjs") === "present" ? "present" : "missing", source: "scripts/content-engine.mjs" },
-      { phase: "Phase 3", name: "SEO Content Engine", status: moduleStatus("content/articles/drafts/how-ai-is-changing-personal-branding.mdx") === "present" ? "present" : "missing", source: "content/articles/drafts/how-ai-is-changing-personal-branding.mdx" },
+      { phase: "Phase 3", name: "SEO Content Engine", status: phase3Status(), source: "content/articles/drafts-or-published/how-ai-is-changing-personal-branding.mdx" },
       { phase: "Phase 4", name: "Editorial Intelligence", status: moduleStatus("scripts/editorial-intelligence.mjs") === "present" ? "present" : "missing", source: "scripts/editorial-intelligence.mjs" },
       { phase: "Phase 5", name: "Knowledge & Research Engine", status: moduleStatus("scripts/knowledge-engine.mjs") === "present" ? "present" : "missing", source: "scripts/knowledge-engine.mjs" },
       { phase: "Phase 6", name: "Publishing & Distribution Engine", status: moduleStatus("scripts/publishing-engine.mjs") === "present" ? "present" : "missing", source: "scripts/publishing-engine.mjs" },

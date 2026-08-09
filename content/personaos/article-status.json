@@ -284,8 +284,8 @@
     {
       "slug": "how-ai-is-changing-personal-branding",
       "title": "How AI Is Changing Personal Branding",
-      "state": "draft",
-      "workflowStage": "Founder Approval",
+      "state": "published",
+      "workflowStage": "Deployment Ready",
       "progress": 80,
       "productionActionsBlocked": true,
       "dependencies": [
