@@ -17,30 +17,25 @@
     },
     {
       "id": "google-search-console",
-      "status": "Credential Missing",
+      "status": "Connected",
       "writeOperationsBlocked": true,
       "productionActionsExecuted": false,
       "requiredApprovalForWrites": [
         "Founder"
       ],
       "lastChecked": "2026-07-31",
-      "credentialMissing": [
-        "GOOGLE_SEARCH_CONSOLE_ACCESS_TOKEN"
-      ]
+      "credentialMissing": []
     },
     {
       "id": "google-analytics-4",
-      "status": "Credential Missing",
+      "status": "Connected",
       "writeOperationsBlocked": true,
       "productionActionsExecuted": false,
       "requiredApprovalForWrites": [
         "Founder"
       ],
       "lastChecked": "2026-07-31",
-      "credentialMissing": [
-        "GA4_ACCESS_TOKEN",
-        "GA4_PROPERTY_ID"
-      ]
+      "credentialMissing": []
     },
     {
       "id": "vercel",

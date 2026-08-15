@@ -21,11 +21,11 @@
     },
     {
       "id": "google-search-console",
-      "status": "Credential Missing"
+      "status": "Connected"
     },
     {
       "id": "google-analytics-4",
-      "status": "Credential Missing"
+      "status": "Connected"
     },
     {
       "id": "vercel",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "generatedAt": "2026-07-31",
   "id": "google-search-console",
-  "status": "Credential Missing",
+  "status": "Connected",
   "capabilities": [
     "property discovery",
     "sitemap discovery",
@@ -11,10 +11,62 @@
     "indexing history",
     "search performance retrieval"
   ],
-  "liveChecks": [],
-  "missingCredentials": [
-    "GOOGLE_SEARCH_CONSOLE_ACCESS_TOKEN"
+  "propertyStatus": "Connected",
+  "sitemapStatus": "Property accessible",
+  "indexCoverageStatus": "Search Analytics available",
+  "recentIndexingStatus": "Search Console live data bridge active",
+  "metrics": {
+    "totalClicks": 6,
+    "totalImpressions": 26,
+    "averageCtr": 0.23076923076923078,
+    "averagePosition": 2.269230769230769
+  },
+  "topPages": [
+    {
+      "page": "https://donyehamilton.com/",
+      "clicks": 5,
+      "impressions": 25,
+      "averagePosition": 2.3200000000000003
+    },
+    {
+      "page": "http://donyehamilton.com/",
+      "clicks": 1,
+      "impressions": 1,
+      "averagePosition": 1
+    }
   ],
+  "topQueries": [],
+  "liveChecks": [
+    {
+      "name": "property discovery",
+      "status": "Connected",
+      "httpStatus": 200,
+      "rows": 2
+    },
+    {
+      "name": "search analytics summary",
+      "status": "Connected",
+      "httpStatus": 200,
+      "latencyMs": 312,
+      "rows": 1
+    },
+    {
+      "name": "search analytics pages",
+      "status": "Connected",
+      "httpStatus": 200,
+      "latencyMs": 196,
+      "rows": 2
+    },
+    {
+      "name": "search analytics queries",
+      "status": "Connected",
+      "httpStatus": 200,
+      "latencyMs": 343,
+      "rows": 0
+    }
+  ],
+  "missingCredentials": [],
+  "bridgeSource": "social-auth-google-runtime",
   "indexingRequestsSubmitted": false,
   "sitemapsModified": false,
   "writeOperations": [

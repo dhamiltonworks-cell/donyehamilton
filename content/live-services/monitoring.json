@@ -2,15 +2,89 @@
   "schemaVersion": 1,
   "generatedAt": "2026-07-31",
   "metrics": {
-    "apiLatency": [],
+    "apiLatency": [
+      {
+        "plugin": "google-search-console",
+        "check": "property discovery",
+        "latencyMs": null
+      },
+      {
+        "plugin": "google-search-console",
+        "check": "search analytics summary",
+        "latencyMs": 312
+      },
+      {
+        "plugin": "google-search-console",
+        "check": "search analytics pages",
+        "latencyMs": 196
+      },
+      {
+        "plugin": "google-search-console",
+        "check": "search analytics queries",
+        "latencyMs": 343
+      },
+      {
+        "plugin": "google-analytics-4",
+        "check": "GA4 data stream discovery",
+        "latencyMs": null
+      },
+      {
+        "plugin": "google-analytics-4",
+        "check": "GA4 Data API summary",
+        "latencyMs": 85
+      },
+      {
+        "plugin": "google-analytics-4",
+        "check": "GA4 Data API pages",
+        "latencyMs": 109
+      },
+      {
+        "plugin": "google-analytics-4",
+        "check": "GA4 Data API traffic sources",
+        "latencyMs": 89
+      }
+    ],
     "authenticationFailures": [],
-    "quotaUsage": [],
+    "quotaUsage": [
+      {
+        "plugin": "google-search-console",
+        "remaining": null
+      },
+      {
+        "plugin": "google-search-console",
+        "remaining": null
+      },
+      {
+        "plugin": "google-search-console",
+        "remaining": null
+      },
+      {
+        "plugin": "google-search-console",
+        "remaining": null
+      },
+      {
+        "plugin": "google-analytics-4",
+        "remaining": null
+      },
+      {
+        "plugin": "google-analytics-4",
+        "remaining": null
+      },
+      {
+        "plugin": "google-analytics-4",
+        "remaining": null
+      },
+      {
+        "plugin": "google-analytics-4",
+        "remaining": null
+      }
+    ],
     "expiredCredentials": [],
     "permissionFailures": [],
     "connectivity": {
       "github": "Credential Missing",
-      "google-search-console": "Credential Missing",
-      "google-analytics-4": "Credential Missing",
+      "google-search-console": "Connected",
+      "google-analytics-4": "Connected",
       "vercel": "Credential Missing",
       "linkedin": "Credential Missing",
       "x": "Credential Missing",
@@ -21,8 +95,8 @@
     },
     "serviceUptime": {
       "github": "unknown_or_unavailable",
-      "google-search-console": "unknown_or_unavailable",
-      "google-analytics-4": "unknown_or_unavailable",
+      "google-search-console": "available",
+      "google-analytics-4": "available",
       "vercel": "unknown_or_unavailable",
       "linkedin": "unknown_or_unavailable",
       "x": "unknown_or_unavailable",

@@ -69,6 +69,46 @@ function connected(report) {
   return ["Connected", "Ready"].includes(report?.status);
 }
 
+const PROJECT_ALIASES = Object.freeze({
+  donyehamilton: "donyeHamilton",
+  donyeHamilton: "donyeHamilton",
+  fourScrn: "fourScrn",
+  "4scrn": "fourScrn",
+});
+
+function canonicalProjectId(value) {
+  const id = clean(value) || "donyeHamilton";
+  return PROJECT_ALIASES[id] || id;
+}
+
+function projectFromSnapshot(snapshot, id) {
+  return snapshot?.projects?.[id]
+    || (id === "donyeHamilton" ? snapshot?.projects?.donyehamilton : null)
+    || (id === "fourScrn" ? snapshot?.projects?.["4scrn"] : null);
+}
+
+function projectSnapshot(dir, projectId) {
+  const snapshot = readJsonIfExists(path.join(dir, "google-projects.json"), null);
+  const hasExplicitProject = clean(projectId) !== "";
+  const id = canonicalProjectId(projectId || snapshot?.defaultProject);
+  const defaultId = canonicalProjectId(snapshot?.defaultProject);
+  const project = projectFromSnapshot(snapshot, id);
+  if (!project && snapshot) {
+    return { id, project: null, searchConsoleReport: {}, analyticsReport: {} };
+  }
+  const shouldFallbackToLegacyReports = !hasExplicitProject && id === defaultId;
+  return {
+    id,
+    project,
+    searchConsoleReport: project?.searchConsole ? { ...project.searchConsole, searchConsoleSite: project.searchConsoleSite || project.site } : shouldFallbackToLegacyReports ? null : {},
+    analyticsReport: project?.analytics ? {
+      ...project.analytics,
+      propertyId: project.analytics.propertyId || project.ga4PropertyId,
+      measurementId: project.analytics.measurementId || project.measurementId,
+    } : shouldFallbackToLegacyReports ? null : {},
+  };
+}
+
 function firstArray(...arrays) {
   for (const arr of arrays) if (Array.isArray(arr) && arr.length) return arr;
   return [];
@@ -98,6 +138,7 @@ function searchConsoleSummary(report) {
   const metrics = report?.metrics || report?.performance || {};
   const available = connected(report);
   return {
+    site: awaitingIfMissing(report?.site || report?.searchConsoleSite),
     status: report?.status || GOOGLE_INTELLIGENCE_AWAITING,
     propertyStatus: available ? awaitingIfMissing(report.propertyStatus || report.status) : GOOGLE_INTELLIGENCE_AWAITING,
     sitemapStatus: available ? awaitingIfMissing(report.sitemapStatus) : GOOGLE_INTELLIGENCE_AWAITING,
@@ -118,6 +159,9 @@ function analyticsSummary(report) {
   const metrics = report?.metrics || report?.analytics || {};
   const available = connected(report);
   return {
+    propertyId: awaitingIfMissing(report?.propertyId),
+    measurementId: awaitingIfMissing(report?.measurementId),
+    dataStreamDisplayName: awaitingIfMissing(report?.dataStreamDisplayName),
     status: report?.status || GOOGLE_INTELLIGENCE_AWAITING,
     users: available ? numberOrAwaiting(metrics.users) : GOOGLE_INTELLIGENCE_AWAITING,
     sessions: available ? numberOrAwaiting(metrics.sessions) : GOOGLE_INTELLIGENCE_AWAITING,
@@ -195,14 +239,22 @@ function sectionsFor(summary) {
 export function getPersonaOSGoogleIntelligence(input = {}) {
   const date = clean(input.date) || new Date().toISOString().slice(0, 10);
   const dir = liveServicesDir();
-  const searchConsoleReport = readJsonIfExists(path.join(dir, "search-console-health.json"), {});
-  const analyticsReport = readJsonIfExists(path.join(dir, "analytics-health.json"), {});
+  const project = projectSnapshot(dir, input.projectId);
+  const searchConsoleReport = project.searchConsoleReport ?? readJsonIfExists(path.join(dir, "search-console-health.json"), {});
+  const analyticsReport = project.analyticsReport ?? readJsonIfExists(path.join(dir, "analytics-health.json"), {});
   const searchConsole = searchConsoleSummary(searchConsoleReport);
   const analytics = analyticsSummary(analyticsReport);
   const topPage = topPerformingPage(searchConsole, analytics);
   const summary = {
     kind: "personaos_google_intelligence",
     date,
+    project: project.project ? {
+      id: project.project.id || project.id,
+      name: project.project.name || project.id,
+      searchConsoleSite: project.project.searchConsoleSite || project.project.site,
+      ga4PropertyId: project.project.ga4PropertyId || project.project.propertyId,
+      measurementId: project.project.measurementId,
+    } : null,
     searchConsole,
     analytics,
     topPerformingPage: topPage,

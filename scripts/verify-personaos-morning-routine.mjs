@@ -12,6 +12,7 @@ for (const file of requiredFiles) {
 }
 
 function setPersonaOSEnv(tempDir) {
+  process.env.PERSONAOS_GOOGLE_INTELLIGENCE_LIVE_SERVICES_DIR = join(tempDir, "live-services");
   process.env.PERSONAOS_FOUNDER_MEMORY_PATH = join(tempDir, "conversations.json");
   process.env.PERSONAOS_VAULT_PATH = join(tempDir, "vault.json");
   process.env.PERSONAOS_FOUNDER_DNA_PATH = join(tempDir, "founder-dna.json");

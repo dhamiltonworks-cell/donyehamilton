@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "generatedAt": "2026-07-31",
   "id": "google-analytics-4",
-  "status": "Credential Missing",
+  "status": "Connected",
   "capabilities": [
     "sessions",
     "users",
@@ -13,11 +13,89 @@
     "conversions",
     "article analytics"
   ],
-  "liveChecks": [],
-  "missingCredentials": [
-    "GA4_ACCESS_TOKEN",
-    "GA4_PROPERTY_ID"
+  "propertyId": "548103491",
+  "measurementId": "G-Z9Q4Z675B8",
+  "dataStreamDisplayName": "DonyeHamilton Website",
+  "metrics": {
+    "users": 23,
+    "sessions": 24,
+    "activeUsers": 23,
+    "screenPageViews": 27,
+    "engagementRate": 0.16666666666666666,
+    "averageEngagementTime": "45.6s"
+  },
+  "topPages": [
+    {
+      "page": "/",
+      "users": 21,
+      "sessions": 22,
+      "screenPageViews": 25
+    },
+    {
+      "page": "/?gtm_latency=1",
+      "users": 1,
+      "sessions": 1,
+      "screenPageViews": 1
+    },
+    {
+      "page": "/?hermes_ga4_verify=1785622992519",
+      "users": 1,
+      "sessions": 1,
+      "screenPageViews": 1
+    }
   ],
+  "trafficSources": [
+    {
+      "source": "(direct) / (none)",
+      "users": 21,
+      "sessions": 21
+    },
+    {
+      "source": "google / organic",
+      "users": 2,
+      "sessions": 2
+    },
+    {
+      "source": "chatgpt.com / ai-assistant",
+      "users": 1,
+      "sessions": 1
+    }
+  ],
+  "engagementMetrics": {
+    "engagementRate": 0.16666666666666666,
+    "averageEngagementTime": "45.6s"
+  },
+  "liveChecks": [
+    {
+      "name": "GA4 data stream discovery",
+      "status": "Connected",
+      "httpStatus": 200,
+      "rows": 1
+    },
+    {
+      "name": "GA4 Data API summary",
+      "status": "Connected",
+      "httpStatus": 200,
+      "latencyMs": 85,
+      "rows": 1
+    },
+    {
+      "name": "GA4 Data API pages",
+      "status": "Connected",
+      "httpStatus": 200,
+      "latencyMs": 109,
+      "rows": 3
+    },
+    {
+      "name": "GA4 Data API traffic sources",
+      "status": "Connected",
+      "httpStatus": 200,
+      "latencyMs": 89,
+      "rows": 3
+    }
+  ],
+  "missingCredentials": [],
+  "bridgeSource": "social-auth-google-runtime",
   "configurationModified": false,
   "writeOperations": [
     {

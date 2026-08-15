@@ -13,20 +13,15 @@
     },
     {
       "id": "google-search-console",
-      "status": "Credential Missing",
-      "checks": 0,
-      "missingCredentials": [
-        "GOOGLE_SEARCH_CONSOLE_ACCESS_TOKEN"
-      ]
+      "status": "Connected",
+      "checks": 4,
+      "missingCredentials": []
     },
     {
       "id": "google-analytics-4",
-      "status": "Credential Missing",
-      "checks": 0,
-      "missingCredentials": [
-        "GA4_ACCESS_TOKEN",
-        "GA4_PROPERTY_ID"
-      ]
+      "status": "Connected",
+      "checks": 4,
+      "missingCredentials": []
     },
     {
       "id": "vercel",

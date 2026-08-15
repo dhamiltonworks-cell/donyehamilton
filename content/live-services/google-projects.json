@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-31",
+  "defaultProject": "donyeHamilton",
+  "projects": {
+    "donyeHamilton": {
+      "id": "donyeHamilton",
+      "name": "DonyeHamilton",
+      "searchConsoleSite": "sc-domain:donyehamilton.com",
+      "ga4PropertyId": "548103491",
+      "measurementId": "G-Z9Q4Z675B8",
+      "searchConsole": {
+        "status": "Connected",
+        "propertyStatus": "Connected",
+        "sitemapStatus": "Property accessible",
+        "indexCoverageStatus": "Search Analytics available",
+        "recentIndexingStatus": "Search Console live data bridge active",
+        "metrics": {
+          "totalClicks": 6,
+          "totalImpressions": 26,
+          "averageCtr": 0.23076923076923078,
+          "averagePosition": 2.269230769230769
+        },
+        "topPages": [
+          {
+            "page": "https://donyehamilton.com/",
+            "clicks": 5,
+            "impressions": 25,
+            "averagePosition": 2.3200000000000003
+          },
+          {
+            "page": "http://donyehamilton.com/",
+            "clicks": 1,
+            "impressions": 1,
+            "averagePosition": 1
+          }
+        ],
+        "topQueries": [],
+        "liveChecks": [
+          {
+            "name": "property discovery",
+            "status": "Connected",
+            "httpStatus": 200,
+            "rows": 2
+          },
+          {
+            "name": "search analytics summary",
+            "status": "Connected",
+            "httpStatus": 200,
+            "latencyMs": 312,
+            "rows": 1
+          },
+          {
+            "name": "search analytics pages",
+            "status": "Connected",
+            "httpStatus": 200,
+            "latencyMs": 196,
+            "rows": 2
+          },
+          {
+            "name": "search analytics queries",
+            "status": "Connected",
+            "httpStatus": 200,
+            "latencyMs": 343,
+            "rows": 0
+          }
+        ]
+      },
+      "analytics": {
+        "status": "Connected",
+        "propertyId": "548103491",
+        "measurementId": "G-Z9Q4Z675B8",
+        "dataStreamDisplayName": "DonyeHamilton Website",
+        "dataStreamResource": "properties/548103491/dataStreams/15364849108",
+        "defaultUri": "https://donyehamilton.com",
+        "metrics": {
+          "users": 23,
+          "sessions": 24,
+          "activeUsers": 23,
+          "screenPageViews": 27,
+          "engagementRate": 0.16666666666666666,
+          "averageEngagementTime": "45.6s"
+        },
+        "topPages": [
+          {
+            "page": "/",
+            "users": 21,
+            "sessions": 22,
+            "screenPageViews": 25
+          },
+          {
+            "page": "/?gtm_latency=1",
+            "users": 1,
+            "sessions": 1,
+            "screenPageViews": 1
+          },
+          {
+            "page": "/?hermes_ga4_verify=1785622992519",
+            "users": 1,
+            "sessions": 1,
+            "screenPageViews": 1
+          }
+        ],
+        "trafficSources": [
+          {
+            "source": "(direct) / (none)",
+            "users": 21,
+            "sessions": 21
+          },
+          {
+            "source": "google / organic",
+            "users": 2,
+            "sessions": 2
+          },
+          {
+            "source": "chatgpt.com / ai-assistant",
+            "users": 1,
+            "sessions": 1
+          }
+        ],
+        "liveChecks": [
+          {
+            "name": "GA4 data stream discovery",
+            "status": "Connected",
+            "httpStatus": 200,
+            "rows": 1
+          },
+          {
+            "name": "GA4 Data API summary",
+            "status": "Connected",
+            "httpStatus": 200,
+            "latencyMs": 85,
+            "rows": 1
+          },
+          {
+            "name": "GA4 Data API pages",
+            "status": "Connected",
+            "httpStatus": 200,
+            "latencyMs": 109,
+            "rows": 3
+          },
+          {
+            "name": "GA4 Data API traffic sources",
+            "status": "Connected",
+            "httpStatus": 200,
+            "latencyMs": 89,
+            "rows": 3
+          }
+        ]
+      }
+    },
+    "fourScrn": {
+      "id": "fourScrn",
+      "name": "4SCRN",
+      "searchConsoleSite": "sc-domain:4scrn.com",
+      "ga4PropertyId": "547694622",
+      "measurementId": "G-1KML9TYTLK",
+      "searchConsole": {
+        "status": "Connected",
+        "propertyStatus": "Connected",
+        "sitemapStatus": "Property accessible",
+        "indexCoverageStatus": "Search Analytics available",
+        "recentIndexingStatus": "Search Console live data bridge active",
+        "metrics": {
+          "totalClicks": 1,
+          "totalImpressions": 12,
+          "averageCtr": 0.08333333333333333,
+          "averagePosition": 45.166666666666664
+        },
+        "topPages": [
+          {
+            "page": "https://www.4scrn.com/",
+            "clicks": 1,
+            "impressions": 12,
+            "averagePosition": 45.166666666666664
+          }
+        ],
+        "topQueries": [
+          {
+            "query": "4 screen",
+            "clicks": 0,
+            "impressions": 3,
+            "averagePosition": 50.333333333333336
+          },
+          {
+            "query": "4 screens",
+            "clicks": 0,
+            "impressions": 2,
+            "averagePosition": 79.5
+          },
+          {
+            "query": "4\" screen",
+            "clicks": 0,
+            "impressions": 1,
+            "averagePosition": 47
+          },
+          {
+            "query": "4.screen",
+            "clicks": 0,
+            "impressions": 1,
+            "averagePosition": 48
+          },
+          {
+            "query": "4screens",
+            "clicks": 0,
+            "impressions": 1,
+            "averagePosition": 36
+          }
+        ],
+        "liveChecks": [
+          {
+            "name": "property discovery",
+            "status": "Connected",
+            "httpStatus": 200,
+            "rows": 2
+          },
+          {
+            "name": "search analytics summary",
+            "status": "Connected",
+            "httpStatus": 200,
+            "latencyMs": 262,
+            "rows": 1
+          },
+          {
+            "name": "search analytics pages",
+            "status": "Connected",
+            "httpStatus": 200,
+            "latencyMs": 231,
+            "rows": 1
+          },
+          {
+            "name": "search analytics queries",
+            "status": "Connected",
+            "httpStatus": 200,
+            "latencyMs": 220,
+            "rows": 5
+          }
+        ]
+      },
+      "analytics": {
+        "status": "Connected",
+        "propertyId": "547694622",
+        "measurementId": "G-1KML9TYTLK",
+        "dataStreamDisplayName": "4SCRN Website",
+        "dataStreamResource": "properties/547694622/dataStreams/15349481433",
+        "defaultUri": "https://4scrn.com",
+        "metrics": {
+          "users": 1,
+          "sessions": 1,
+          "activeUsers": 1,
+          "screenPageViews": 1,
+          "engagementRate": 0,
+          "averageEngagementTime": "0s"
+        },
+        "topPages": [
+          {
+            "page": "/",
+            "users": 1,
+            "sessions": 1,
+            "screenPageViews": 1
+          }
+        ],
+        "trafficSources": [
+          {
+            "source": "(direct) / (none)",
+            "users": 1,
+            "sessions": 1
+          }
+        ],
+        "liveChecks": [
+          {
+            "name": "GA4 data stream discovery",
+            "status": "Connected",
+            "httpStatus": 200,
+            "rows": 1
+          },
+          {
+            "name": "GA4 Data API summary",
+            "status": "Connected",
+            "httpStatus": 200,
+            "latencyMs": 351,
+            "rows": 1
+          },
+          {
+            "name": "GA4 Data API pages",
+            "status": "Connected",
+            "httpStatus": 200,
+            "latencyMs": 320,
+            "rows": 1
+          },
+          {
+            "name": "GA4 Data API traffic sources",
+            "status": "Connected",
+            "httpStatus": 200,
+            "latencyMs": 426,
+            "rows": 1
+          }
+        ]
+      }
+    }
+  }
+}

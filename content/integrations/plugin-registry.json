@@ -81,7 +81,7 @@
         "requiredRoleForExecute": "Founder"
       },
       "liveService": {
-        "status": "Credential Missing",
+        "status": "Connected",
         "writeOperationsBlocked": true,
         "productionActionsExecuted": false,
         "lastChecked": "2026-07-31",
@@ -140,7 +140,7 @@
         "requiredRoleForExecute": "Founder"
       },
       "liveService": {
-        "status": "Credential Missing",
+        "status": "Connected",
         "writeOperationsBlocked": true,
         "productionActionsExecuted": false,
         "lastChecked": "2026-07-31",

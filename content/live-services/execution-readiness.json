@@ -58,11 +58,12 @@
       "auditLog": "content/live-services/write-abort-log.jsonl"
     }
   ],
-  "connectedServices": [],
+  "connectedServices": [
+    "google-search-console",
+    "google-analytics-4"
+  ],
   "awaitingCredentials": [
     "github",
-    "google-search-console",
-    "google-analytics-4",
     "vercel",
     "linkedin",
     "x",

@@ -48,7 +48,8 @@
     "morning:verify": "node scripts/verify-personaos-morning-routine.mjs",
     "workflow-orchestrator:verify": "node scripts/verify-personaos-workflow-orchestrator.mjs",
     "publishing-integration:verify": "node scripts/verify-personaos-publishing-integration.mjs",
-    "google-intelligence:verify": "node scripts/verify-personaos-google-intelligence.mjs"
+    "google-intelligence:verify": "node scripts/verify-personaos-google-intelligence.mjs",
+    "google-live-bridge:verify": "node scripts/verify-personaos-google-live-bridge.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

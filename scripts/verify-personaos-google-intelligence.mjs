@@ -118,6 +118,65 @@ writeJson("analytics-health.json", {
   writeOperations: [{ operation: "modify GA configuration", allowed: false, requiredApproval: ["Founder"], abortOnAttempt: true }],
 });
 
+writeJson("google-projects.json", {
+  schemaVersion: 1,
+  defaultProject: "donyeHamilton",
+  projects: {
+    donyeHamilton: {
+      id: "donyeHamilton",
+      name: "DonyeHamilton",
+      searchConsoleSite: "sc-domain:donyehamilton.com",
+      ga4PropertyId: "548103491",
+      measurementId: "G-Z9Q4Z675B8",
+      searchConsole: {
+        status: "Connected",
+        propertyStatus: "Connected",
+        sitemapStatus: "Submitted and readable",
+        indexCoverageStatus: "Valid",
+        recentIndexingStatus: "Newest published article not indexed yet",
+        metrics: { totalImpressions: 6241, totalClicks: 147, averageCtr: 0.0236, averagePosition: 18.4 },
+        topPages: [{ page: "/articles/how-ai-is-changing-personal-branding", clicks: 91, impressions: 3120, averagePosition: 9.8 }],
+        topQueries: [{ query: "ai personal branding", clicks: 33, impressions: 1200, averagePosition: 8.4 }],
+      },
+      analytics: {
+        status: "Connected",
+        propertyId: "548103491",
+        measurementId: "G-Z9Q4Z675B8",
+        dataStreamDisplayName: "DonyeHamilton Website",
+        metrics: { users: 213, sessions: 301, activeUsers: 44, engagementRate: 0.61, averageEngagementTime: "1m 24s" },
+        topPages: [{ page: "/articles/how-ai-is-changing-personal-branding", users: 98, sessions: 141 }],
+        trafficSources: [{ source: "google / organic", users: 126, sessions: 176 }],
+      },
+    },
+    fourScrn: {
+      id: "fourScrn",
+      name: "4SCRN",
+      searchConsoleSite: "sc-domain:4scrn.com",
+      ga4PropertyId: "547694622",
+      measurementId: "G-1KML9TYTLK",
+      searchConsole: {
+        status: "Connected",
+        propertyStatus: "Connected",
+        sitemapStatus: "Property accessible",
+        indexCoverageStatus: "Search Analytics available",
+        recentIndexingStatus: "4SCRN Search Console live data bridge active",
+        metrics: { totalImpressions: 11, totalClicks: 0, averageCtr: 0, averagePosition: 49.2 },
+        topPages: [{ page: "https://www.4scrn.com/", clicks: 0, impressions: 11, averagePosition: 49.2 }],
+        topQueries: [{ query: "4 screen", clicks: 0, impressions: 3, averagePosition: 50.3 }],
+      },
+      analytics: {
+        status: "Connected",
+        propertyId: "547694622",
+        measurementId: "G-1KML9TYTLK",
+        dataStreamDisplayName: "4SCRN Website",
+        metrics: { users: 0, sessions: 0, activeUsers: 0, engagementRate: 0, averageEngagementTime: "0s" },
+        topPages: [],
+        trafficSources: [],
+      },
+    },
+  },
+});
+
 const live = google.getPersonaOSGoogleIntelligence({ date: "2026-08-31" });
 if (live.searchConsole.propertyStatus !== "Connected") throw new Error("Search Console property status not surfaced");
 if (live.searchConsole.sitemapStatus !== "Submitted and readable") throw new Error("Sitemap status not surfaced");
@@ -125,6 +184,15 @@ if (live.searchConsole.totalImpressions !== 6241 || live.searchConsole.totalClic
 if (live.searchConsole.averageCtr !== "2.36%" || live.searchConsole.averagePosition !== 18.4) throw new Error("Search Console CTR/position not formatted deterministically");
 if (live.analytics.users !== 213 || live.analytics.sessions !== 301 || live.analytics.activeUsers !== 44) throw new Error("Analytics live metrics not surfaced");
 if (live.topPerformingPage.page !== "/articles/how-ai-is-changing-personal-branding") throw new Error("Top performing page not selected from verified live data");
+const donyeHamilton = google.getPersonaOSGoogleIntelligence({ date: "2026-08-31", projectId: "donyeHamilton" });
+const fourScrn = google.getPersonaOSGoogleIntelligence({ date: "2026-08-31", projectId: "fourScrn" });
+if (live.project?.id !== "donyeHamilton" || donyeHamilton.project?.id !== "donyeHamilton" || fourScrn.project?.id !== "fourScrn") throw new Error("Google project metadata missing");
+if (live.searchConsole.site !== "sc-domain:donyehamilton.com" || fourScrn.searchConsole.site !== "sc-domain:4scrn.com") throw new Error("Search Console sites were mixed");
+if (donyeHamilton.searchConsole.site !== "sc-domain:donyehamilton.com" || donyeHamilton.analytics.propertyId !== "548103491") throw new Error("Explicit DonyeHamilton project did not resolve to DonyeHamilton targets");
+if (live.analytics.propertyId !== "548103491" || live.analytics.measurementId !== "G-Z9Q4Z675B8") throw new Error("DonyeHamilton GA4 identifiers were not isolated");
+if (fourScrn.analytics.propertyId !== "547694622" || fourScrn.analytics.measurementId !== "G-1KML9TYTLK") throw new Error("4SCRN GA4 identifiers were not isolated");
+if (fourScrn.searchConsole.totalImpressions !== 11 || fourScrn.searchConsole.totalClicks !== 0 || fourScrn.analytics.users !== 0) throw new Error("4SCRN metrics were not isolated");
+if (fourScrn.searchConsole.totalImpressions === live.searchConsole.totalImpressions || fourScrn.analytics.propertyId === live.analytics.propertyId) throw new Error("DonyeHamilton and 4SCRN metrics were mixed");
 if (!live.workflowSignals.some((item) => item.includes("not indexed yet")) || !live.workflowSignals.some((item) => item.includes("top-performing page"))) {
   throw new Error("Workflow-safe Google signals missing");
 }
