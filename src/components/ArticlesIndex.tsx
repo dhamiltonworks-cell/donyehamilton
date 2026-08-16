@@ -88,12 +88,12 @@ export function ArticlesIndex({ articles, featuredArticles, categories }: Articl
         </Link>
         <div className="mt-10 grid gap-10 lg:grid-cols-[0.62fr_0.38fr] lg:items-end">
           <div>
-            <p className="eyebrow">Articles</p>
+            <p className="eyebrow">Articles by Donye Hamilton</p>
             <h1 className="mt-5 max-w-4xl text-5xl font-semibold tracking-[-0.065em] text-white sm:text-7xl">
-              Original thinking on technology, business, and better systems.
+              Original writing on AI, founder systems, 4SCRN, and personal branding.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-400">
-              A scalable publishing library for Donye Hamilton&apos;s future essays, founder notes, product lessons, and SEO-driven knowledge assets.
+              Articles from Donye Hamilton on entrepreneurship, practical technology, building trust online, and the systems behind stronger founder-led companies.
             </p>
           </div>
           <div className="premium-card rounded-[2rem] p-5">

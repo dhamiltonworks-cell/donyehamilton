@@ -348,7 +348,9 @@ export function articleMetadata(article: Article): Metadata {
   const image = article.coverImage.startsWith("http") ? article.coverImage : `${siteUrl}${article.coverImage}`;
 
   return {
-    title: article.seoTitle,
+    title: {
+      absolute: article.seoTitle,
+    },
     description: article.seoDescription,
     keywords: article.keywords,
     alternates: {
@@ -461,7 +463,7 @@ export function articlesCollectionJsonLd(articles: ArticleSummary[]) {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     name: "Articles",
-    description: "Original articles from Donye Hamilton on technology, AI, entrepreneurship, leadership, business, marketing, productivity, and personal development.",
+    description: "Articles by Donye Hamilton on AI, founder systems, 4SCRN, personal branding, entrepreneurship, and building practical technology with trust.",
     url: `${siteUrl}/articles`,
     mainEntity: articles.map((article) => ({
       "@type": article.schema.articleType,

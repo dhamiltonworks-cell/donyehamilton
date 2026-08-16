@@ -7,9 +7,9 @@ export const siteConfig = {
   legalName: "Donye Tyler Hamilton",
   domain: "DonyeHamilton.com",
   title:
-    "Donye Hamilton | Co-Founder of Abraxas Innovations and Founder of 4SCRN",
+    "Donye Hamilton | Official Founder Site for Donye Tyler Hamilton",
   description:
-    "The official website of Donye Hamilton, co-founder of Abraxas Innovations and founder of 4SCRN. Learn about his founder story, technology products, AI automation work, and future ventures.",
+    "Official website of Donye Hamilton, also known as Donye Tyler Hamilton: Co-Founder of Abraxas Innovations, Founder of 4SCRN, and builder of practical technology and AI systems.",
   shortDescription:
     "Co-Founder of Abraxas Innovations. Founder of 4SCRN. Technology Builder.",
   socialPreviewImage: "/social-preview.svg",

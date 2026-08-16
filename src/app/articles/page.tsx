@@ -10,16 +10,18 @@ import {
 import { siteConfig, siteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `Articles | ${siteConfig.name}`,
+  title: {
+    absolute: `Articles by ${siteConfig.name}`,
+  },
   description:
-    "Original articles from Donye Hamilton on technology, AI, entrepreneurship, leadership, business, marketing, productivity, and personal development.",
+    "Articles by Donye Hamilton on AI, founder systems, 4SCRN, personal branding, entrepreneurship, and building practical technology with trust.",
   alternates: {
     canonical: `${siteUrl}/articles`,
   },
   openGraph: {
-    title: `Articles | ${siteConfig.name}`,
+    title: `Articles by ${siteConfig.name}`,
     description:
-      "Original articles from Donye Hamilton on technology, AI, entrepreneurship, leadership, business, marketing, productivity, and personal development.",
+      "Articles by Donye Hamilton on AI, founder systems, 4SCRN, personal branding, entrepreneurship, and building practical technology with trust.",
     url: `${siteUrl}/articles`,
     type: "website",
     images: [
@@ -33,9 +35,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `Articles | ${siteConfig.name}`,
+    title: `Articles by ${siteConfig.name}`,
     description:
-      "Original articles from Donye Hamilton on technology, AI, entrepreneurship, leadership, business, marketing, productivity, and personal development.",
+      "Articles by Donye Hamilton on AI, founder systems, 4SCRN, personal branding, entrepreneurship, and building practical technology with trust.",
     images: [`${siteUrl}${siteConfig.socialPreviewImage}`],
   },
 };
