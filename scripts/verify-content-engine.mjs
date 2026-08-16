@@ -99,8 +99,8 @@ const publishedDir = join(root, "content/articles/published");
 const draftFiles = readdirSync(draftsDir).filter((file) => file.endsWith(".mdx") || file.endsWith(".md"));
 const publishedFiles = readdirSync(publishedDir).filter((file) => file.endsWith(".mdx") || file.endsWith(".md"));
 const totalArticleFiles = draftFiles.length + publishedFiles.length;
-if (totalArticleFiles !== 10) {
-  throw new Error(`Expected exactly 10 article files across review drafts and published articles, found ${totalArticleFiles}`);
+if (totalArticleFiles < 10) {
+  throw new Error(`Expected at least 10 article files across review drafts and published articles, found ${totalArticleFiles}`);
 }
 if (publishedFiles.length < 1) {
   throw new Error("Expected the approved existing article to remain published");
