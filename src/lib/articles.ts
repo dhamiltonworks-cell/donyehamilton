@@ -3,7 +3,7 @@ import path from "node:path";
 import type { Metadata } from "next";
 import matter from "gray-matter";
 import readingTime from "reading-time";
-import { siteConfig, siteUrl } from "@/lib/site";
+import { personJsonLd, siteConfig, siteUrl } from "@/lib/site";
 
 export const LEGACY_ARTICLES_DIRECTORY = path.join(process.cwd(), "src/content/articles");
 export const CONTENT_DIRECTORY = path.join(process.cwd(), "content");
@@ -397,11 +397,13 @@ export function articleToJsonLd(article: Article) {
     dateModified: article.updated,
     author: {
       "@type": "Person",
-      name: article.author,
-      url: siteUrl,
+      ...(article.author === "Donye Hamilton" || article.author === siteConfig.name
+        ? { "@id": personJsonLd["@id"], name: siteConfig.name, url: siteUrl }
+        : { name: article.author }),
     },
     publisher: {
       "@type": "Person",
+      "@id": personJsonLd["@id"],
       name: siteConfig.name,
       url: siteUrl,
     },

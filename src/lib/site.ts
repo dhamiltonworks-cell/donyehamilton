@@ -3,13 +3,13 @@ export const siteUrl =
   "https://donyehamilton.com";
 
 export const siteConfig = {
-  name: "Donye Hamilton",
+  name: "Donyé Hamilton",
   legalName: "Donye Tyler Hamilton",
   domain: "DonyeHamilton.com",
   title:
-    "Donye Hamilton | Official Founder Site for Donye Tyler Hamilton",
+    "Donyé Hamilton | Founder of 4SCRN",
   description:
-    "Official website of Donye Hamilton, also known as Donye Tyler Hamilton: Co-Founder of Abraxas Innovations, Founder of 4SCRN, and builder of practical technology and AI systems.",
+    "Official website of Donyé Hamilton (Donye Tyler Hamilton), Co-Founder of Abraxas Innovations, Founder of 4SCRN, and builder of practical technology and AI systems.",
   shortDescription:
     "Co-Founder of Abraxas Innovations. Founder of 4SCRN. Technology Builder.",
   socialPreviewImage: "/social-preview.svg",
@@ -47,7 +47,7 @@ export const personJsonLd = {
   "@type": "Person",
   "@id": `${siteUrl}/#person`,
   name: siteConfig.name,
-  alternateName: ["Donye Tyler Hamilton", "Ty Spacely"],
+  alternateName: ["Donye Hamilton", siteConfig.legalName, "Ty Spacely"],
   url: siteUrl,
   image: `${siteUrl}${siteConfig.socialPreviewImage}`,
   jobTitle: "Co-Founder of Abraxas Innovations and Founder of 4SCRN",
@@ -61,14 +61,6 @@ export const personJsonLd = {
     name: "Dayton, Ohio",
   },
   description: siteConfig.description,
-  founder: [
-    {
-      "@id": `${siteUrl}/#organization-abraxas`,
-    },
-    {
-      "@id": `${siteUrl}/#organization-4scrn`,
-    },
-  ],
   affiliation: {
     "@id": `${siteUrl}/#organization-abraxas`,
   },
@@ -89,10 +81,6 @@ export const personJsonLd = {
     "Product development",
     "Business strategy",
     "Digital products",
-  ],
-  sameAs: [
-    "https://www.4scrn.com",
-    "https://4scrn.com",
   ],
 };
 
