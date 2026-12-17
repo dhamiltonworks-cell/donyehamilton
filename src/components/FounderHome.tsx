@@ -14,9 +14,9 @@ const fadeUp = {
 
 const metrics = [
   { label: "Company", value: "Co-Founder of Abraxas" },
-  { label: "Focus", value: "Productivity Software" },
-  { label: "Discipline", value: "Entrepreneurship" },
-  { label: "Frontier", value: "AI Automation" },
+  { label: "Product", value: "Founder of 4SCRN" },
+  { label: "Music", value: "Ty Spacely" },
+  { label: "In Development", value: "GreenPrint" },
 ] as const;
 
 const biographySections = [
@@ -49,7 +49,7 @@ const biographySections = [
     paragraphs: [
       "While music remained part of his story, Hamilton continued studying investing, financial markets, business strategy, and emerging technology. He became increasingly drawn to a simple belief: lasting companies are built by solving practical problems with focus and persistence.",
       "In 2025, he co-founded Abraxas Innovations with business partner Derek Pethel. Early meetings in a local public library eventually grew into an office in downtown Dayton, reinforcing a lesson that still guides his work: keep learning, keep building, and keep moving forward.",
-      "Abraxas Innovations now serves as the parent innovation company for current and future technology products, including the development of 4SCRN and other software ideas as they mature.",
+      "Abraxas Innovations now serves as the parent innovation company for current and future technology products, including 4SCRN, its publicly available desktop product, and GreenPrint, its funding-rate arbitrage technology in development.",
     ],
   },
   {
@@ -138,8 +138,8 @@ const timeline = [
   },
   {
     year: "Future",
-    title: "Future Companies",
-    body: "Building the foundation for a long-term ecosystem of practical technology companies.",
+    title: "GreenPrint",
+    body: "Developing funding-rate arbitrage technology at Abraxas Innovations.",
   },
 ] as const;
 
@@ -147,15 +147,15 @@ const umbrellaCompany = {
   title: "Abraxas Innovations",
   status: "Parent Innovation Company",
   description:
-    "Technology company focused on building innovative software, digital products, and future ventures.",
-  body: "Abraxas Innovations is the umbrella organization for Donye Hamilton's current and future product work. It gives the website a clear home for new companies, software ideas, and long-term technology initiatives as they develop.",
-  tags: ["Software", "Digital Products", "Future Ventures"],
+    "Technology company behind 4SCRN and GreenPrint, focused on practical software and financial technology research.",
+  body: "Co-founded by Donyé Hamilton and Derek Pethel in 2025, Abraxas Innovations is the company behind 4SCRN and the development of GreenPrint.",
+  tags: ["Software", "Productivity", "Financial Technology"],
 } as const;
 
 const ecosystemProjects = [
   {
     title: "4SCRN",
-    status: "Active Company",
+    status: "Available Now",
     summary:
       "A productivity platform for organizing multiple websites, applications, and live content in one workspace.",
     details:
@@ -163,22 +163,13 @@ const ecosystemProjects = [
     tags: ["Productivity", "Desktop", "Workflows"],
   },
   {
-    title: "Hermes AI",
-    status: "Exploration",
+    title: "GreenPrint",
+    status: "In Development",
     summary:
-      "A future AI automation concept focused on faster communication, operations, and intelligent workflows.",
+      "Financial technology in development at Abraxas Innovations to monitor cryptocurrency funding rates and evaluate hedged arbitrage opportunities.",
     details:
-      "Hermes AI is reserved for future development under the Abraxas Innovations ecosystem as Hamilton's work in artificial intelligence and automation expands. The architecture leaves room for product pages, case studies, documentation, and launch material when the project is ready.",
-    tags: ["AI", "Automation", "Operations"],
-  },
-  {
-    title: "Future Ventures",
-    status: "Long-Term",
-    summary:
-      "A holding area for future companies, products, investments, and public initiatives.",
-    details:
-      "The site is intentionally structured to grow beyond one company. Future ventures can be added beneath Abraxas Innovations as new cards, detailed sections, press announcements, or standalone pages without changing the foundation.",
-    tags: ["Ventures", "Research", "Long-Term"],
+      "GreenPrint explores funding-rate arbitrage using spot assets and perpetual futures. The goal is to reduce directional market exposure while evaluating funding payments, fees, execution and risk. Funding rates can reverse and losses are possible. GreenPrint is not publicly available and no returns are guaranteed.",
+    tags: ["Funding-Rate Arbitrage", "Financial Technology", "Research"],
   },
 ] as const;
 
@@ -382,12 +373,11 @@ function HeroVisual() {
             Official Profile
           </p>
           <h1 className="text-xl font-semibold tracking-[-0.03em] text-white">
-            Donye Tyler Hamilton
+            Donyé Hamilton
           </h1>
+          <p className="mt-2 text-sm text-slate-300">Donye Tyler Hamilton · Also known as Ty Spacely</p>
           <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-slate-400">
-            Co-Founder of Abraxas Innovations and Founder of 4SCRN, focused on
-            building innovative technology products that improve productivity,
-            simplify workflows, and solve real-world problems.
+            Founder of 4SCRN, co-founder of Abraxas Innovations and the recording artist known as Ty Spacely. Now building practical software and developing GreenPrint, a funding-rate arbitrage technology project.
           </p>
         </div>
       </div>
@@ -422,8 +412,13 @@ function ProfileHero() {
           </motion.div>
         ))}
       </dl>
+      <div className="mt-5 flex flex-wrap justify-center gap-4 text-sm text-cyan-200">
+        <Link className="hover:underline" href="/articles/ty-spacely-to-4scrn">From Ty Spacely to 4SCRN</Link>
+        <a className="hover:underline" href="https://4scrn.com">Try 4SCRN free on desktop</a>
+      </div>
       <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
         <Button href="#about">Explore The Story</Button>
+        <Button href="/articles/who-is-donye-hamilton" variant="secondary">Founder Profile</Button>
         <Button href="#contact" variant="secondary">
           Contact
         </Button>
@@ -438,7 +433,7 @@ function AboutSection() {
       id="about"
       eyebrow="About"
       title="The story behind the builder."
-      summary="A concise founder biography shaped by sports, music, business, Abraxas Innovations, 4SCRN, and a long-term focus on building useful companies."
+      summary="From music as Ty Spacely to founding 4SCRN and developing GreenPrint at Abraxas Innovations, Donyé Hamilton brings creativity and entrepreneurship together."
     >
       <div className="mx-auto max-w-4xl">
         <div className="mb-6 rounded-[1.75rem] border border-white/10 bg-white/[0.035] p-6 text-center">
@@ -602,7 +597,7 @@ function AbraxasSection() {
       id="abraxas"
       eyebrow="Abraxas Innovations"
       title="The parent innovation company for current and future products."
-      summary="Abraxas Innovations supports the development of software, digital products, and future ventures including 4SCRN, Hermes AI, and future companies."
+      summary="Co-founded by Donyé Hamilton and Derek Pethel, Abraxas Innovations is behind 4SCRN and GreenPrint, a funding-rate arbitrage project in development."
     >
       <div className="premium-card mx-auto max-w-5xl rounded-[2rem] p-7 text-center sm:p-8">
         <div className="relative mx-auto max-w-3xl">
@@ -617,8 +612,8 @@ function AbraxasSection() {
             Abraxas Innovations provides a focused home for building, organizing,
             and expanding current and future technology products.
           </p>
-          <div className="mt-8 grid gap-3 sm:grid-cols-3">
-            {["4SCRN", "Hermes AI", "Future Ventures"].map((item) => (
+          <div className="mt-8 grid gap-3 sm:grid-cols-2">
+            {["4SCRN — Available now", "GreenPrint — In development"].map((item) => (
               <div
                 key={item}
                 className="rounded-2xl border border-white/10 bg-black/25 px-4 py-4 text-sm font-semibold text-slate-200"
@@ -699,8 +694,8 @@ function ProjectsSection() {
     <ExpandableSection
       id="projects"
       eyebrow="Projects"
-      title="Abraxas Innovations is the umbrella for future products."
-      summary="A clear structure for current software, emerging concepts, and future ventures developed under the Abraxas Innovations ecosystem."
+      title="What we are building at Abraxas Innovations."
+      summary="4SCRN is available on desktop today. GreenPrint is in development, exploring funding-rate arbitrage across digital asset markets."
     >
       <div className="mx-auto max-w-5xl">
         <motion.article
@@ -740,7 +735,7 @@ function ProjectsSection() {
           Developed under the Abraxas Innovations ecosystem
         </p>
 
-        <div className="grid gap-5 lg:grid-cols-3">
+        <div className="grid gap-5 lg:grid-cols-2">
         {ecosystemProjects.map((project, index) => {
           const expanded = activeProject === project.title;
           const detailsId = `project-details-${project.title
