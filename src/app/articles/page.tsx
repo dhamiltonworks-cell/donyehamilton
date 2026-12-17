@@ -14,14 +14,14 @@ export const metadata: Metadata = {
     absolute: `Articles by ${siteConfig.name}`,
   },
   description:
-    "Articles by Donye Hamilton on AI, founder systems, 4SCRN, personal branding, entrepreneurship, and building practical technology with trust.",
+    "Articles by Donyé Hamilton (Ty Spacely) on 4SCRN, GreenPrint, entrepreneurship, music, personal branding, and practical technology.",
   alternates: {
     canonical: `${siteUrl}/articles`,
   },
   openGraph: {
     title: `Articles by ${siteConfig.name}`,
     description:
-      "Articles by Donye Hamilton on AI, founder systems, 4SCRN, personal branding, entrepreneurship, and building practical technology with trust.",
+      "Articles by Donyé Hamilton (Ty Spacely) on 4SCRN, GreenPrint, entrepreneurship, music, personal branding, and practical technology.",
     url: `${siteUrl}/articles`,
     type: "website",
     images: [
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `Articles by ${siteConfig.name}`,
     description:
-      "Articles by Donye Hamilton on AI, founder systems, 4SCRN, personal branding, entrepreneurship, and building practical technology with trust.",
+      "Articles by Donyé Hamilton (Ty Spacely) on 4SCRN, GreenPrint, entrepreneurship, music, personal branding, and practical technology.",
     images: [`${siteUrl}${siteConfig.socialPreviewImage}`],
   },
 };

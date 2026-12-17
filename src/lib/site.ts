@@ -7,11 +7,11 @@ export const siteConfig = {
   legalName: "Donye Tyler Hamilton",
   domain: "DonyeHamilton.com",
   title:
-    "Donye Hamilton | Official Founder Site for Donye Tyler Hamilton",
+    "Donyé Hamilton (Ty Spacely) | 4SCRN Founder",
   description:
-    "Official website of Donye Hamilton, also known as Donye Tyler Hamilton: Co-Founder of Abraxas Innovations, Founder of 4SCRN, and builder of practical technology and AI systems.",
+    "Donyé Hamilton (Donye Tyler Hamilton), known in music as Ty Spacely, founded 4SCRN and co-founded Abraxas Innovations, where GreenPrint is in development.",
   shortDescription:
-    "Co-Founder of Abraxas Innovations. Founder of 4SCRN. Technology Builder.",
+    "Founder of 4SCRN. Co-founder of Abraxas Innovations. Also known as Ty Spacely.",
   socialPreviewImage: "/social-preview.svg",
   email: "contact@donyehamilton.com",
   keywords: [
@@ -23,8 +23,10 @@ export const siteConfig = {
     "Abraxas Innovations",
     "Donye Hamilton 4SCRN",
     "4SCRN founder",
-    "Donye Hamilton AI",
-    "Donye Hamilton philosophy",
+    "Donyé Hamilton",
+    "Ty Spacely",
+    "GreenPrint Abraxas Innovations",
+    "funding-rate arbitrage",
     "technology founder",
     "AI automation",
     "productivity software",
@@ -47,7 +49,7 @@ export const personJsonLd = {
   "@type": "Person",
   "@id": `${siteUrl}/#person`,
   name: siteConfig.name,
-  alternateName: ["Donye Tyler Hamilton", "Ty Spacely"],
+  alternateName: ["Donyé Hamilton", "Donye Tyler Hamilton", "Ty Spacely"],
   url: siteUrl,
   image: `${siteUrl}${siteConfig.socialPreviewImage}`,
   jobTitle: "Co-Founder of Abraxas Innovations and Founder of 4SCRN",
@@ -89,10 +91,9 @@ export const personJsonLd = {
     "Product development",
     "Business strategy",
     "Digital products",
-  ],
-  sameAs: [
-    "https://www.4scrn.com",
-    "https://4scrn.com",
+    "Independent music",
+    "Funding-rate arbitrage",
+    "Financial technology",
   ],
 };
 
@@ -110,7 +111,7 @@ export const abraxasOrganizationJsonLd = {
     name: "Dayton, Ohio",
   },
   description:
-    "Technology company focused on building innovative software, digital products, and future ventures.",
+    "Technology company behind 4SCRN and GreenPrint, a cryptocurrency funding-rate arbitrage technology project in development.",
   subOrganization: {
     "@id": `${siteUrl}/#organization-4scrn`,
   },
@@ -147,9 +148,12 @@ export const websiteJsonLd = {
     "@id": `${siteUrl}/#person`,
   },
   about: [
-    "Donye Hamilton",
-    "Abraxas Innovations",
-    "4SCRN",
+    { "@id": `${siteUrl}/#person` },
+    { "@id": `${siteUrl}/#organization-abraxas` },
+    { "@id": `${siteUrl}/#organization-4scrn` },
+    "Ty Spacely",
+    "GreenPrint",
+    "Funding-rate arbitrage",
     "Technology entrepreneurship",
     "Productivity software",
     "Artificial intelligence",
