@@ -26,6 +26,8 @@ export const siteConfig = {
     "Donyé Hamilton",
     "Ty Spacely",
     "GreenPrint Abraxas Innovations",
+    "Derek Pethel",
+    "Derek Pethel GreenPrint",
     "funding-rate arbitrage",
     "technology founder",
     "AI automation",
@@ -102,16 +104,26 @@ export const abraxasOrganizationJsonLd = {
   "@type": "Organization",
   "@id": `${siteUrl}/#organization-abraxas`,
   name: "Abraxas Innovations",
-  founder: {
-    "@id": `${siteUrl}/#person`,
-  },
+  founder: [
+    { "@id": `${siteUrl}/#person` },
+    {
+      "@type": "Person",
+      "@id": `${siteUrl}/#derek-pethel`,
+      name: "Derek Pethel",
+      jobTitle: "Co-Founder of Abraxas Innovations",
+      description: "Originator of GreenPrint and lead for its financial research and technical development.",
+      affiliation: { "@id": `${siteUrl}/#organization-abraxas` },
+      subjectOf: { "@id": `${siteUrl}/articles/greenprint-funding-rate-arbitrage` },
+      knowsAbout: ["Funding-rate arbitrage", "Financial technology", "Trading automation"],
+    },
+  ],
   foundingDate: "2025",
   foundingLocation: {
     "@type": "Place",
     name: "Dayton, Ohio",
   },
   description:
-    "Technology company behind 4SCRN and GreenPrint, a cryptocurrency funding-rate arbitrage technology project in development.",
+    "Technology company co-founded by Donyé Hamilton and Derek Pethel, behind 4SCRN and GreenPrint, a cryptocurrency funding-rate arbitrage technology project in development.",
   subOrganization: {
     "@id": `${siteUrl}/#organization-4scrn`,
   },
