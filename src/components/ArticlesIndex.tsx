@@ -90,10 +90,10 @@ export function ArticlesIndex({ articles, featuredArticles, categories }: Articl
           <div>
             <p className="eyebrow">Articles by Donye Hamilton</p>
             <h1 className="mt-5 max-w-4xl text-5xl font-semibold tracking-[-0.065em] text-white sm:text-7xl">
-              Original writing on AI, founder systems, 4SCRN, and personal branding.
+              Original writing on 4SCRN, entrepreneurship, technology, and the creative journey.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-400">
-              Articles from Donye Hamilton on entrepreneurship, practical technology, building trust online, and the systems behind stronger founder-led companies.
+              Articles from Donyé Hamilton, also known as Ty Spacely, on building 4SCRN, developing GreenPrint at Abraxas Innovations, and lessons from music and entrepreneurship.
             </p>
           </div>
           <div className="premium-card rounded-[2rem] p-5">
@@ -136,9 +136,9 @@ export function ArticlesIndex({ articles, featuredArticles, categories }: Articl
           <ArticleCard article={primaryFeatured} featured />
         ) : (
           <div className="premium-card rounded-[2rem] p-8 text-center">
-            <h2 className="text-3xl font-semibold tracking-[-0.04em] text-white">Publishing engine ready.</h2>
+            <h2 className="text-3xl font-semibold tracking-[-0.04em] text-white">More articles coming soon.</h2>
             <p className="mx-auto mt-4 max-w-2xl leading-7 text-slate-400">
-              Hermes can now publish approved MDX files from content/articles/published. Drafts stay in content/articles/drafts until founder approval.
+              New founder stories and practical guides will appear here as they are published.
             </p>
           </div>
         )}
