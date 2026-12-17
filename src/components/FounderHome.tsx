@@ -166,9 +166,9 @@ const ecosystemProjects = [
     title: "GreenPrint",
     status: "In Development",
     summary:
-      "Financial technology in development at Abraxas Innovations to monitor cryptocurrency funding rates and evaluate hedged arbitrage opportunities.",
+      "Financial technology in development at Abraxas Innovations, led by Derek Pethel, to monitor cryptocurrency funding rates and evaluate hedged arbitrage opportunities.",
     details:
-      "GreenPrint explores funding-rate arbitrage using spot assets and perpetual futures. The goal is to reduce directional market exposure while evaluating funding payments, fees, execution and risk. Funding rates can reverse and losses are possible. GreenPrint is not publicly available and no returns are guaranteed.",
+      "Derek Pethel originated GreenPrint and leads its financial research and technical development, while Donyé Hamilton supports marketing, advertising and business development. GreenPrint explores funding-rate arbitrage using spot assets and perpetual futures. The goal is to reduce directional market exposure while evaluating funding payments, fees, execution and risk. Funding rates can reverse and losses are possible. GreenPrint is not publicly available and no returns are guaranteed.",
     tags: ["Funding-Rate Arbitrage", "Financial Technology", "Research"],
   },
 ] as const;
@@ -377,7 +377,7 @@ function HeroVisual() {
           </h1>
           <p className="mt-2 text-sm text-slate-300">Donye Tyler Hamilton · Also known as Ty Spacely</p>
           <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-slate-400">
-            Founder of 4SCRN, co-founder of Abraxas Innovations and the recording artist known as Ty Spacely. Now building practical software and developing GreenPrint, a funding-rate arbitrage technology project.
+            Founder of 4SCRN, co-founder of Abraxas Innovations and the recording artist known as Ty Spacely. Now building practical software and supporting GreenPrint, a funding-rate arbitrage technology project led by his business partner Derek Pethel.
           </p>
         </div>
       </div>
@@ -803,9 +803,15 @@ function ProjectsSection() {
                     <p className="relative mt-6 border-t border-white/10 pt-5 text-sm leading-7 text-slate-300">
                       {project.details}
                     </p>
-                    <div className="relative mt-5 rounded-2xl border border-white/10 bg-black/25 p-4 text-xs uppercase tracking-[0.18em] text-slate-500">
-                      Expansion-ready company module
-                    </div>
+                    {project.title === "GreenPrint" ? (
+                      <Link href="/articles/greenprint-funding-rate-arbitrage" className="relative mt-5 inline-block text-sm font-semibold text-cyan-200 hover:underline">
+                        Read the GreenPrint founder story
+                      </Link>
+                    ) : (
+                      <div className="relative mt-5 rounded-2xl border border-white/10 bg-black/25 p-4 text-xs uppercase tracking-[0.18em] text-slate-500">
+                        Expansion-ready company module
+                      </div>
+                    )}
                   </motion.div>
                 ) : null}
               </AnimatePresence>
