@@ -1,0 +1,74 @@
+---
+title: "What Preparing 4SCRN for the Mac App Store Taught Me About Testing Software"
+slug: testing-4scrn-for-the-mac-app-store
+description: "4SCRN founder Donyé Hamilton shares three lessons from testing fullscreen video, layout changes and subscriptions while preparing a Mac App Store edition."
+keywords:
+  - 4SCRN
+  - Mac App Store
+  - software testing
+  - fullscreen video
+  - Donyé Hamilton
+author: Donyé Hamilton
+date: '2026-12-30'
+updated: '2026-12-30'
+category: 4SCRN
+tags:
+  - 4SCRN
+  - Software Testing
+  - Mac App Store
+  - Founder Journal
+canonical: 'https://donyehamilton.com/articles/testing-4scrn-for-the-mac-app-store'
+seoTitle: "What Testing 4SCRN for the Mac App Store Taught Me | Donyé Hamilton"
+seoDescription: "4SCRN founder Donyé Hamilton shares three lessons from testing fullscreen video, layout changes and subscriptions while preparing a Mac App Store edition."
+featuredImage: /social-preview.svg
+featuredImageAlt: Donyé Hamilton website cover
+draft: false
+featured: false
+schema:
+  faq: []
+  articleType: Article
+internalLinks:
+  - label: About Donyé Hamilton
+    url: /articles/who-is-donye-hamilton
+externalCitations: []
+cluster: 4SCRN
+pillar: false
+---
+
+*By Donyé Hamilton, founder of 4SCRN and co-founder of Abraxas Innovations*
+
+One of my goals for 4SCRN is to make the application available to more people without changing what makes it useful in the first place.
+
+As I’ve been preparing a separate version for the Mac App Store, I’ve learned how important it is to test the product the same way someone would actually use it.
+
+A successful build is a good start, but that doesn’t mean the application is ready for customers.
+
+## Test what happens inside the app
+
+During one of my tests, I had the application maximized and tried to expand a video inside one of the grids. Instead of expanding inside that grid, it caused the entire application window to leave its maximized state.
+
+That’s not how I designed 4SCRN to work. The point is to let people focus on one stream without disrupting everything else they’re watching.
+
+I also noticed that a monitoring report showed a four-screen layout when I had selected eight screens and opened three videos. That was a reminder that I need to compare what the software reports with what’s actually happening on the screen.
+
+## Test what happens when things change
+
+Another important part of development has been testing how the application responds when a subscription expires.
+
+In a test environment, we were able to move from an eight-screen layout back to four without restarting the application. The videos that remained visible continued playing, while the hidden panels stopped producing audio.
+
+That matters because a change in someone’s account shouldn’t unnecessarily interrupt what they’re doing. I want that experience to feel natural, whether someone is watching sports, gaming or working with multiple websites.
+
+These are staging tests, not a launch announcement. There is still work to complete before the Mac App Store version is ready.
+
+## What I’d recommend to other builders
+
+If you’re developing an application, here are three things I would test before releasing it:
+
+* Use the product as a normal customer would, not just through automated tests.
+* Test how features interact when an account, layout or setting changes.
+* Make sure the things that already work remain working after you fix a bug.
+
+Building a product takes more than adding features. It also takes time to make those features work together.
+
+That’s the approach I’m taking with 4SCRN. You can explore the existing desktop application at [One Screen Was Never Enough](https://4scrn.com).
